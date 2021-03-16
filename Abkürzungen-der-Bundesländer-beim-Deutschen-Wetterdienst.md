@@ -9,3 +9,12 @@ BB        | Brandenburg            | BB            | bb       | DWPG |
 BE        | Berlin                 |               | bb       | DWPG |
 MV        | Mecklenburg-Vorpommern | MV            | mv       | DWPH |
 NI        | Niedersachsen          | NS            | nds      | DWHG |
+HE        | Hessen                 |
+BY        | Bayern                 |
+SH        | Schleswig-Holstein     |
+HH        | Hansestadt Hamburg     |
+HB        | Hansestadt Bremen      |
+NW        | Nordrhein-Westfalen    |
+RP        | Rheinland-Pfalz        |
+SL        | Saarland               |
+BW        | Baden-Württemberg      |
