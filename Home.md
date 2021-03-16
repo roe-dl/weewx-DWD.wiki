@@ -1,1 +1,3 @@
-Welcome to the weewx-DWD wiki!
+Der Deutsche Wetterdienst bietet ausdrücklich Informationen (Karten, Warnung usw.) zur Einbindung in private Homepages an. Manche Informationen stehen als Dateien zum Verlinken zur Verfügung, andere werden in maschinenlesbaren Formaten zur Weiterverarbeitung durch eigene Programme des Anwenders bereitgestellt.
+
+Erfahrungsgemäß empfiehlt es sich aus Geschwindigkeitsgründen, **nicht** auf Seiten des Wetterdienstes zu verlinken, sondern die Dateien herunterzuladen und auf eigenem Web-Space bereitzustellen. Der Seitenaufbau wird dadurch deutlich beschleunigt. Das ist auch der Wunsch des Deutschen Wetterdienstes. An manchen Stellen verhindert er die Verlinkung auch aktiv und ermöglicht und das Herunterladen durch Skripte.
