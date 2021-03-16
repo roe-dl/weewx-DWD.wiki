@@ -9,12 +9,12 @@ BB        | Brandenburg            | BB            | bb       | DWPG |
 BE        | Berlin                 |               | bb       | DWPG |
 MV        | Mecklenburg-Vorpommern | MV            | mv       | DWPH |
 NI        | Niedersachsen          | **NS**        | nds      | DWHG |
-HE        | Hessen                 | HE            |
-BY        | Bayern                 | BY            |
-SH        | Schleswig-Holstein     | SH            |
-HH        | Hansestadt Hamburg     | HH            |
-HB        | Hansestadt Bremen      |
-NW        | Nordrhein-Westfalen    | **NRW**       |
-RP        | Rheinland-Pfalz        | RP            |
-SL        | Saarland               | SL            |
-BW        | Baden-Württemberg      | BW            |
+HE        | Hessen                 | HE            |          | DWOH |
+BY        | Bayern                 | BY            |          | DWMS |
+SH        | Schleswig-Holstein     | SH            |          | DWHH |
+HH        | Hansestadt Hamburg     | HH            |          | DWHH |
+HB        | Hansestadt Bremen      |               |          | DWHG |
+NW        | Nordrhein-Westfalen    | **NRW**       |          | DWEH |
+RP        | Rheinland-Pfalz        | RP            |          | DWOI |
+SL        | Saarland               | SL            |          | DWOI |
+BW        | Baden-Württemberg      | BW            |          | DWSG |
