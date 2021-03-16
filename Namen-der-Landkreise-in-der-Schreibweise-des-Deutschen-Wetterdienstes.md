@@ -39,3 +39,7 @@ Diese Namen sind durch Erfahrung ermittelt. Mir ist keine offizielle Liste bekan
 
 * Kreis Ostprignitz-Ruppin
 * Kreis Prignitz
+* Kreis Dahme-Spreewald
+* Kreis Oder-Spree
+* Kreis Spree-Neiße
+* Stadt Cottbus 
