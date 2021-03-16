@@ -3,9 +3,23 @@ Diese Namen sind durch Erfahrung ermittelt. Mir ist keine offizielle Liste bekan
 # Sachsen
 
 * Stadt Leipzig
+* Kreis Leipzig
 * Stadt Dresden
 * Stadt Chemnitz
 * Kreis Mittelsachsen - Tiefland
+* Kreis Mittelsachsen - Bergland
+* Kreis Sächsische Schweiz-Osterzgebirge - Tiefland
+* Kreis Sächsische Schweiz-Osterzgebirge - westelbisches Bergland
+* Kreis Sächsische Schweiz-Osterzgebirge - ostelbisches Bergland
+* Kreis Görlitz - Tiefland
+* Kreis Görlitz - Bergland
+* Kreis Meißen
+* Kreis Bautzen - Tiefland
+* Kreis Bautzen - Bergland
+* Erzgebirgskreis
+* Kreis Zwickau - Tiefland
+* Kreis Zwickau - Bergland
+* Vogtlandkreis - Bergland
 
 # Sachsen-Anhalt
 
@@ -18,6 +32,7 @@ Diese Namen sind durch Erfahrung ermittelt. Mir ist keine offizielle Liste bekan
 * Kreis Jerichower Land
 * Kreis Stendal
 * Stadt Magdeburg
+* Altmarkkreis Salzwedel
 
 # Brandenburg
 
