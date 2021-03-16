@@ -19,6 +19,7 @@ Diese Namen sind durch Erfahrung ermittelt. Mir ist keine offizielle Liste bekan
 * Erzgebirgskreis
 * Kreis Zwickau - Tiefland
 * Kreis Zwickau - Bergland
+* Vogtlandkreis - Tiefland
 * Vogtlandkreis - Bergland
 
 # Sachsen-Anhalt
