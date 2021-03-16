@@ -17,7 +17,7 @@ Diese Namen sind durch Erfahrung ermittelt. Mir ist keine offizielle Liste bekan
 * Saalekreis
 * Kreis Jerichower Land
 * Kreis Stendal
-Stadt Magdeburg
+* Stadt Magdeburg
 
 # Brandenburg
 
