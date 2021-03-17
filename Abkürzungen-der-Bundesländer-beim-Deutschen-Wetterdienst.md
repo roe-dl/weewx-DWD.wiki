@@ -10,6 +10,7 @@ BE        | Berlin                 |               | bb       | DWPG |
 MV        | Mecklenburg-Vorpommern | MV            | mv       | DWPH |
 NI        | Niedersachsen          | **NS**        | nds      | DWHG |
 HE        | Hessen                 | HE            |          | DWOH |
+BY        | Franken                |               |          | DWMO |
 BY        | Bayern                 | BY            |          | DWMS |
 SH        | Schleswig-Holstein     | SH            |          | DWHH |
 HH        | Hansestadt Hamburg     | HH            |          | DWHH |
