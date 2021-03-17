@@ -19,3 +19,8 @@ NW        | Nordrhein-Westfalen    | **NRW**       | nrw      | DWEH |
 RP        | Rheinland-Pfalz        | RP            | rps      | DWOI |
 SL        | Saarland               | SL            | rps      | DWOI |
 BW        | Baden-Württemberg      | BW            | baw      | DWSG |
+
+# Verweise
+
+* [Übersichtsseite Warnlageberichte des Deutschen Wetterdienstes](https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html)
+* [offizielle Abkürzungen der Bundesländer nach ISO3166-2](https://de.wikipedia.org/wiki/ISO_3166-2:DE)
