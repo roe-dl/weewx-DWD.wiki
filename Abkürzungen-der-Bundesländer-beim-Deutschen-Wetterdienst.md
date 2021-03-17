@@ -9,13 +9,13 @@ BB        | Brandenburg            | BB            | bb       | DWPG |
 BE        | Berlin                 |               | bb       | DWPG |
 MV        | Mecklenburg-Vorpommern | MV            | mv       | DWPH |
 NI        | Niedersachsen          | **NS**        | nds      | DWHG |
-HE        | Hessen                 | HE            |          | DWOH |
-BY        | Franken                |               |          | DWMO |
-BY        | Bayern                 | BY            |          | DWMS |
-SH        | Schleswig-Holstein     | SH            |          | DWHH |
-HH        | Hansestadt Hamburg     | HH            |          | DWHH |
-HB        | Hansestadt Bremen      |               |          | DWHG |
-NW        | Nordrhein-Westfalen    | **NRW**       |          | DWEH |
-RP        | Rheinland-Pfalz        | RP            |          | DWOI |
-SL        | Saarland               | SL            |          | DWOI |
-BW        | Baden-Württemberg      | BW            |          | DWSG |
+HE        | Hessen                 | HE            | hes      | DWOH |
+BY        | Franken                |               | bay      | DWMO |
+BY        | Bayern                 | BY            | bay      | DWMS |
+SH        | Schleswig-Holstein     | SH            | shh      | DWHH |
+HH        | Hansestadt Hamburg     | HH            | shh      | DWHH |
+HB        | Hansestadt Bremen      |               | nds      | DWHG |
+NW        | Nordrhein-Westfalen    | **NRW**       | nrw      | DWEH |
+RP        | Rheinland-Pfalz        | RP            | rps      | DWOI |
+SL        | Saarland               | SL            | rps      | DWOI |
+BW        | Baden-Württemberg      | BW            | baw      | DWSG |
