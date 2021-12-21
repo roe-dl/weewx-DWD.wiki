@@ -43,3 +43,18 @@ Diese Namen sind durch Erfahrung ermittelt. Mir ist keine offizielle Liste bekan
 * Kreis Oder-Spree
 * Kreis Spree-Neiße
 * Stadt Cottbus 
+
+# Nordrhein-Westfalen
+
+* Hochsauerlandkreis
+* Rhein-Sieg-Kreis
+* Märkischer Kreis
+* Rheinisch-Bergischer Kreis
+* Kreis Höxter
+* Kreis Soest
+* StädteRegion Aachen
+* Kreis Siegen-Wittgenstein
+* Oberbergischer Kreis
+* Kreis Euskirchen
+* Kreis Olpe
+* Kreis Paderborn
