@@ -33,6 +33,7 @@ Diese Namen sind durch Erfahrung ermittelt. Mir ist keine offizielle Liste bekan
 * Kreis Jerichower Land
 * Kreis Stendal
 * Stadt Magdeburg
+* Stadt Halle (Saale)
 * Altmarkkreis Salzwedel
 
 # Brandenburg
@@ -43,6 +44,21 @@ Diese Namen sind durch Erfahrung ermittelt. Mir ist keine offizielle Liste bekan
 * Kreis Oder-Spree
 * Kreis Spree-Neiße
 * Stadt Cottbus 
+* Stadt Potsdam
+* Stadt Brandenburg
+* Stadt Frankfurt (Oder)
+
+# Mecklenburg-Vorpommern
+
+* Kreis Rostock - Küste
+* Kreis Rostock - Binnenland Nord
+* Kreis Nordwestmecklenburg - Küste
+* Kreis Nordwestmecklenburg - Binnenland
+* Kreis Vorpommern-Rügen - Küste
+* Kreis Vorpommern-Rügen - Binnenland
+* Kreis Vorpommern-Rügen - Insel Rügen
+* Kreis Mecklenburgische Seenplatte - Nord
+* Kreis Mecklenburgische Seenplatte - West
 
 # Nordrhein-Westfalen
 
