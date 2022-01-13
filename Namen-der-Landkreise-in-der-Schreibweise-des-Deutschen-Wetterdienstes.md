@@ -1,4 +1,4 @@
-Diese Namen sind durch Erfahrung ermittelt. Mir ist keine offizielle Liste bekannt.
+Eine Liste aller vom DWD verwendeten Bezeichnungen für Landkreise und Gemeinden kann beim DWD als CSV-Datei [warncellids.csv](https://www.dwd.de/DE/leistungen/opendata/help/warnungen/cap_warncellids_csv.html) heruntergeladen werden.
 
 # Sachsen
 
