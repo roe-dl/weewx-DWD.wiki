@@ -1,6 +1,6 @@
 In den Meldungen im CAP-Format ist das Wetterereignis durch einen Code beschrieben, der dort mit der Kennung II markiert ist. Die Codes haben folgende Bedeutung:
 
-== Warnungen ==
+## Warnungen
 
  II | type | c | event
 ---:|-----:|--:|--------------------------------------------------------------
@@ -57,7 +57,7 @@ In den Meldungen im CAP-Format ist das Wetterereignis durch einen Code beschrieb
  98 | None | 0 | Test-Warnung
  99 | None | 0 | Test-Unwetterwarnung
 
-== Küsten-Warnungen ==
+## Küsten-Warnungen
 
  II | type | c | event
 ---:|-----:|--:|--------------------------------------------------------------
@@ -65,7 +65,7 @@ In den Meldungen im CAP-Format ist das Wetterereignis durch einen Code beschrieb
  12 |    1 | 1 | Wind
  13 |    1 | 1 | Sturm
 
-== Hochsee-Warnungen ==
+## Hochsee-Warnungen
 
  II | type | c | event
 ---:|-----:|--:|--------------------------------------------------------------
@@ -73,7 +73,7 @@ In den Meldungen im CAP-Format ist das Wetterereignis durch einen Code beschrieb
  15 |    1 | 2 | Sturm
  16 |    1 | 2 | schwerer Sturm
 
-== Medizin-Meteorologische Warnungen ==
+## Medizin-Meteorologische Warnungen
 
  II | type | c | event
 ---:|-----:|--:|--------------------------------------------------------------
@@ -81,7 +81,7 @@ In den Meldungen im CAP-Format ist das Wetterereignis durch einen Code beschrieb
 247 |    8 | 3 | starke Hitze
 248 |    8 | 3 | extreme Hitze
 
-== Vorabinformationen Unwetter ==
+## Vorabinformationen Unwetter
 
  II | type | c | event
 ---:|-----:|--:|--------------------------------------------------------------
