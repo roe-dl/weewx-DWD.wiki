@@ -28,17 +28,23 @@ warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles |
 
 # Sachsen-Anhalt
 
-* Kreis Börde
-* Burgenlandkreis
-* Kreis Harz - Bergland (Oberharz)
-* Kreis Harz - Tiefland
-* Kreis Mansfeld-Südharz
-* Saalekreis
-* Kreis Jerichower Land
-* Kreis Stendal
-* Stadt Magdeburg
-* Stadt Halle (Saale)
-* Altmarkkreis Salzwedel
+warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles |
+-----------|------------------------------|
+115001000  | Stadt Dessau-Roßlau
+115002000  | Stadt Halle (Saale)
+115003000  | Stadt Magdeburg
+115081000  | Altmarkkreis Salzwedel
+115082000  | Kreis Anhalt-Bitterfeld
+115083000  | Kreis Börde
+115084000  | Burgenlandkreis
+915085002  | Kreis Harz - Bergland (Oberharz)
+915085001  | Kreis Harz - Tiefland
+115086000  | Kreis Jerichower Land
+115087000  | Kreis Mansfeld-Südharz
+115088000  | Saalekreis
+115089000  | Salzlandkreis
+115090000  | Kreis Stendal
+115091000  | Kreis Wittenberg
 
 # Brandenburg
 
