@@ -1,24 +1,24 @@
 Der Deutsche Wetterdienst (DWD) hält sich nicht an die genormten Abkürzungen der Bundesländer, sondern kocht sein eigenes Süppchen, und das noch nicht einmal einheitlich.
 
-ISO3166-2 | Bundesland             | warnings.json | Warnlage | VHDL |
-----------|------------------------|---------------|----------|------|
-SN        | Sachsen                | SN            | sac      | DWLG |
-ST        | Sachsen-Anhalt         | **SA**        | saa      | DWLH |
-TH        | Thüringen              | TH            | thu      | DWLI |
-BB        | Brandenburg            | BB            | bb       | DWPG |
-BE        | Berlin                 |               | bb       | DWPG |
-MV        | Mecklenburg-Vorpommern | MV            | mv       | DWPH |
-NI        | Niedersachsen          | **NS**        | nds      | DWHG |
-HE        | Hessen                 | HE            | hes      | DWOH |
-BY        | Franken                |               | bay      | DWMO |
-BY        | Bayern                 | BY            | bay      | DWMS |
-SH        | Schleswig-Holstein     | SH            | shh      | DWHH |
-HH        | Hansestadt Hamburg     | HH            | shh      | DWHH |
-HB        | Hansestadt Bremen      |               | nds      | DWHG |
-NW        | Nordrhein-Westfalen    | **NRW**       | nrw      | DWEH |
-RP        | Rheinland-Pfalz        | RP            | rps      | DWOI |
-SL        | Saarland               | SL            | rps      | DWOI |
-BW        | Baden-Württemberg      | BW            | baw      | DWSG |
+ISO3166-2 | Bundesland             | warnings.json | Warnlage | VHDL | warncellid |
+----------|------------------------|---------------|----------|------|------------|
+SN        | Sachsen                | SN            | sac      | DWLG | 914000000  |
+ST        | Sachsen-Anhalt         | **SA**        | saa      | DWLH | 915000000  |
+TH        | Thüringen              | TH            | thu      | DWLI | 916000000  |
+BB        | Brandenburg            | BB            | bb       | DWPG | 912000000  |
+BE        | Berlin                 |               | bb       | DWPG | 911000000  |
+MV        | Mecklenburg-Vorpommern | MV            | mv       | DWPH | 913000000  |
+NI        | Niedersachsen          | **NS**        | nds      | DWHG | 903000000  |
+HE        | Hessen                 | HE            | hes      | DWOH | 906000000  |
+BY        | Franken                |               | bay      | DWMO |            |
+BY        | Bayern                 | BY            | bay      | DWMS | (909000000)|
+SH        | Schleswig-Holstein     | SH            | shh      | DWHH | 901000000  |
+HH        | Hansestadt Hamburg     | HH            | shh      | DWHH | 902000000  |
+HB        | Hansestadt Bremen      |               | nds      | DWHG | 904000000  |
+NW        | Nordrhein-Westfalen    | **NRW**       | nrw      | DWEH | 905000000  |
+RP        | Rheinland-Pfalz        | RP            | rps      | DWOI | 907000000  |
+SL        | Saarland               | SL            | rps      | DWOI | 910000000  |
+BW        | Baden-Württemberg      | BW            | baw      | DWSG | 908000000  |
 
 # Verweise
 
