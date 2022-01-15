@@ -2,25 +2,27 @@ Eine Liste aller vom DWD verwendeten Bezeichnungen für Landkreise und Gemeinden
 
 # Sachsen
 
-* Stadt Leipzig
-* Kreis Leipzig
-* Stadt Dresden
-* Stadt Chemnitz
-* Kreis Mittelsachsen - Tiefland
-* Kreis Mittelsachsen - Bergland
-* Kreis Sächsische Schweiz-Osterzgebirge - Tiefland
-* Kreis Sächsische Schweiz-Osterzgebirge - westelbisches Bergland
-* Kreis Sächsische Schweiz-Osterzgebirge - ostelbisches Bergland
-* Kreis Görlitz - Tiefland
-* Kreis Görlitz - Bergland
-* Kreis Meißen
-* Kreis Bautzen - Tiefland
-* Kreis Bautzen - Bergland
-* Erzgebirgskreis
-* Kreis Zwickau - Tiefland
-* Kreis Zwickau - Bergland
-* Vogtlandkreis - Tiefland
-* Vogtlandkreis - Bergland
+warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles |
+-----------|------------------------------|
+114713000  | Stadt Leipzig
+114729000  | Kreis Leipzig
+114612000  | Stadt Dresden
+114511000  | Stadt Chemnitz
+914522001  | Kreis Mittelsachsen - Tiefland
+914522002  | Kreis Mittelsachsen - Bergland
+914628001  | Kreis Sächsische Schweiz-Osterzgebirge - Tiefland
+914628002  | Kreis Sächsische Schweiz-Osterzgebirge - westelbisches Bergland
+914628003  | Kreis Sächsische Schweiz-Osterzgebirge - ostelbisches Bergland
+914626001  | Kreis Görlitz - Tiefland
+914626002  | Kreis Görlitz - Bergland
+114627000  | Kreis Meißen
+914625001  | Kreis Bautzen - Tiefland
+914625002  | Kreis Bautzen - Bergland
+114521000  | Erzgebirgskreis
+914524001  | Kreis Zwickau - Tiefland
+914524002  | Kreis Zwickau - Bergland
+914523001  | Vogtlandkreis - Tiefland
+914523002  | Vogtlandkreis - Bergland
 
 # Sachsen-Anhalt
 
