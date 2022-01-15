@@ -23,6 +23,8 @@ warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles |
 914524002  | Kreis Zwickau - Bergland
 914523001  | Vogtlandkreis - Tiefland
 914523002  | Vogtlandkreis - Bergland
+914730001  | Kreis Nordsachsen - Nord
+914730002  | Kreis Nordsachsen - Süd
 
 # Sachsen-Anhalt
 
