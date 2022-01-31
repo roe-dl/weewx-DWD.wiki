@@ -39,6 +39,10 @@ Gewitter | thunderstorm.png | ![Gewitter](https://www.woellsdorf-wetter.de/image
 Wind | wind.png | ![Wind](https://www.woellsdorf-wetter.de/images/wind.png) | ![Wind](https://belchertownweather.com/images/wind.png)
 Nebel | fog.png | ![Nebel](https://www.woellsdorf-wetter.de/images/fog.png) | ![Nebel](https://belchertownweather.com/images/fog.png)
 
+## DWD-Symbole
+
+Der Deutsche Wetterdienst bietet ein deutlich detaillierteren Satz von Symbolen an, der mehr Wetterzustände einzeln darstellt.
+
 # Quellen
 
 * [Belchertown-Symbole](https://github.com/poblabs/weewx-belchertown)
