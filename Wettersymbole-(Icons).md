@@ -41,7 +41,7 @@ Nebel | 49, 45 | fog.png | ![Nebel](https://www.woellsdorf-wetter.de/images/fog.
 
 ## DWD-Symbole
 
-Der Deutsche Wetterdienst bietet ein deutlich detaillierteren Satz von Symbolen an, der mehr Wetterzustände einzeln darstellt.
+Der Deutsche Wetterdienst bietet einen deutlich detaillierteren Satz von Symbolen an, der mehr Wetterzustände einzeln darstellt. Auch hier gilt, daß die Symbole nur zur Darstellung von Daten verwendet werden dürfen, die vom DWD stammen.
 
 Ereignis | ww | Dateiname | Symbol
 ---------|----|-----------|-------
@@ -50,6 +50,10 @@ starker gefrierender (Sprüh)Regen | 57, 67| 67.png | <img src="https://www.woel
 leichter gefrierender (Sprüh)Regen | 56, 66 | 66.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/66.png" width="100" alt="Sprühregen" />
 starker Schneeschauer | 86 | 86.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/86.png" width="100" alt="Schneeschauer" />
 leichter Schneeschauer | 85 | 85.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/85.png" width="100" alt="Schneeschauer" />
+starker Schneeregenschauer | 84 | 84.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/84.png" width="100" alt="Schneeregenschauer" />
+leichter Schneeregenschauer | 83 | 83.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/83.png" width="100" alt="Schneeregenschauer" />
+starker Regenschauer | 82, 81 | 82.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/82.png" width="100" alt="Regenschauer" />
+leichter Regenschauer | 80 | 80.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/80.png" width="100" alt="Regenschauer" />
 
 Die Liste ist noch nicht vollständig.
 
