@@ -33,5 +33,5 @@ Nebel | fog.png | ![Nebel](https://www.woellsdorf-wetter.de/images/fog.png) | ![
 
 # Quellen
 
-* [https://github.com/poblabs/weewx-belchertown](Belchertown-Symbole)
-* [https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/piktogramm_node.html](Wettersymbole des Deutschen Wetterdienstes)
+* [Belchertown-Symbole](https://github.com/poblabs/weewx-belchertown)
+* [Wettersymbole des Deutschen Wetterdienstes](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/piktogramm_node.html)
