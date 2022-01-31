@@ -43,7 +43,7 @@ Nebel | 49, 45 | fog.png | ![Nebel](https://www.woellsdorf-wetter.de/images/fog.
 
 Der Deutsche Wetterdienst bietet einen deutlich detaillierteren Satz von Symbolen an, der mehr Wetterzustände einzeln darstellt. Auch hier gilt, daß die Symbole nur zur Darstellung von Daten verwendet werden dürfen, die vom DWD stammen.
 
-Nur Ereignisse und Symbole, bei denen in der Spalte "MOSMIX-Priorität" eine Zahl steht, können in MOXMIX-Wettervorhersagen auch vorkommen. Wenn mehrere Ereignisse zutreffen, wird das Symbol des Ereignisses mit der höchsten Priorität ausgewählt.
+Nur Ereignisse und Symbole, bei denen in der Spalte "MOSMIX-Priorität" eine Zahl steht, können in MOSMIX-Wettervorhersagen auch vorkommen. Wenn mehrere Ereignisse zutreffen, wird das Symbol des Ereignisses mit der höchsten Priorität ausgewählt.
 
 Ereignis | ww | Dateiname | Symbol | MOSMIX-Priorität
 ---------|----|-----------|--------|------------------
