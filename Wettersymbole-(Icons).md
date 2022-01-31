@@ -29,15 +29,15 @@ Der Deutsche Wetterdienst stellt Symbole bereit, die bei der Darstellung von Dat
 
 ## Belchertown-Symbole
 
-Ereignis | Dateiname | Symbol | Symbol (neu)
----------|-----------|--------|--------------|
-Nieselregen, Sprühregen | drizzle.png | ![Nieselregen](https://www.woellsdorf-wetter.de/images/drizzle.png) | ![Nieselregen](https://belchertownweather.com/images/drizzle.png)
-Regen | rain.png | ![Regen](https://www.woellsdorf-wetter.de/images/rain.png) | ![Regen](https://belchertownweather.com/images/rain.png)
-Schneeregen | sleet.png | ![Schneeregen](https://www.woellsdorf-wetter.de/images/sleet.png) | ![Schneeregen](https://belchertownweather.com/images/sleet.png)
-Schnee | snow.png | ![Schnee](https://www.woellsdorf-wetter.de/images/snow.png) | ![Schnee](https://belchertownweather.com/images/snow.png)
-Gewitter | thunderstorm.png | ![Gewitter](https://www.woellsdorf-wetter.de/images/thunderstorm.png) | ![Gewitter](https://belchertownweather.com/images/thunderstorm.png)
-Wind | wind.png | ![Wind](https://www.woellsdorf-wetter.de/images/wind.png) | ![Wind](https://belchertownweather.com/images/wind.png)
-Nebel | fog.png | ![Nebel](https://www.woellsdorf-wetter.de/images/fog.png) | ![Nebel](https://belchertownweather.com/images/fog.png)
+Ereignis | ww | Dateiname | Symbol | Symbol (neu)
+---------|----|-----------|--------|--------------|
+Nieselregen, Sprühregen | 55, 53, 51 | drizzle.png | ![Nieselregen](https://www.woellsdorf-wetter.de/images/drizzle.png) | ![Nieselregen](https://belchertownweather.com/images/drizzle.png)
+Regen | 82, 81, 80, 65, 63, 61 | rain.png | ![Regen](https://www.woellsdorf-wetter.de/images/rain.png) | ![Regen](https://belchertownweather.com/images/rain.png)
+Schneeregen | 57, 56, 67, 66, 84, 83, 69, 68 | sleet.png | ![Schneeregen](https://www.woellsdorf-wetter.de/images/sleet.png) | ![Schneeregen](https://belchertownweather.com/images/sleet.png)
+Schnee | 86, 85, 75, 73, 71 | snow.png | ![Schnee](https://www.woellsdorf-wetter.de/images/snow.png) | ![Schnee](https://belchertownweather.com/images/snow.png)
+Gewitter | 95 | thunderstorm.png | ![Gewitter](https://www.woellsdorf-wetter.de/images/thunderstorm.png) | ![Gewitter](https://belchertownweather.com/images/thunderstorm.png)
+Wind | | wind.png | ![Wind](https://www.woellsdorf-wetter.de/images/wind.png) | ![Wind](https://belchertownweather.com/images/wind.png)
+Nebel | 49, 45 | fog.png | ![Nebel](https://www.woellsdorf-wetter.de/images/fog.png) | ![Nebel](https://belchertownweather.com/images/fog.png)
 
 ## DWD-Symbole
 
