@@ -20,9 +20,9 @@ bedeckt, trüb | ![bedeckt](https://www.woellsdorf-wetter.de/images/cloudy.png) 
 
 Der Deutsche Wetterdienst stellt Symbole bereit, die bei der Darstellung von Daten des Deutschen Wetterdienstes (und nur da) verwendet werden dürfen.
 
- wolkenlos, sonnig klar | leicht bewölkt | stark bewölkt | bedeckt, trüb |
+ wolkenlos, sonnig, klar | leicht bewölkt | stark bewölkt | bedeckt, trüb |
 ------------------------|----------------|---------------|---------------|
- <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/0-8.png" width="150px" alt="klar"> | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/2-8.png" width="150px" alt="leicht bewölkt"> | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/5-8.png" width="150px" alt="stark bewölkt"> | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/8-8.png" width="150px" alt="bedeckt">
+ <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/0-8.png" width="100px" alt="klar" /> | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/2-8.png" width="100px" alt="leicht bewölkt" /> | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/5-8.png" width="100px" alt="stark bewölkt" /> | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/8-8.png" width="100px" alt="bedeckt" />
 0-8.png | 2-8.png | 5-8.png | 8-8.png
 
 # Wetterzustände
@@ -42,6 +42,16 @@ Nebel | 49, 45 | fog.png | ![Nebel](https://www.woellsdorf-wetter.de/images/fog.
 ## DWD-Symbole
 
 Der Deutsche Wetterdienst bietet ein deutlich detaillierteren Satz von Symbolen an, der mehr Wetterzustände einzeln darstellt.
+
+Ereignis | ww | Dateiname | Symbol
+---------|----|-----------|-------
+Gewitter | 95 | 27.png    | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/27.png" width="100" alt="Gewitter" />
+starker gefrierender (Sprüh)Regen | 57, 67| 67.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/67.png" width="100" alt="Sprühregen" />
+leichter gefrierender (Sprüh)Regen | 56, 66 | 66.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/66.png" width="100" alt="Sprühregen" />
+starker Schneeschauer | 86 | 86.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/86.png" width="100" alt="Schneeschauer" />
+leichter Schneeschauer | 85 | 85.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/85.png" width="100" alt="Schneeschauer" />
+
+Die Liste ist noch nicht vollständig.
 
 # Quellen
 
