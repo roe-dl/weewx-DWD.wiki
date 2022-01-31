@@ -46,6 +46,7 @@ Der Deutsche Wetterdienst bietet einen deutlich detaillierteren Satz von Symbole
 Ereignis | ww | Dateiname | Symbol
 ---------|----|-----------|-------
 Gewitter | 95 | 27.png    | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/27.png" width="100" alt="Gewitter" />
+Gewitter ohne Regen | | 26.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/26.png" width="100" alt="Gewitter" />
 starker gefrierender (Sprüh)Regen | 57, 67| 67.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/67.png" width="100" alt="Sprühregen" />
 leichter gefrierender (Sprüh)Regen | 56, 66 | 66.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/66.png" width="100" alt="Sprühregen" />
 starker Schneeschauer | 86 | 86.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/86.png" width="100" alt="Schneeschauer" />
