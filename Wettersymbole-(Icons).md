@@ -71,6 +71,7 @@ Nebel mit Reifansatz | 49 | 48.png | <img src="https://www.woellsdorf-wetter.de/
 Nebel | 45 | 40.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/40.png" width="100" alt="Nebel" />
 Hagel | | 17.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/17.png" width="100" alt="Hagel" />
 Wind | | 18.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/18.png" width="100" alt="Wind" />
+Glätte | | eis.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/eis.png" width="100" alt="Glätte" />
 
 # Quellen
 
