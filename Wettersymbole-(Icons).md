@@ -1,5 +1,9 @@
 # Bewölkung
 
+Die Bewölkung wird von den Meteorologen in Achteln gemessen: 0/8 entspricht wolkenlosem Himmel, 8/8 vollständig bedecktem Himmel. Bei den Symbolen für Nicht-Meteorologen, die hier verwendet werden, hat die Einteilung weniger Stufen. 
+
+Die Bewölkungssymbole werden nur benutzt, wenn keine Wetterereignisse zu symbolisieren sind.
+
 ## Belchertown-Symbole (ursprüngliche Version)
 
 Himmel | Tag | Nacht |
