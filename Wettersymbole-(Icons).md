@@ -64,6 +64,8 @@ mäßiger (Sprüh)Regen | 53, 63 | 8.png | <img src="https://www.woellsdorf-wett
 leichter (Sprüh)Regen | 51, 61 | 7.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/7.png" width="100" alt="Regen" />
 Nebel mit Reifansatz | 49 | 48.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/48.png" width="100" alt="Nebel/Reif" />
 Nebel | 45 | 40.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/40.png" width="100" alt="Nebel" />
+Hagel | | 17.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/17.png" width="100" alt="Hagel" />
+Wind | | 18.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/18.png" width="100" alt="Wind" />
 
 # Quellen
 
