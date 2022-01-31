@@ -30,3 +30,8 @@ Schnee | snow.png | ![Schnee](https://www.woellsdorf-wetter.de/images/snow.png) 
 Gewitter | thunderstorm.png | ![Gewitter](https://www.woellsdorf-wetter.de/images/thunderstorm.png) | ![Gewitter](https://belchertownweather.com/images/thunderstorm.png)
 Wind | wind.png | ![Wind](https://www.woellsdorf-wetter.de/images/wind.png) | ![Wind](https://belchertownweather.com/images/wind.png)
 Nebel | fog.png | ![Nebel](https://www.woellsdorf-wetter.de/images/fog.png) | ![Nebel](https://belchertownweather.com/images/fog.png)
+
+# Quellen
+
+* [https://github.com/poblabs/weewx-belchertown](Belchertown-Symbole)
+* [https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/piktogramm_node.html](Wettersymbole des Deutschen Wetterdienstes (DWD))
