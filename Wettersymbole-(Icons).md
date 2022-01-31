@@ -45,7 +45,10 @@ Der Deutsche Wetterdienst bietet einen deutlich detaillierteren Satz von Symbole
 
 Ereignis | ww | Dateiname | Symbol
 ---------|----|-----------|-------
+Gewitter | | 28.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/28.png" width="100" alt="Gewitter" />
 Gewitter | 95 | 27.png    | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/27.png" width="100" alt="Gewitter" />
+Gewitter mit Hagel | | 30.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/30.png" width="100" alt="Gewitter/Hagel" />
+Gewitter mit Hagel | | 29.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/29.png" width="100" alt="Gewitter/Hagel" />
 Gewitter ohne Regen | | 26.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/26.png" width="100" alt="Gewitter" />
 starker gefrierender (Sprüh)Regen | 57, 67| 67.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/67.png" width="100" alt="Sprühregen" />
 leichter gefrierender (Sprüh)Regen | 56, 66 | 66.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/66.png" width="100" alt="Sprühregen" />
@@ -55,6 +58,7 @@ starker Schneeregenschauer | 84 | 84.png | <img src="https://www.woellsdorf-wett
 leichter Schneeregenschauer | 83 | 83.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/83.png" width="100" alt="Schneeregenschauer" />
 starker Regenschauer | 82, 81 | 82.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/82.png" width="100" alt="Regenschauer" />
 leichter Regenschauer | 80 | 80.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/80.png" width="100" alt="Regenschauer" />
+Hagelschauer | | 88.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/88.png" width="100" alt="Hagelschauer" />
 starker Schneefall | 75 | 16.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/16.png" width="100" alt="Schneefall" />
 mäßiger Schneefall | 73 | 15.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/15.png" width="100" alt="Schneefall" />
 leichter Schneefall | 71 | 14.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/14.png" width="100" alt="Schneefall" />
