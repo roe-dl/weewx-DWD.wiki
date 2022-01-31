@@ -6,6 +6,8 @@ Die Bewölkungssymbole werden nur benutzt, wenn keine Wetterereignisse zu symbol
 
 ## Belchertown-Symbole (ursprüngliche Version)
 
+Diese Symbole sind Bestandteil der Belchertown-Skin für WeeWX. 
+
 Himmel | Tag | Nacht |
 -------|----|-------|
 wolkenlos, sonnig, klar | ![klar, Tag](https://www.woellsdorf-wetter.de/images/clear-day.png) clear-day.png | ![klar, Nacht](https://www.woellsdorf-wetter.de/images/clear-night.png) clear-night.png
@@ -15,6 +17,8 @@ stark bewölkt | ![stark bewölkt, Tag](https://www.woellsdorf-wetter.de/images/
 bedeckt, trüb | ![bedeckt](https://www.woellsdorf-wetter.de/images/cloudy.png) cloudy.png | wie Tag
 
 ## DWD-Symbole
+
+Der Deutsche Wetterdienst stellt Symbole bereit, die bei der Darstellung von Daten des Deutschen Wetterdienstes (und nur da) verwendet werden dürfen.
 
  wolkenlos, sonnig klar | leicht bewölkt | stark bewölkt | bedeckt, trüb |
 ------------------------|----------------|---------------|---------------|
