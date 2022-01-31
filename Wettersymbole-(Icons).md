@@ -54,8 +54,16 @@ starker Schneeregenschauer | 84 | 84.png | <img src="https://www.woellsdorf-wett
 leichter Schneeregenschauer | 83 | 83.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/83.png" width="100" alt="Schneeregenschauer" />
 starker Regenschauer | 82, 81 | 82.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/82.png" width="100" alt="Regenschauer" />
 leichter Regenschauer | 80 | 80.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/80.png" width="100" alt="Regenschauer" />
-
-Die Liste ist noch nicht vollständig.
+starker Schneefall | 75 | 16.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/16.png" width="100" alt="Schneefall" />
+mäßiger Schneefall | 73 | 15.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/15.png" width="100" alt="Schneefall" />
+leichter Schneefall | 71 | 14.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/14.png" width="100" alt="Schneefall" />
+starker Schneeregen | 69 | 13.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/13.png" width="100" alt="Schneeregen" />
+leichter Schneeregen | 68 | 12.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/12.png" width="100" alt="Schneeregen" />
+starker (Sprüh)Regen | 55, 65 | 9.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/9.png" width="100" alt="Regen" />
+mäßiger (Sprüh)Regen | 53, 63 | 8.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/8.png" width="100" alt="Regen" />
+leichter (Sprüh)Regen | 51, 61 | 7.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/7.png" width="100" alt="Regen" />
+Nebel mit Reifansatz | 49 | 48.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/48.png" width="100" alt="Nebel/Reif" />
+Nebel | 45 | 40.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons/40.png" width="100" alt="Nebel" />
 
 # Quellen
 
