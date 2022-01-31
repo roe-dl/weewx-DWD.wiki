@@ -19,14 +19,14 @@ bedeckt, trüb | ![bedeckt](https://www.woellsdorf-wetter.de/images/cloudy.png) 
 
 # Wetterzustände
 
-## Belchertown-Symbole (ursprüngliche Version)
+## Belchertown-Symbole
 
-Ereignis | Symbol |
----------|--------|
-Nieselregen, Sprühregen | ![Nieselregen](https://www.woellsdorf-wetter.de/images/drizzle.png) drizzle.png
-Regen | ![Regen](https://www.woellsdorf-wetter.de/images/rain.png) rain.png
-Schneeregen | ![Schneeregen](https://www.woellsdorf-wetter.de/images/sleet.png) sleet.png
-Schnee | ![Schnee](https://www.woellsdorf-wetter.de/images/snow.png) snow.png
-Gewitter | ![Gewitter](https://www.woellsdorf-wetter.de/images/thunderstorm.png) thunderstorm.png
-Wind | ![Wind](https://www.woellsdorf-wetter.de/images/wind.png) wind.png
-Nebel | ![Nebel](https://www.woellsdorf-wetter.de/images/fog.png) fog.png
+Ereignis | Dateiname | Symbol | Symbol (neu)
+---------|-----------|--------|--------------|
+Nieselregen, Sprühregen | drizzle.png | ![Nieselregen](https://www.woellsdorf-wetter.de/images/drizzle.png) | ![Nieselregen](https://belchertownweather.com/images/drizzle.png)
+Regen | rain.png | ![Regen](https://www.woellsdorf-wetter.de/images/rain.png) | ![Regen](https://belchertownweather.com/images/rain.png)
+Schneeregen | sleet.png | ![Schneeregen](https://www.woellsdorf-wetter.de/images/sleet.png) | ![Schneeregen](https://belchertownweather.com/images/sleet.png)
+Schnee | snow.png | ![Schnee](https://www.woellsdorf-wetter.de/images/snow.png) | ![Schnee](https://belchertownweather.com/images/snow.png)
+Gewitter | thunderstorm.png | ![Gewitter](https://www.woellsdorf-wetter.de/images/thunderstorm.png) | ![Gewitter](https://belchertownweather.com/images/thunderstorm.png)
+Wind | wind.png | ![Wind](https://www.woellsdorf-wetter.de/images/wind.png) | ![Wind](https://belchertownweather.com/images/wind.png)
+Nebel | fog.png | ![Nebel](https://www.woellsdorf-wetter.de/images/fog.png) | ![Nebel](https://belchertownweather.com/images/fog.png)
