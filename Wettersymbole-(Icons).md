@@ -84,3 +84,6 @@ Glätte | | eis.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons
 # Verweise
 
 * [Bewölkung](https://www.woellsdorf-wetter.de/info/clouds.html)
+* [Christoph Hartmann: Wie ist das Wetter (ww)? DWD, Offenbach, 2016](https://www.dwd.de/DE/wetter/thema_des_tages/2016/2/7.html)
+* [Wettercodes (ww) in CAP-Warnungen](https://www.dwd.de/DE/leistungen/opendata/help/warnungen/warning_codes_pdf.pdf?__blob=publicationFile&v=5)
+
