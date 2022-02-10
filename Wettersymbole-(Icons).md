@@ -80,3 +80,7 @@ Glätte | | eis.png | <img src="https://www.woellsdorf-wetter.de/dwd/wettericons
 
 * [Belchertown-Symbole](https://github.com/poblabs/weewx-belchertown)
 * [Wettersymbole des Deutschen Wetterdienstes](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/piktogramm_node.html)
+
+# Verweise
+
+* [Bewölkung](https://www.woellsdorf-wetter.de/info/clouds.html)
