@@ -9,17 +9,18 @@ BB        | Brandenburg            | BB            | bb       | DWPG | 912000000
 BE        | Berlin                 |               | bb       | DWPG | 911000000  |
 MV        | Mecklenburg-Vorpommern | MV            | mv       | DWPH | 913000000  |
 NI        | Niedersachsen          | **NS**        | nds      | DWHG | 903000000  |
-HE        | Hessen                 | HE            | hes      | DWOH | 906000000  |
+HE        | Hessen                 | HE            | hes      | DWEG (2.) | 906000000  |
 BY        | Bayern                 | BY            | bay      | DWMG (1.) | 909000000  |
 SH        | Schleswig-Holstein     | SH            | shh      | DWHH | 901000000  |
 HH        | Hansestadt Hamburg     | HH            | shh      | DWHH | 902000000  |
 HB        | Hansestadt Bremen      |               | nds      | DWHG | 904000000  |
 NW        | Nordrhein-Westfalen    | **NRW**       | nrw      | DWEH | 905000000  |
-RP        | Rheinland-Pfalz        | RP            | rps      | DWOI | 907000000  |
+RP        | Rheinland-Pfalz        | RP            | rps      | DWEI (2.) | 907000000  |
 SL        | Saarland               | SL            | rps      | DWOI | 910000000  |
 BW        | Baden-Württemberg      | BW            | baw      | DWSG | 908000000  |
 
 1) Früher waren Bayern (DWMS) und Franken (DWMO) getrennt. Das scheint jetzt zu einem Eintrag (DWMG) zusammengefaßt worden zu sein.
+2) Früher für Hessen: DWOH, Pfalz/Saarland: DWOI
 
 # Verweise
 
