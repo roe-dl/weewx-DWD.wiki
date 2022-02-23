@@ -86,29 +86,28 @@ warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles |
 * Kreis Paderborn
 * Bonn
 
-Hessen
-106432000 Kreis Darmstadt-Dieburg und Stadt Darmstadt
 
-106412000 Stadt Frankfurt am Main
+# Hessen
 
-106631000 Kreis Fulda
-
-106414000 Stadt Wiesbaden
-106431000 Kreis Bergstraße
-106437000 Odenwaldkreis
-106433000 Kreis Groß-Gerau
-106439000 Rheingau-Taunus-Kreis
-106436000 Main-Taunus-Kreis
-106533000 Kreis Limburg-Weilburg
-106434000 Hochtaunuskreis
-106438000 Kreis und Stadt Offenbach
-106440000 Wetteraukreis
-106435000 Main-Kinzig-Kreis
-106535000 Vogelsbergkreis
-106531000 Kreis Gießen
-106534000 Kreis Marburg-Biedenkopf
-106634000 Schwalm-Eder-Kreis
-106632000 Kreis Hersfeld-Rotenburg
-106635000 Kreis Waldeck-Frankenberg
-106636000 Werra-Meißner-Kreis
-906633999 Kreis und Stadt Kassel
+* 106432000 Kreis Darmstadt-Dieburg und Stadt Darmstadt
+* 106412000 Stadt Frankfurt am Main
+* 106631000 Kreis Fulda
+* 106414000 Stadt Wiesbaden
+* 106431000 Kreis Bergstraße
+* 106437000 Odenwaldkreis
+* 106433000 Kreis Groß-Gerau
+* 106439000 Rheingau-Taunus-Kreis
+* 106436000 Main-Taunus-Kreis
+* 106533000 Kreis Limburg-Weilburg
+* 106434000 Hochtaunuskreis
+* 106438000 Kreis und Stadt Offenbach
+* 106440000 Wetteraukreis
+* 106435000 Main-Kinzig-Kreis
+* 106535000 Vogelsbergkreis
+* 106531000 Kreis Gießen
+* 106534000 Kreis Marburg-Biedenkopf
+* 106634000 Schwalm-Eder-Kreis
+* 106632000 Kreis Hersfeld-Rotenburg
+* 106635000 Kreis Waldeck-Frankenberg
+* 106636000 Werra-Meißner-Kreis
+* 906633999 Kreis und Stadt Kassel
