@@ -3,7 +3,7 @@ Eine Liste aller vom DWD verwendeten Bezeichnungen für Landkreise und Gemeinden
 # Sachsen
 
 warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
------------|------------------------------|
+-----------|--------------------------------------------------|------------|
 114713000  | Stadt Leipzig | 147130000000
 114729000  | Kreis Leipzig | 147290000000
 114612000  | Stadt Dresden | 146120000000
