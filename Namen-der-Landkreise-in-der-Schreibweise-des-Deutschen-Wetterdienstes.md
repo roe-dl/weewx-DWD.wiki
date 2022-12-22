@@ -2,29 +2,29 @@ Eine Liste aller vom DWD verwendeten Bezeichnungen für Landkreise und Gemeinden
 
 # Sachsen
 
-warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles |
+warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
 -----------|------------------------------|
-114713000  | Stadt Leipzig
-114729000  | Kreis Leipzig
-114612000  | Stadt Dresden
-114511000  | Stadt Chemnitz
-914522001  | Kreis Mittelsachsen - Tiefland
-914522002  | Kreis Mittelsachsen - Bergland
-914628001  | Kreis Sächsische Schweiz-Osterzgebirge - Tiefland
-914628002  | Kreis Sächsische Schweiz-Osterzgebirge - westelbisches Bergland
-914628003  | Kreis Sächsische Schweiz-Osterzgebirge - ostelbisches Bergland
-914626001  | Kreis Görlitz - Tiefland
-914626002  | Kreis Görlitz - Bergland
-114627000  | Kreis Meißen
-914625001  | Kreis Bautzen - Tiefland
-914625002  | Kreis Bautzen - Bergland
-114521000  | Erzgebirgskreis
-914524001  | Kreis Zwickau - Tiefland
-914524002  | Kreis Zwickau - Bergland
-914523001  | Vogtlandkreis - Tiefland
-914523002  | Vogtlandkreis - Bergland
-914730001  | Kreis Nordsachsen - Nord
-914730002  | Kreis Nordsachsen - Süd
+114713000  | Stadt Leipzig | 147130000000
+114729000  | Kreis Leipzig | 147290000000
+114612000  | Stadt Dresden | 146120000000
+114511000  | Stadt Chemnitz | 145110000000
+914522001  | Kreis Mittelsachsen - Tiefland | 145220000000
+914522002  | Kreis Mittelsachsen - Bergland | 145220000000
+914628001  | Kreis Sächsische Schweiz-Osterzgebirge - Tiefland | 146280000000
+914628002  | Kreis Sächsische Schweiz-Osterzgebirge - westelbisches Bergland | 146280000000
+914628003  | Kreis Sächsische Schweiz-Osterzgebirge - ostelbisches Bergland | 146280000000
+914626001  | Kreis Görlitz - Tiefland | 146260000000
+914626002  | Kreis Görlitz - Bergland | 146260000000
+114627000  | Kreis Meißen | 146270000000
+914625001  | Kreis Bautzen - Tiefland | 146250000000
+914625002  | Kreis Bautzen - Bergland | 146250000000
+114521000  | Erzgebirgskreis | 145210000000
+914524001  | Kreis Zwickau - Tiefland | 145240000000
+914524002  | Kreis Zwickau - Bergland | 145240000000
+914523001  | Vogtlandkreis - Tiefland | 145230000000
+914523002  | Vogtlandkreis - Bergland | 145230000000
+914730001  | Kreis Nordsachsen - Nord | 147300000000
+914730002  | Kreis Nordsachsen - Süd | 147300000000
 
 # Sachsen-Anhalt
 
