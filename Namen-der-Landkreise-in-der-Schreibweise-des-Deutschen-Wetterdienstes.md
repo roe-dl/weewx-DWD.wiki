@@ -48,6 +48,34 @@ warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
 115090000  | Kreis Stendal | 150900000000
 115091000  | Kreis Wittenberg | 150910000000
 
+# Thüringen
+
+warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
+-----------|------------------------------|--------|
+116051000 | Stadt Erfurt | 160510000000
+116052000 | Stadt Gera | 160520000000
+116053000 | Stadt Jena | 160530000000
+116054000 | Stadt Suhl | 160540000000
+116055000 | Stadt Weimar | 160550000000
+116056000 | Stadt Eisenach | 160560000000
+116061000 | Kreis Eichsfeld | 160610000000
+116062000 | Kreis Nordhausen | 160620000000
+116063000 | Wartburgkreis | 160630000000
+116064000 | Unstrut-Hainich-Kreis | 160640000000
+116065000 | Kyffhäuserkreis | 160650000000
+116066000 | Kreis Schmalkalden-Meiningen | 160660000000
+116067000 | Kreis Gotha | 160670000000
+116068000 | Kreis Sömmerda | 160680000000
+116069000 | Kreis Hildburghausen | 160690000000
+116070000 | Ilm-Kreis | 160700000000
+116071000 | Kreis Weimarer Land | 160710000000
+116072000 | Kreis Sonneberg | 160720000000
+116073000 | Kreis Saalfeld-Rudolstadt | 160740000000
+116074000 | Saale-Holzland-Kreis | 160740000000
+116075000 | Saale-Orla-Kreis | 160750000000
+116076000 | Kreis Greiz | 160760000000
+116077000 | Kreis Altenburger Land | 160770000000
+
 # Brandenburg
 
 * Kreis Ostprignitz-Ruppin
