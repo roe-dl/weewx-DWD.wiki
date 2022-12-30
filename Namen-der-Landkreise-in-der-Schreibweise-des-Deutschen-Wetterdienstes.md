@@ -30,23 +30,23 @@ warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
 
 # Sachsen-Anhalt
 
-warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles |
------------|------------------------------|
-115001000  | Stadt Dessau-Roßlau
-115002000  | Stadt Halle (Saale)
-115003000  | Stadt Magdeburg
-115081000  | Altmarkkreis Salzwedel
-115082000  | Kreis Anhalt-Bitterfeld
-115083000  | Kreis Börde
-115084000  | Burgenlandkreis
-915085002  | Kreis Harz - Bergland (Oberharz)
-915085001  | Kreis Harz - Tiefland
-115086000  | Kreis Jerichower Land
-115087000  | Kreis Mansfeld-Südharz
-115088000  | Saalekreis
-115089000  | Salzlandkreis
-115090000  | Kreis Stendal
-115091000  | Kreis Wittenberg
+warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
+-----------|------------------------------|--------|
+115001000  | Stadt Dessau-Roßlau | 150010000000
+115002000  | Stadt Halle (Saale) | 150020000000
+115003000  | Stadt Magdeburg | 150030000000
+115081000  | Altmarkkreis Salzwedel | 150810000000
+115082000  | Kreis Anhalt-Bitterfeld | 150820000000
+115083000  | Kreis Börde | 150830000000
+115084000  | Burgenlandkreis | 150840000000
+915085002  | Kreis Harz - Bergland (Oberharz) | 150850000000
+915085001  | Kreis Harz - Tiefland | 150850000000
+115086000  | Kreis Jerichower Land | 150860000000
+115087000  | Kreis Mansfeld-Südharz | 150870000000
+115088000  | Saalekreis | 150880000000
+115089000  | Salzlandkreis | 150890000000
+115090000  | Kreis Stendal | 150900000000
+115091000  | Kreis Wittenberg | 150910000000
 
 # Brandenburg
 
