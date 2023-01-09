@@ -25,5 +25,28 @@ nr    | id    | ICAO | Name (DWD) | Breite | Länge | Höhe | Landkreis | Land
 01358 | 10578 |	---- |	FICHTELBERG |	50.433333 |	12.95 |	1213 |	Erzgebirgskreis |	SN
 01420 | 10637 |	EDDF |	FRANKFURT/M |	50.05 |	8.6 |	111 |	|	HE
 01468 | 10815 |	---- |	FREUDENST. |	48.45 |	8.416667 |	797 |	Landkreis Freudenstadt |	BW
+01504 | 10439 |	ETHF |	FRITZLAR |	51.116667 |	9.283333 |	172 |	Schwalm-Eder-Kreis |	HE
+05856 | 10895 |	---- |	FUERSTENZELL |	48.55 |	13.35 |	476 |	Landkreis Passau |	BY
+01612 | 10567 |	---- |	GERA |	50.883333 |	12.133333 |	311 |	|	TH
+01639 | 10532 |	---- |	GIESSEN |	50.6 |	8.633333 |	203 |	Landkreis Gießen |	HE
+01684 | 10499 |	EDBX |	GOERLITZ |	51.166667 |	14.95 |	237 |	Görlitz |	SN
+01757 | 10184 |	---- |	GREIFSWALD |	54.1 |	13.416667 |	2 |	Vorpommern-Greifswald |	MV
+01832 | 10791 |	---- |	GR.ARBER |	49.116667 |	13.133333 |	1446 |	Landkreis Cham |	BY
+05871 | 10616 |	EDFH |	HAHN |	49.95 |	7.266667 |	502 |	Rhein-Hunsrück-Kreis |	RP
+15526 | 10155 | ---- | Hamburg (Deutsche Seewarte) | 53°33' | 09°58' | 29 | |
+01975 | 10147 |	EDDH |	HAMBURG-FU. |	53.633333 |	10.0 |	16 |	|	|
+02014 | 10338 |	EDDV |	HANNOVER |	52.466667 |	9.683333 |	56 |	Region Hannover |	NI
+02115 | 10015 |	---- |	HELGOLAND |	54.166667 |	7.883333 |	4 |	|	SH
+02261 | 10685 |	---- |	HOF |	50.316667 |	11.883333 |	567 |	|	BY
+02290 | 10962 |	---- |	HOHENPEISS.BG |	47.8 |	11.016667 |	977 |	Landkreis Weilheim-Schongau |	BY
+02483 | 10427 |	---- |	K.ASTEN |	51.183333 |	8.483333 |	839 |	Hochsauerlandkreis |	NW
+02522 | 10727 |	EDTK |	KARLSRUHE |	49.033333 |	8.366667 |	112 |	|	BW
+02532 | 10438 |	---- |	KASSEL |	51.3 |	9.45 |	231 |	|	HE
+02559 | 10946 |	EDMK |	KEMPTEN |	47.716667 |	10.333333 |	705 |	|	BY
+02564 | 10046 |	EDHK |	KIEL-H. |	54.383333 |	10.15 |	28 |	|	SH
+02667 | 10513 |	EDDK |	KOELN/BONN |	50.866667 |	7.166667 |	91 |	Rheinisch-Bergischer Kreis |	NW
+02712 | 10929 |	EDTZ |	KONSTANZ |	47.683333 |	9.183333 |	443 |	Landkreis Konstanz |	BW
+02812 | 10805 |	EDTL |	LAHR |	48.366667 |	7.833333 |	156 |	Ortenaukreis |	BW
+02932 | 10469 |	EDDP |	LEIPZIG/SCHKEUDITZ |	51.416667 |	12.233333 |	141 |	Nordsachsen |	SN
 
 Quelle: [Stationsübersicht](https://www.dwd.de/DE/leistungen/klimadatendeutschland/stationsuebersicht.html)
