@@ -1,0 +1,3 @@
+Die großen Wetterdienste berechnen zur Wettervorhersage sogenannte Wettermodelle. Dabei unterteilen sie die Erde insgesamt oder Ausschnitte davon mittels eines Gitters und berechnen dafür Wetterwerte. Diese Daten sind dann die Basis, um zum Beispiel Vorhersagen aufzustellen.
+
+Das aktuelle Wettermodell des Deutschen Wetterdienstes (DWD) heißt [ICON](https://www.dwd.de/DE/forschung/wettervorhersage/num_modellierung/01_num_vorhersagemodelle/icon_beschreibung.html). Es wird für die gesamte Erde berechnet und dient auch kleineren Wetterdiensten als Basis für eigene Berechnungen.
