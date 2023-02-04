@@ -90,15 +90,19 @@ warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
 
 # Mecklenburg-Vorpommern
 
-* Kreis Rostock - Küste
-* Kreis Rostock - Binnenland Nord
-* Kreis Nordwestmecklenburg - Küste
-* Kreis Nordwestmecklenburg - Binnenland
-* Kreis Vorpommern-Rügen - Küste
-* Kreis Vorpommern-Rügen - Binnenland
-* Kreis Vorpommern-Rügen - Insel Rügen
-* Kreis Mecklenburgische Seenplatte - Nord
-* Kreis Mecklenburgische Seenplatte - West
+warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
+-----------|--------------------------------------------------|------------|
+913072002 | Kreis Rostock - Küste
+913072001 | Kreis Rostock - Binnenland Nord
+913072003 | Kreis Rostock - Binnenland Süd
+913074002 | Kreis Nordwestmecklenburg - Küste
+913074001 | Kreis Nordwestmecklenburg - Binnenland
+913073002 | Kreis Vorpommern-Rügen - Küste
+913073001 | Kreis Vorpommern-Rügen - Binnenland
+913073003 | Kreis Vorpommern-Rügen - Insel Rügen
+913071001 | Kreis Mecklenburgische Seenplatte - Nord
+913071002 | Kreis Mecklenburgische Seenplatte - West
+913071003 | Kreis Mecklenburgische Seenplatte - Südost
 
 # Nordrhein-Westfalen
 
