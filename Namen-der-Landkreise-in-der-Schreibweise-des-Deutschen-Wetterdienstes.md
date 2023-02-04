@@ -142,4 +142,4 @@ warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
 106632000 | Kreis Hersfeld-Rotenburg | 066320000000
 106635000 | Kreis Waldeck-Frankenberg | 066350000000
 106636000 | Werra-Meißner-Kreis | 066360000000
-906633999 | Kreis und Stadt Kassel | 066330000000
+906633999 | Kreis und Stadt Kassel | 066330000000, 066110000000
