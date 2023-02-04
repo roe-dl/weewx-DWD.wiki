@@ -92,23 +92,23 @@ warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
 
 warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
 -----------|--------------------------------------------------|------------|
-913072002 | Kreis Rostock - Küste
-913072001 | Kreis Rostock - Binnenland Nord
-913072003 | Kreis Rostock - Binnenland Süd
-913074002 | Kreis Nordwestmecklenburg - Küste
-913074001 | Kreis Nordwestmecklenburg - Binnenland
-913073002 | Kreis Vorpommern-Rügen - Küste
-913073001 | Kreis Vorpommern-Rügen - Binnenland
-913073003 | Kreis Vorpommern-Rügen - Insel Rügen
-913075001 | Kreis Vorpommern-Greifswald - Binnenland Nord
-913075002 | Kreis Vorpommern-Greifswald - Küste Nord
-913075003 | Kreis Vorpommern-Greifswald - Binnenland Süd
-913075004 | Kreis Vorpommern-Greifswald - Küste Süd
-913071001 | Kreis Mecklenburgische Seenplatte - Nord
-913071002 | Kreis Mecklenburgische Seenplatte - West
-913071003 | Kreis Mecklenburgische Seenplatte - Südost
-913076001 | Kreis Ludwigslust-Parchim - West
-913076002 | Kreis Ludwigslust-Parchim - Ost
+913072002 | Kreis Rostock - Küste | 130720000000
+913072001 | Kreis Rostock - Binnenland Nord | 130720000000
+913072003 | Kreis Rostock - Binnenland Süd | 130720000000
+913074002 | Kreis Nordwestmecklenburg - Küste | 130740000000
+913074001 | Kreis Nordwestmecklenburg - Binnenland | 130740000000
+913073002 | Kreis Vorpommern-Rügen - Küste | 130730000000
+913073001 | Kreis Vorpommern-Rügen - Binnenland | 130730000000
+913073003 | Kreis Vorpommern-Rügen - Insel Rügen | 130730000000
+913075001 | Kreis Vorpommern-Greifswald - Binnenland Nord | 130750000000
+913075002 | Kreis Vorpommern-Greifswald - Küste Nord | 130750000000
+913075003 | Kreis Vorpommern-Greifswald - Binnenland Süd | 130750000000
+913075004 | Kreis Vorpommern-Greifswald - Küste Süd | 130750000000
+913071001 | Kreis Mecklenburgische Seenplatte - Nord | 130710000000
+913071002 | Kreis Mecklenburgische Seenplatte - West | 130710000000
+913071003 | Kreis Mecklenburgische Seenplatte - Südost | 130710000000
+913076001 | Kreis Ludwigslust-Parchim - West | 130760000000
+913076002 | Kreis Ludwigslust-Parchim - Ost | 130760000000
 
 
 # Nordrhein-Westfalen
