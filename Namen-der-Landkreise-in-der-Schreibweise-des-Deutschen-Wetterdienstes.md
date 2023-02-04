@@ -119,25 +119,27 @@ warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
 
 # Hessen
 
-* 106432000 Kreis Darmstadt-Dieburg und Stadt Darmstadt
-* 106412000 Stadt Frankfurt am Main
-* 106631000 Kreis Fulda
-* 106414000 Stadt Wiesbaden
-* 106431000 Kreis Bergstraße
-* 106437000 Odenwaldkreis
-* 106433000 Kreis Groß-Gerau
-* 106439000 Rheingau-Taunus-Kreis
-* 106436000 Main-Taunus-Kreis
-* 106533000 Kreis Limburg-Weilburg
-* 106434000 Hochtaunuskreis
-* 106438000 Kreis und Stadt Offenbach
-* 106440000 Wetteraukreis
-* 106435000 Main-Kinzig-Kreis
-* 106535000 Vogelsbergkreis
-* 106531000 Kreis Gießen
-* 106534000 Kreis Marburg-Biedenkopf
-* 106634000 Schwalm-Eder-Kreis
-* 106632000 Kreis Hersfeld-Rotenburg
-* 106635000 Kreis Waldeck-Frankenberg
-* 106636000 Werra-Meißner-Kreis
-* 906633999 Kreis und Stadt Kassel
+warncellid | Bezeichnung des Landkreises bzw. Landkreisteiles | ARS
+-----------|--------------------------------------------------|------------|
+106432000 | Kreis Darmstadt-Dieburg und Stadt Darmstadt | 064320000000
+106412000 | Stadt Frankfurt am Main | 064120000000
+106631000 | Kreis Fulda | 066310000000
+106414000 | Stadt Wiesbaden | 064140000000
+106431000 | Kreis Bergstraße | 064310000000
+106437000 | Odenwaldkreis | 064370000000
+106433000 | Kreis Groß-Gerau | 064330000000
+106439000 | Rheingau-Taunus-Kreis | 064390000000
+106436000 | Main-Taunus-Kreis | 064360000000
+106533000 | Kreis Limburg-Weilburg | 065330000000
+106434000 | Hochtaunuskreis | 064340000000
+106438000 | Kreis und Stadt Offenbach | 064380000000
+106440000 | Wetteraukreis | 064400000000
+106435000 | Main-Kinzig-Kreis | 064350000000
+106535000 | Vogelsbergkreis | 065350000000
+106531000 | Kreis Gießen | 065310000000
+106534000 | Kreis Marburg-Biedenkopf | 065340000000
+106634000 | Schwalm-Eder-Kreis | 066340000000
+106632000 | Kreis Hersfeld-Rotenburg | 066320000000
+106635000 | Kreis Waldeck-Frankenberg | 066350000000
+106636000 | Werra-Meißner-Kreis | 066360000000
+906633999 | Kreis und Stadt Kassel | 066330000000
