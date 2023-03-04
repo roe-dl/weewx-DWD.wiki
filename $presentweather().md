@@ -1,4 +1,4 @@
-Die Searchlist-Erweiterung `$presentweather()` liefert Wettersymbole aus verschiedenen Symbolsätzen nach dem Wetterzustand `ww` bzw. `wawa` und der Wolkenbedeckung `n`. Symbole, die als Bilddateien (.png) vorliegen, müssen auf der Website abgelegt und mittels `<img>` eingebunden werden. Die Symbole von Erik Flowers sind ein Zeichensatz (Font), der im `<head>` der HTML-Seite mittels `<link>` eingebunden werden muß. Die WMO-Symbole sind Vektorgraphiken (SVG), die von `$presentweather()` direkt eingebunden werden. Ein Beispiel ist unten angegeben.
+Die Searchlist-Erweiterung `$presentweather()` liefert Wettersymbole aus verschiedenen Symbolsätzen nach dem Wetterzustand "ww" bzw. "w<sub>a</sub>w<sub>a</sub>" und der Wolkenbedeckung "N". Symbole, die als Bilddateien (.png) vorliegen, müssen auf der Website abgelegt und mittels `<img>` eingebunden werden. Die Symbole von Erik Flowers sind ein Zeichensatz (Font), der im `<head>` der HTML-Seite mittels `<link>` eingebunden werden muß. Die WMO-Symbole sind Vektorgraphiken (SVG), die von `$presentweather()` direkt eingebunden werden. Ein Beispiel ist unten angegeben.
 
 ## Symbolübersicht 
 
