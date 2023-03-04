@@ -1,4 +1,21 @@
-Als Beispiel dient hier ein Template, das eine Tabelle der ganzen Symbole erzeugt, die mit `$presentweather()` dargestellt werden können.
+Die Searchlist-Erweiterung `$presentweather()` liefert Wettersymbole aus verschiedenen Symbolsätzen nach dem Wetterzustand `ww` bzw. `wawa` und der Wolkenbedeckung `n`. Symbole, die als Bilddateien (.png) vorliegen, müssen auf der Website abgelegt und mittels `<img>` eingebunden werden. Die Symbole von Erik Flowers sind ein Zeichensatz (Font), der im `<head>` der HTML-Seite mittels `<link>` eingebunden werden muß. Die WMO-Symbole sind Vektorgraphiken (SVG), die von `$presentweather()` direkt eingebunden werden. Ein Beispiel ist unten angegeben.
+
+## Symbolübersicht 
+
+### Bewölkungssymbole
+
+![image](https://user-images.githubusercontent.com/73126506/222884767-5cf02132-bd46-4ee5-89e2-efe80fc23ea0.png)
+
+### Symbole für den Wetterzustand
+
+Die Liste ist für eine direkte Darstellung an dieser Stelle zu lang. Eine Übersicht bietet die Wiki-Seite
+[Wettersymbole (Icons)](https://github.com/roe-dl/weewx-DWD/wiki/Wettersymbole-(Icons)) und die Übersichtsseite
+[Wetterzustand](https://www.woellsdorf-wetter.de/info/presentweather.html).
+
+
+## Beispiel
+
+Als Beispiel dient hier ein Template, das eine Tabelle der ganzen Symbole erzeugt, die mit `$presentweather()` dargestellt werden können. Das ist natürlich nicht der eigentliche Verwendungszweck, bietet aber die Gelegenheit, alle Möglichkeiten zu zeigen.
 
 ```
 <!DOCTYPE html>
