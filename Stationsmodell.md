@@ -1,5 +1,7 @@
 Mit der SearchList-Erweiterung `$presentweather` kann auch das Stationsmodell aus Wetterkarten als SVG-Graphik erzeugt werden.
 
+![image](https://github.com/roe-dl/weewx-DWD/assets/73126506/f9190240-c30a-482b-8670-7ea99fdb1418)
+
 ## dargestellte Elemente
 
 Schlüsselelement | WMO-Tabelle | WeeWX-Typ | Darstellung als |Beschreibung
