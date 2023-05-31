@@ -1,5 +1,26 @@
 Mit der SearchList-Erweiterung `$presentweather` kann auch das Stationsmodell aus Wetterkarten als SVG-Graphik erzeugt werden.
 
+## dargestellte Elemente
+
+Schlüsselelement | WMO-Tabelle | WeeWX-Typ | Darstellung als |Beschreibung
+-----------------|---------|--------------|---------------------|-------------
+a                | 0200    | **)          | Symbol |codierte Luftdrucktendenz
+N                | 2700    | `cloudcover` | Symbol | Gesamtbedeckung in Okta, gleichzeitig Stationspunkt
+PPPP             |         | `barometer`  | Zahl | auf Meereshöhe reduzierter Luftdruck (QFF)
+ppp              |         | *) **)       | Zahl | Luftdrucktendenz der letzten drei Stunden
+Td               |         | `dewpoint`   | Zahl | Taupunktstemperatur 2m
+TTT              |         | `outTemp`   | Zahl | Außentemperatur 2m
+VV               |         |             | Zahl | codierte Sichtweite
+W<sub>1</sub>W<sub>2</sub> | 4561 |      | Symbole | vergangenes Wetter
+ww               | 4677    | `ww`        | Symbol | Wetterschlüssel für bemannte Wetterwarten
+w<sub>a</sub>w<sub>a</sub> | 4680 | `wawa` | Symbol | Wetterschlüssel für automatische Wetterstationen, Alternative zu ww
+
+*) Der Wert kann mittels `$span(hour_delta=3).barometer.diff` aus der Datenbank berechnet werden.
+ 
+**) Die Schlüsselelemente a und ppp werden implizit mit übergeben, wenn für PPPP eine Zeitspanne zugewiesen wird, zum Beispiel mittels `$span(hour_delta=3).barometer`.
+
+## Verwendung in Skins
+
 Beispiel:
 ```
 $presentweather(ww=$current.ww,n=$hour($data_binding='dwd_binding').cloudcover.avg.raw,windDir=$current.windDir,windSpeed=$current.windSpeed,outTemp=$current.outTemp,dewpoint=$current.dewpoint,barometer=$span(hour_delta=3).barometer).station(format='DWD',width=40)
