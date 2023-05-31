@@ -7,6 +7,8 @@ Mit der SearchList-Erweiterung `$presentweather` kann auch das Stationsmodell au
 Schlüsselelement | WMO-Tabelle | WeeWX-Typ | Darstellung als |Beschreibung
 -----------------|---------|--------------|---------------------|-------------
 a                | 0200    | **)          | Symbol |codierte Luftdrucktendenz
+DD               |         | `windDir`    | Symbol | Windrichtung
+FF               |         | `windSpeed`  | Symbol | Windgeschwindigkeit
 N                | 2700    | `cloudcover` | Symbol | Gesamtbedeckung in Okta, gleichzeitig Stationspunkt
 PPPP             |         | `barometer`  | Zahl | auf Meereshöhe reduzierter Luftdruck (QFF)
 ppp              |         | *) **)       | Zahl | Luftdrucktendenz der letzten drei Stunden
