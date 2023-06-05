@@ -27,11 +27,11 @@ w<sub>a</sub>w<sub>a</sub> | 4680 | `wawa` | Symbol | Wetterschlüssel für auto
 
 Beispiel:
 ```
-$presentweather(ww=$current.ww,n=$hour($data_binding='dwd_binding').cloudcover.avg.raw,windDir=$current.windDir,windSpeed=$current.windSpeed,outTemp=$current.outTemp,dewpoint=$current.dewpoint,barometer=$span(hour_delta=3).barometer).station(format='DWD',width=40)
+$presentweather(ww=$current.ww,n=$hour($data_binding='dwd_binding').cloudcover.avg,windDir=$current.windDir,windSpeed=$current.windSpeed,outTemp=$current.outTemp,dewpoint=$current.dewpoint,barometer=$span(hour_delta=3).barometer).station(format='DWD',width=40)
 ```
 
 Parameter von `$presentweather`:
-* `ww`: Hier wird der Wert aus den aktuellen Meßwerten genommen. Das setzt ein Meßgerät voraus, das ihn liefert. Alternativ kann der Wert auch aus der Vorhersage genommen werden. Wie das geht, zeigt beispielhaft der Parameter `n`.
+* `ww`: Hier wird der Wert aus den aktuellen Meßwerten genommen. Das setzt ein Meßgerät voraus, das ihn liefert. Alternativ kann der Wert auch aus der Vorhersage genommen werden. Anstelle von `$current.ww` muß dann `$hour($data_binding='dwd_binding').presentWeather.max` stehen. 
 * `n`: So sieht es aus, wenn man einen Parameter der Vorhersage entnehmen will.
 * `windDir`, `windSpeed`: Wenn diese Parameter vorhanden sind, wird der Wind in das Stationsmodell aufgenommen.
 * `outTemp` (alternativ `TTT`), `dewpoint` (alternativ `Td`): Wenn diese Parameter vorhanden sind, werden Temperatur und Taupunkt in das Stationsmodel aufgenommen.
