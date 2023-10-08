@@ -177,6 +177,6 @@ Unter dem Stichwort "Homepage-Wetter" bieten einige Dienste so kleine Bildchen a
 
 Beispiel für das Ergebnis:
 
-![mini weather card](https://www.woellsdorf-wetter.de/mini-weather-card.svg)
+![mini weather card](https://www.woellsdorf-wetter.de/mini-weather-card-light.svg)
 
 Sollte die direkte Einbindung der SVG-Datei nicht funktionieren, kann man die Datei mit [weewx-svg2png](https://github.com/roe-dl/weewx-svg2png) noch in eine PNG-Datei verwandeln.
