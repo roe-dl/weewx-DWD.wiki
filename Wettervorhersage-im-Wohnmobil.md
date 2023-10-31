@@ -1,4 +1,4 @@
-Diese Anleitung entstammt einem praktischen Beispiel aus [Disussion #30](https://github.com/roe-dl/weewx-DWD/discussions/30). Der Nutzer möchte hier automatisch die Wettervorhersage für seinen momentanen Aufenthaltsort und/oder das Tagesziel in die Website aufgenommen haben.
+Diese Anleitung entstammt einem praktischen Beispiel aus [Disussion #30](https://github.com/roe-dl/weewx-DWD/discussions/30). Wenn die Wetterstation auf einem Fahrzeug angebracht ist, ändert sich regelmäßig der Standort. Der Nutzer möchte hier automatisch die Wettervorhersage für seinen momentanen Aufenthaltsort und/oder das Tagesziel in die Website aufgenommen haben.
 
 ## Voraussetzungen
 
