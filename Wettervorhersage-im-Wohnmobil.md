@@ -1,0 +1,72 @@
+Diese Anleitung entstammt einem praktischen Beispiel aus [Disussion #30](https://github.com/roe-dl/weewx-DWD/discussions/30). Der Nutzer möchte hier automatisch die Wettervorhersage für seinen momentanen Aufenthaltsort und/oder das Tagesziel in die Skin aufgenommen haben.
+
+## Voraussetzungen
+
+Für diesen Zweck ist es natürlich erforderlich, daß WeeWX den Aufenthaltsort kennt. Für die folgenden Beispiele nehmen wir an, daß dieser Aufenthaltsort als `$current.latitude` und `$current.longitude` zur Verfügung steht. Hierzu eignet sich ein GPS-Empfänger, der die Koordinaten per MQTT versendet. Die Erweiterung [MQTTSubscribe](https://github.com/bellrichm/WeeWX-MQTTSubscribe) kann die Koordinaten dann in WeeWX einlesen und zur Verfügung stellen.
+
+Da der Aufenthaltsort beliebige Koordinaten haben kann, funktioniert das nur mit den Vorhersagen von [Open-Meteo](https://open-meteo.com), bei denen der gewünschte Ort nicht als Codierung sondern als Koordinaten übergeben wird. Open-Meteo sucht dann den nächstliegenden Gitterpunkt heraus, für den eine Vorhersage vorliegt.
+
+## Vorgehensweise
+
+Das Programm `dwd-mosmix` kann nicht direkt auf Werte in WeeWX zugreifen. Stattdessen wird mit den Mitteln, mit denen WeeWX die Webseiten erzeugt, ein Shell-Script geschrieben, das den Programmaufruf mit den passenden Parametern inklusive der aktuellen Koordinaten enthält. Dieses Script wird in einem zweiten Schritt durch ein weiteres Script ausführbar gemacht und mittels crontab aufgerufen.
+
+## Installation und Konfiguration
+
+Für die folgende Anleitung nehmen wir an, daß WeeWX in die folgenden Verzeichnisse installiert ist:
+* `SKIN_ROOT` = `/etc/weewx/skins`
+* `SQLITE_ROOT` = `/var/lib/weewx`
+
+Wenn Sie WeeWX in andere Verzeichnisse installiert haben, passen Sie die Verzeichnisnamen entsprechend an.
+
+### Skin-Verzeichnis anlegen
+
+Erzeugen Sie im Skin-Verzeichnis von WeeWX ein Unterverzeichnis namens `open-meteo-forecast`:
+
+```shell
+mkdir /etc/weewx/skins/open-meteo-forecast
+```
+
+### Template-Datei
+
+In diesem Verzeichnis erstellen Sie eine Datei namens `dwd-mosmix-call.sh.tmpl` mit folgendem Inhalt:
+
+```shell
+#!/bin/bash
+/usr/local/bin/dwd-mosmix --weewx --belchertown --html --daily --hourly --open-meteo=icon_global $current.latitude.raw,$current.longitude.raw
+#set $inc_pth=$os.path.join($SKIN_ROOT,$skin,'dwd')
+mv $(os.path.join($inc_pth,'dwd-forecast-openmeteo-%s-%s-icon_global.inc' % ($current.latitude.raw,$current.longitude.raw))) $(os.path.join($inc_pth,'forecast-where-I-am.inc'))
+```
+
+Von den Optionen `--belchertown`, `--html`, `--daily` und `--hourly` sind nur die wirklich benötigten anzugeben. Die anderen sind wegzulassen.
+
+Die Zeilen `#set` und `mv` werden nur benötigt, wenn die Option `--html` genutzt wird, anderenfalls entfallen sie.
+
+### Eintragungen in `weewx.conf`
+
+In `weewx.conf` ergänzen Sie im Abschnitt `[StdReport]`:
+```
+    [[open-meteo-forecast]]
+        skin = open-meteo-forecast
+        HTML_ROOT = /var/lib/weewx
+        [[[CheetahGenerator]]]
+            [[[[ToDate]]]]
+                [[[[[shellscript]]]]]
+                    template = dwd-mosmix-call.sh.tmpl
+```
+
+### Hilfsdatei zum Aufruf
+
+Ergänzen Sie dazu in `/etc/cron.hourly/dwd` folgende Zeilen oder erstellen Sie eine Datei, die diese Zeilen enthält:
+
+```shell
+/bin/chmod +x /var/lib/weewx/dwd-mosmix-call.sh
+/var/lib/weewx/dwd-mosmix-call.sh
+```
+
+Bei Verwendung als eigenständige Datei müssen Sie dem noch `#!/bin/bash` voranstellen und die Datei anschließend mit `chmod +x` ausführbar machen.
+
+## Verweise (Links)
+
+* [WeeWX](https://weewx.com)
+* [MQTTSubscribe](https://github.com/bellrichm/WeeWX-MQTTSubscribe)
+* [Open-Meteo](https://open-meteo.com)
