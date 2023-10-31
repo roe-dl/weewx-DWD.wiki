@@ -52,6 +52,8 @@ In `weewx.conf` ergänzen Sie im Abschnitt `[StdReport]`:
             [[[[ToDate]]]]
                 [[[[[shellscript]]]]]
                     template = dwd-mosmix-call.sh.tmpl
+        [[[Generators]]]
+            generator_list = weewx.cheetahgenerator.CheetahGenerator,
 ```
 
 ### Hilfsdatei zum Aufruf
