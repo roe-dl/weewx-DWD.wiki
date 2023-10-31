@@ -69,7 +69,7 @@ Bei Verwendung als eigenständige Datei müssen Sie dem noch `#!/bin/bash` voran
 
 ## Nutzung in Skins
 
-Sie können die erzeugten Vorhersagen in jede Skin einbinden, die Sie installiert haben. 
+Sie können die erzeugten Vorhersagen in jede Visualisierung (Skin) einbinden, die Sie installiert haben. 
 
 ### Belchertown-Skin
 
@@ -77,7 +77,7 @@ Die Option `--belchertown` bewirkt, daß die Datei `forecast.json` erzeugt wird,
 
 ### Einbinden der `.inc`-Dateien
 
-Wird die Option `--html` genutzt, werden CheetahGenerator-Include-Dateien (`*.inc`) erzeugt, die in den Templates Ihrer Skin mittels `#include` eingefügt werden.
+Wird die Option `--html` genutzt, werden CheetahGenerator-Include-Dateien (`*.inc`) erzeugt, die in den Templates Ihrer Visualisierung mittels `#include` eingefügt werden.
 
 Beispiel:
 ```html
