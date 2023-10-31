@@ -65,6 +65,26 @@ Ergänzen Sie dazu in `/etc/cron.hourly/dwd` folgende Zeilen oder erstellen Sie 
 
 Bei Verwendung als eigenständige Datei müssen Sie dem noch `#!/bin/bash` voranstellen und die Datei anschließend mit `chmod +x` ausführbar machen.
 
+## Nutzung in Skins
+
+Sie können die erzeugten Vorhersagen in jede Skin einbinden, die Sie installiert haben. 
+
+### Belchertown-Skin
+
+Die Option `--belchertown` bewirkt, daß die Datei `forecast.json` erzeugt wird, die die Belchertown-Skin zur Darstellung der Wettervorhersage verwendet. Dazu muß in `weewx.conf` der Unterabschnitt `[[Belchertown]]` im Abschnitt `[WeatherServices]` wie in [Konfiguration in `weewx.conf`](https://github.com/roe-dl/weewx-DWD#konfiguration-in-weewxconf) beschrieben konfiguriert werden.
+
+### Einbinden der `.inc`-Dateien
+
+Wird die Option `--html` genutzt, werden CheetahGenerator-Include-Dateien (`*.inc`) erzeugt, die in den Templates Ihrer Skin mittels `#include` eingefügt werden.
+
+Beispiel:
+```html
+  <div class="col-sm-8">
+    <p style="font-size:110%">Wettervorhersage</p>
+    #include raw "dwd/forecast-where-I-am.inc"
+  </div>
+```
+
 ## Verweise (Links)
 
 * [WeeWX](https://weewx.com)
