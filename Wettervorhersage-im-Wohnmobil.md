@@ -58,14 +58,26 @@ In `weewx.conf` ergänzen Sie im Abschnitt `[StdReport]`:
 
 ### Hilfsdatei zum Aufruf
 
-Ergänzen Sie dazu in `/etc/cron.hourly/dwd` folgende Zeilen oder erstellen Sie eine Datei, die diese Zeilen enthält:
-
+Erstellen Sie im Verzeichnis `/usr/local/bin` eine Datei `mobile-forecast` mit folgendem Inhalt:
 ```shell
+#!/bin/bash
 /bin/chmod +x /var/lib/weewx/dwd-mosmix-call.sh
 /var/lib/weewx/dwd-mosmix-call.sh
 ```
 
-Bei Verwendung als eigenständige Datei müssen Sie dem noch `#!/bin/bash` voranstellen und die Datei anschließend mit `chmod +x` ausführbar machen.
+Machen Sie die Datei anschließend ausführbar:
+```shell
+sudo chmod +x /usr/local/bin/mobile-forecast
+```
+
+### Crontab
+
+Damit die Vorhersage regelmäßig berechnet wird, ergänzen Sie folgende Zeile in `/etc/crontab`:
+```
+3,8,13,18,23,28,33,38,43,48,53,58 * * * * root /usr/local/bin/mobile-forecast >/var/log/mobile-forecast.log 2>&1
+```
+
+Wenn es Ihnen genügt, daß die Vorhersage stündlich berechnet wird, können Sie die Datei `mobile-forecast` auch nach `/etc/cron.hourly` speichern und `/etc/crontab` unverändert lassen.
 
 ## Nutzung in Skins
 
