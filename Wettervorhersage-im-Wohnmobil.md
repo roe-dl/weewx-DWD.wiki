@@ -31,6 +31,8 @@ mkdir /etc/weewx/skins/open-meteo-forecast
 In diesem Verzeichnis erstellen Sie eine Datei namens `dwd-mosmix-call.sh.tmpl` mit folgendem Inhalt:
 
 ```shell
+#encoding UTF-8
+#errorCatcher Echo
 #!/bin/bash
 /usr/local/bin/dwd-mosmix --weewx --belchertown --html --daily --hourly --open-meteo=icon_global $current.latitude.raw,$current.longitude.raw
 #set $inc_pth=$os.path.join($SKIN_ROOT,$skin,'dwd')
@@ -97,6 +99,35 @@ Beispiel:
     <p style="font-size:110%">Wettervorhersage</p>
     #include raw "dwd/forecast-where-I-am.inc"
   </div>
+```
+
+## Variante: Einsparen von Datenvolumen
+
+Unterwegs werden die Daten über Mobilfunk bereitgestellt, und dort ist das Datenvolumen immer noch begrenzt. Es liegt also nahe, sich Gedanken darüber zu machen, wann die Vorhersage wirklich neu berechnet werden muß. Zwei Gründe spielen eine Rolle:
+* Die letzte Berechnung ist schon so lange her, daß neue Wetterdaten vorliegen könnten.
+* Der Aufenthaltsort hat sich so weit geändert, daß man von anderen Wetterbedingungen ausgehen muß.
+
+Für dieses Beispiel soll zugrundegelegt werden, daß die Vorhersage neu berechnet werden muß wenn
+1) die letzte Berechnung mehr als eine Stunde zurückliegt oder
+2) der Aufenthaltsort sich um mehr als 100 km geändert hat.
+
+Gegenüber der vorherigen Anleitung unterscheidet sich nur die Datei `dwd-mosmix-call.sh.tmpl`:
+
+```shell
+#encoding UTF-8
+#errorCatcher Echo
+#from geopy.distance import geodesic
+#set $forecast_fn = 'forecast-where-I-am.inc'
+#set $inc_pth = $os.path.join($SKIN_ROOT,$skin,'dwd')
+#set $last_forecast_ts = $(int(os.path.getmtime(os.path.join($inc_pth,$forecast_fn))))
+#set $last_forecast_dist = $geodesic(($current.latitude.raw,$current.longitude.raw),($current(timestamp=$last_forecast_ts,max_delta=300).latitude.raw,$current(timestamp=$last_forecast_ts,max_delta=300).longitude.raw)).km
+#!/bin/bash
+#if $last_forecast_ts>$time.time()-3600 or $last_forecast_dist>=100
+/usr/local/bin/dwd-mosmix --weewx --belchertown --html --daily --hourly --open-meteo=icon_global $current.latitude.raw,$current.longitude.raw
+mv $(os.path.join($inc_pth,'dwd-forecast-openmeteo-%s-%s-icon_global.inc' % ($current.latitude.raw,$current.longitude.raw))) $(os.path.join($inc_pth,$forecast_fn))
+#else
+/bin/true
+#end if
 ```
 
 ## Verweise (Links)
