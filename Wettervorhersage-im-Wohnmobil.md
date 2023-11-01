@@ -122,7 +122,7 @@ Gegenüber der vorherigen Anleitung unterscheidet sich nur die Datei `dwd-mosmix
 #set $last_forecast_ts = $(int(os.path.getmtime(os.path.join($inc_pth,$forecast_fn))))
 #set $last_forecast_dist = $geodesic(($current.latitude.raw,$current.longitude.raw),($current(timestamp=$last_forecast_ts,max_delta=300).latitude.raw,$current(timestamp=$last_forecast_ts,max_delta=300).longitude.raw)).km
 #!/bin/bash
-#if $last_forecast_ts>$time.time()-3600 or $last_forecast_dist>=100
+#if $last_forecast_ts<$time.time()-3600 or $last_forecast_dist>=100
 /usr/local/bin/dwd-mosmix --weewx --belchertown --html --daily --hourly --open-meteo=icon_global $current.latitude.raw,$current.longitude.raw
 mv $(os.path.join($inc_pth,'dwd-forecast-openmeteo-%s-%s-icon_global.inc' % ($current.latitude.raw,$current.longitude.raw))) $(os.path.join($inc_pth,$forecast_fn))
 #else
