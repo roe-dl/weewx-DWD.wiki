@@ -37,7 +37,7 @@ In diesem Verzeichnis erstellen Sie eine Datei namens `dwd-mosmix-call.sh.tmpl` 
 /usr/local/bin/dwd-mosmix --weewx --belchertown --html --daily --hourly --open-meteo=$Extras.model $current.latitude.raw,$current.longitude.raw
 #set $inc_pth=$os.path.join($SKIN_ROOT,$Extras.path)
 mv $(os.path.join($inc_pth,'dwd-forecast-openmeteo-%s-%s-%s.inc' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) $(os.path.join($inc_pth,$Extras.daily_forecast_file))
-```
+mv $(os.path.join($inc_pth,'dwd-forecast-openmeteo-%s-%s-%s-hourly.inc' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) $(os.path.join($inc_pth,$Extras.hourly_forecast_file))```
 
 Von den Optionen `--belchertown`, `--html`, `--daily` und `--hourly` sind nur die wirklich benötigten anzugeben. Die anderen sind wegzulassen.
 
@@ -54,6 +54,7 @@ In `weewx.conf` ergänzen Sie im Abschnitt `[StdReport]`:
             model = icon_global
             path = /etc/skins/Belchertown/dwd
             daily_forecast_file = forecast-where-I-am.inc
+            hourly_forecast_file = forecast-where-I-am-hourly.inc
         [[[CheetahGenerator]]]
             [[[[ToDate]]]]
                 [[[[[shellscript]]]]]
@@ -130,6 +131,7 @@ Gegenüber der vorherigen Anleitung unterscheidet sich nur die Datei `dwd-mosmix
 #if $last_forecast_ts<$time.time()-3600 or $last_forecast_dist>=100
 /usr/local/bin/dwd-mosmix --weewx --belchertown --html --daily --hourly --open-meteo=$Extras.model $current.latitude.raw,$current.longitude.raw
 mv $(os.path.join($inc_pth,'dwd-forecast-openmeteo-%s-%s-%s.inc' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) $(os.path.join($inc_pth,$Extras.daily_forecast_file))
+mv $(os.path.join($inc_pth,'dwd-forecast-openmeteo-%s-%s-%s-hourly.inc' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) $(os.path.join($inc_pth,$Extras.hourly_forecast_file))
 #else
 /bin/true
 #end if
