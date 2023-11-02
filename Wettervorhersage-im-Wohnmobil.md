@@ -35,7 +35,7 @@ In diesem Verzeichnis erstellen Sie eine Datei namens `dwd-mosmix-call.sh.tmpl` 
 #errorCatcher Echo
 #!/bin/bash
 /usr/local/bin/dwd-mosmix --weewx --belchertown --html --daily --hourly --open-meteo=icon_global $current.latitude.raw,$current.longitude.raw
-#set $inc_pth=$os.path.join($SKIN_ROOT,$skin,'dwd')
+#set $inc_pth=$os.path.join($SKIN_ROOT,$Extras.path)
 mv $(os.path.join($inc_pth,'dwd-forecast-openmeteo-%s-%s-icon_global.inc' % ($current.latitude.raw,$current.longitude.raw))) $(os.path.join($inc_pth,'forecast-where-I-am.inc'))
 ```
 
@@ -50,6 +50,8 @@ In `weewx.conf` ergänzen Sie im Abschnitt `[StdReport]`:
     [[open-meteo-forecast]]
         skin = open-meteo-forecast
         HTML_ROOT = /var/lib/weewx
+        [[[Extras]]]
+            path = /etc/skins/Belchertown/dwd
         [[[CheetahGenerator]]]
             [[[[ToDate]]]]
                 [[[[[shellscript]]]]]
@@ -57,6 +59,8 @@ In `weewx.conf` ergänzen Sie im Abschnitt `[StdReport]`:
         [[[Generators]]]
             generator_list = weewx.cheetahgenerator.CheetahGenerator,
 ```
+
+Der Wert von `path` unter `[[[Extras]]]` muß mit dem Wert von `path` unter `[WeatherServices]` übereinstimmen.
 
 ### Hilfsdatei zum Aufruf
 
@@ -118,7 +122,7 @@ Gegenüber der vorherigen Anleitung unterscheidet sich nur die Datei `dwd-mosmix
 #errorCatcher Echo
 #from geopy.distance import geodesic
 #set $forecast_fn = 'forecast-where-I-am.inc'
-#set $inc_pth = $os.path.join($SKIN_ROOT,$skin,'dwd')
+#set $inc_pth = $os.path.join($SKIN_ROOT,$Extras.path)
 #set $last_forecast_ts = $(int(os.path.getmtime(os.path.join($inc_pth,$forecast_fn))))
 #set $last_forecast_dist = $geodesic(($current.latitude.raw,$current.longitude.raw),($current(timestamp=$last_forecast_ts,max_delta=300).latitude.raw,$current(timestamp=$last_forecast_ts,max_delta=300).longitude.raw)).km
 #!/bin/bash
