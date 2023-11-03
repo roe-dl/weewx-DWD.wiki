@@ -53,7 +53,7 @@ In `weewx.conf` ergänzen Sie im Abschnitt `[StdReport]`:
         HTML_ROOT = /var/lib/weewx
         [[[Extras]]]
             model = icon_global
-            path = /etc/skins/Belchertown/dwd
+            path = /etc/weewx/skins/Belchertown/dwd
             daily_forecast_file = forecast-where-I-am.inc
             hourly_forecast_file = forecast-where-I-am-hourly.inc
         [[[CheetahGenerator]]]
