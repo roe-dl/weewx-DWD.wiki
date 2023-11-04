@@ -41,7 +41,8 @@ mv $(os.path.join($inc_pth,'forecast-openmeteo-%s-%s-%s.inc' % ($current.latitud
 ## nur zusammen mit --html --hourly
 mv $(os.path.join($inc_pth,'forecast-openmeteo-%s-%s-%s-hourly.inc' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) $(os.path.join($inc_pth,$Extras.hourly_forecast_file))
 ## nur zusammen mit --belchertown
-mv $(os.path.join($inc_pth,'forecast-openmeteo-%s-%s-%s-belchertown.json' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) /var/www/html/weewx/belchertown/json/forecast.json```
+mv $(os.path.join($inc_pth,'forecast-openmeteo-%s-%s-%s-belchertown.json' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) /var/www/html/weewx/belchertown/json/forecast.json
+```
 
 Von den Optionen `--belchertown`, `--html`, `--daily` und `--hourly` sind nur die wirklich benötigten anzugeben. Die anderen sind wegzulassen.
 
