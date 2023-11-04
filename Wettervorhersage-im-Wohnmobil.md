@@ -36,13 +36,14 @@ In diesem Verzeichnis erstellen Sie eine Datei namens `dwd-mosmix-call.sh.tmpl` 
 #!/bin/bash
 /usr/local/bin/dwd-mosmix --weewx --belchertown --html --daily --hourly --open-meteo=$Extras.model $current.latitude.raw,$current.longitude.raw
 #set $inc_pth=$os.path.join($SKIN_ROOT,$Extras.path)
+## nur zusammen mit --html --daily 
 mv $(os.path.join($inc_pth,'forecast-openmeteo-%s-%s-%s.inc' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) $(os.path.join($inc_pth,$Extras.daily_forecast_file))
+## nur zusammen mit --html --hourly
 mv $(os.path.join($inc_pth,'forecast-openmeteo-%s-%s-%s-hourly.inc' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) $(os.path.join($inc_pth,$Extras.hourly_forecast_file))
-```
+## nur zusammen mit --belchertown
+mv $(os.path.join($inc_pth,'forecast-openmeteo-%s-%s-%s-belchertown.json' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) /var/www/html/weewx/belchertown/json/forecast.json```
 
 Von den Optionen `--belchertown`, `--html`, `--daily` und `--hourly` sind nur die wirklich benötigten anzugeben. Die anderen sind wegzulassen.
-
-Die Zeilen `#set` und `mv` werden nur benötigt, wenn die Option `--html` genutzt wird, anderenfalls entfallen sie.
 
 ### Eintragungen in `weewx.conf`
 
@@ -131,9 +132,12 @@ Gegenüber der vorherigen Anleitung unterscheidet sich nur die Datei `dwd-mosmix
 #!/bin/bash
 #if $last_forecast_ts<$time.time()-3600 or $last_forecast_dist>=100
 /usr/local/bin/dwd-mosmix --weewx --belchertown --html --daily --hourly --open-meteo=$Extras.model $current.latitude.raw,$current.longitude.raw
+## nur zusammen mit --html --daily
 mv $(os.path.join($inc_pth,'forecast-openmeteo-%s-%s-%s.inc' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) $(os.path.join($inc_pth,$Extras.daily_forecast_file))
+## nur zusammen mit --html --hourly
 mv $(os.path.join($inc_pth,'forecast-openmeteo-%s-%s-%s-hourly.inc' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) $(os.path.join($inc_pth,$Extras.hourly_forecast_file))
-#else
+## nur zusammen mit --belchertown
+mv $(os.path.join($inc_pth,'forecast-openmeteo-%s-%s-%s-belchertown.json' % ($current.latitude.raw,$current.longitude.raw,$Extras.model))) /var/www/html/weewx/belchertown/json/forecast.json#else
 /bin/true
 #end if
 ```
