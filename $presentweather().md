@@ -1,4 +1,6 @@
-Die Searchlist-Erweiterung `$presentweather()` liefert Wettersymbole aus verschiedenen Symbolsätzen nach dem Wetterzustand "ww" bzw. "w<sub>a</sub>w<sub>a</sub>" und der Wolkenbedeckung "N". Symbole, die als Bilddateien (.png) vorliegen, müssen auf der Website abgelegt und mittels `<img>` eingebunden werden. Die Symbole von Erik Flowers sind ein Zeichensatz (Font), der im `<head>` der HTML-Seite mittels `<link>` eingebunden werden muß. Die WMO-Symbole sind Vektorgraphiken (SVG), die von `$presentweather()` direkt eingebunden werden. Ein Beispiel ist unten angegeben.
+Die Wettervorhersage und auch manche Meßgeräte liefern einen Code "ww" für das aktuelle Wetter, wie er von der WMO standardisiert worden ist. Diesen Codes ist jeweils ein passendes Icon zugeordnet. Auch für die Wolkenbedeckung "N" sind entsprechende Icons definiert.
+
+Die Searchlist-Erweiterung `$presentweather()` liefert Wettersymbole aus verschiedenen Symbolsätzen nach dem Wetterzustand "ww" bzw. "w<sub>a</sub>w<sub>a</sub>" und der Wolkenbedeckung "N". Symbole, die als Bilddateien (.png) vorliegen, müssen auf der Website abgelegt und mittels `<img>` eingebunden werden. Die Symbole von Erik Flowers sind ein Zeichensatz (Font), der im `<head>` der HTML-Seite mittels `<link>` eingebunden werden muß. Die WMO-Symbole und SVG-Icons sind Vektorgraphiken (SVG), die von `$presentweather()` direkt eingebunden werden. Ein Beispiel ist unten angegeben.
 
 ## Symbolübersicht 
 
@@ -12,12 +14,93 @@ Die Liste ist für eine direkte Darstellung an dieser Stelle zu lang. Eine Über
 [Wettersymbole (Icons)](https://github.com/roe-dl/weewx-DWD/wiki/Wettersymbole-(Icons)) und die Übersichtsseite
 [Wetterzustand](https://www.woellsdorf-wetter.de/info/presentweather.html).
 
+## Konfiguration
+
+In `skin.conf` ist folgende Eintragung nötig:
+
+```
+[CheetahGenerator]
+    search_list_extensions = user.weathercodes.WeatherSearchList
+    ...
+```
+
+Gibt es die Zeile `search_list_extensions` schon, ist der Wert am Schluß mit Komma getrennt anzufügen.
+
+## Nutzung in Skins
+
+`$presentweather()` wird als Platzhalter (tag) verwendet. Als Parameter werden je nach gewünschter Darstellung der Wetterzustand "ww" (alternativ "w<sub>a</sub>w<sub>a</sub>") oder die Wolkenbedeckung "N" oder auch beide übergeben. Gibt es das Symbol (Icon) in einer Tag- und einer Nacht-Variante, muß auch diese Information als Parameter übergeben werden. Welcher Symbolsatz verwendet werden soll, wird durch Punkt getrennt als Attribut angefügt:
+
+```html
+$presentweather(ww=Wetterzustand, wawa=Wetterzustand, n=Wolkenbedeckung, night=Tag_Nacht_Auswahl, ...).attr
+```
+
+Die Parameter sind:
+* `ww`: der Wettercode ww oder eine Liste von Wettercodes, von denen
+   der "schlimmste" verwendet wird
+* `n`: die Wolkenbedeckung in Prozent (nur bei $ww<4 nötig und bei $ww==18 möglich)
+* `night`: `True`, wenn das Nachtsymbol verwendet werden soll
+* `wawa`: der Wettercode w<sub>a</sub>w<sub>a</sub> oder eine Liste von 
+   Wettercodes, von denen der "schlimmste" verwendet wird
+* Im Falle von `station` als `attr` können weitere Parameter
+  hinzugefügt werden, die Meßgrößen bestimmen, die mit in die
+  Darstellung aufgenommen werden sollen.
+
+Alle Parameter sind optional. Wenigstens einer von den Parametern
+`ww`, `n` und `wawa` muß ungleich `None` sein. Wenn sowohl `ww` als
+auch `wawa` vorhanden sind, wird `ww` verwendet und `wawa` ignoriert.
+`n` wird verwendet, wenn `ww` und `wawa` `None` oder kleiner 4 sind.
+
+`attr` ist eine der folgenden Möglichkeiten:
+* `ww`: der Wettercode, der aus der Liste herausgesucht wurde
+* `text`: Beschreibung des zugehörigen Wetterereignisses
+* `belchertown_icon`: Dateiname des Icons aus dem Belchertown-Icon-Satz
+* `dwd_icon`: Dateiname des Icons aus dem DWD-Icon-Satz
+* `aeris_icon`: Dateiname des Icons aus dem Aeris-Icon-Satz
+* `wi_icon`: Icon aus dem Icon-Satz von Erik Flowers
+* `svg_icon`: Wetter-Icon im SVG-Format
+* `svg_icon($width=128,$x=None,$y=None,$with_tooltip=True)`: 
+  Wetter-Icon im SVG-Format 
+  mit Größenangabe und Koordinaten
+* `svg_icon_filename`: Dateiname des SVG-Icons aus dem Wettersymbolesatz
+  in [weathericons](https://github.com/roe-dl/weathericons)
+* `wmo_symbol`: Symbol der Meteorologen für den Wetterzustand
+* `wmo_symbol($width,color=$color)`: Symbol der Meteorologen für den 
+  Wetterzustand mit Größenangabe und optionaler Farbangabe.
+* `n`: Wolkenbedeckung in Prozent (nur wenn nur `n` übergeben wurde)
+* `okta`: Wolkenbedeckung in Okta (nur wenn nur `n` übergeben wurde)
+* `station`: Erzeugung des Stationsmodells für Wetterkarten als
+  SVG-Graphik
+
+Die Dateinamen werden zusammen mit dem HTML-Tag `<img>` verwendet,
+zum Beispiel:
+
+```html
+<img src="$relative_url/images/$presentweather(ww=$ww,n=$n,night=$night).belchertown_icon" />
+```
+
+`wmo_symbol`, `svg_icon` und `station`werden dagegen direkt verwendet, zum Beispiel:
+
+```html
+$presentweather(ww=$ww,n=$n,night=$night).wmo_symbol(width=30)
+```
+
+Wird eine Farbe angegeben, wird das ganze Symbol einfarbig in dieser
+Farbe dargestellt. Wird keine Farbe angegeben, wird das Symbol in
+der Originalfarbgebung (ggf. mehrfarbig) dargestellt.
+
+Ebenso wird `wi_icon` direkt verwendet, zum Beispiel:
+
+```html
+$presentweather(ww=$ww,n=$n,night=$night).wi_icon
+```
+
+
 
 ## Beispiel
 
 Als Beispiel dient hier ein Template, das eine Tabelle der ganzen Symbole erzeugt, die mit `$presentweather()` dargestellt werden können. Das ist natürlich nicht der eigentliche Verwendungszweck, bietet aber die Gelegenheit, alle Möglichkeiten zu zeigen.
 
-```
+```html
 <!DOCTYPE html>
 #set $font_url = '//fonts.googleapis.com/css?family=Roboto%3A300%2C400%2C700&#038;ver=1.0'
 #set $wi_url = '//cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.9/css/weather-icons.min.css?ver=4.7.4'
