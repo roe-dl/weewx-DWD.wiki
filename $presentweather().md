@@ -6,7 +6,7 @@ Die Searchlist-Erweiterung `$presentweather()` liefert Wettersymbole aus verschi
 
 ### Bewölkungssymbole
 
-![image](https://github.com/roe-dl/weewx-DWD/assets/73126506/e14fe8bb-6c72-4d4d-8d5b-876408ddd7de)
+![image](https://github.com/roe-dl/weewx-DWD/assets/73126506/29646a5b-8c74-4eaa-95b8-4df4152ad26d)
 
 ### Symbole für den Wetterzustand
 
