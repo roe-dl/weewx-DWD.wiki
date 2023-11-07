@@ -15,7 +15,19 @@ Die Searchlist-Erweiterung `$presentweather()` liefert Wettersymbole aus verschi
 
 Die Liste ist für eine direkte Darstellung an dieser Stelle zu lang. Eine Übersicht bietet die Wiki-Seite
 [Wettersymbole (Icons)](https://github.com/roe-dl/weewx-DWD/wiki/Wettersymbole-(Icons)) und die Übersichtsseite
-[Wetterzustand](https://www.woellsdorf-wetter.de/info/presentweather.html).
+[Wetterzustand](https://www.woellsdorf-wetter.de/info/presentweather.html). Hier sind nur Beispiele angegeben.
+
+**SVG-Icons**
+Nebel | Nieselregen | Regen | Hagel | gefrierender Regen | Schneeregen | Schnee | Gewitter | Wind | Tornado
+----|---------|------|------|-------|------|--------------|------|---------|----
+40...49 | 50...55 | 60...65 | 87...90 | 56, 57, 66, 67 | 68, 69 | 70...75 | 91...99 | 30...39, 18 | 19
+<img src="https://www.woellsdorf-wetter.de/images/fog.svg" width="50px" /> | <img src="https://www.woellsdorf-wetter.de/images/drizzle.svg" width="50px" /> |<img src="https://www.woellsdorf-wetter.de/images/rain.svg" width="50px" /> | <img src="https://www.woellsdorf-wetter.de/images/hail.svg" width="50px" /> | <img src="https://www.woellsdorf-wetter.de/images/freezingrain.svg" width="50px" /> |<img src="https://www.woellsdorf-wetter.de/images/sleet.svg" width="50px" /> | <img src="https://www.woellsdorf-wetter.de/images/snow.svg" width="50px" /> | <img src="https://www.woellsdorf-wetter.de/images/thunderstorm.svg" width="50px" /> <img src="https://www.woellsdorf-wetter.de/images/thunderstorm-hail.svg" width="50px" />| <img src="https://www.woellsdorf-wetter.de/images/wind.svg" width="50px" /> | <img src="https://www.woellsdorf-wetter.de/images/tornado.png" width="50px" />
+
+**WMO-Symbole**
+WMO-Code-Tabelle 4677 ww | WMO-Code-Tabelle 4680 w<sub>a</sub>w<sub>a</sub>
+-------------------------|---------------------------
+![WMO-Code-Tabelle 4677](https://raw.githubusercontent.com/roe-dl/weathericons/master/WMO-code-table-4677-colored.png) | ![WMO-Code-Tabelle 4680](https://raw.githubusercontent.com/roe-dl/weathericons/master/WMO-code-table-4680-colored.png)
+
 
 ## Konfiguration
 
