@@ -111,7 +111,47 @@ $presentweather(ww=$ww,n=$n,night=$night).wi_icon
 
 
 
-## Beispiel
+## Beispiele
+
+* Regen
+
+  Anstelle der Zahl 61 kann eine Variable benutzt werden. Dateinamen werden zusammen mit `<img>` verwendet
+
+  ```
+  <img src="$station.station_url/images/$presentweather(ww=61).svg_icon_filename" />
+  ```
+
+  Ergebnis:
+
+  <img src="https://www.woellsdorf-wetter.de/images/rain.svg" />
+
+* wolkiges Wetter
+
+  Anstelle der Zahl kann eine Variable benutzt werden, die die aktuelle Wolkenbedeckung in Prozent enthält. SVG-Graphiken werden direkt eingefügt.
+
+  ```
+  $presentweather(n=50,night=False).svg_icon
+  $presentweather(n=50,night=False).text
+  ```
+
+  Ergebnis:
+
+  <img src="https://www.woellsdorf-wetter.de/images/partly-cloudy-day.svg" />
+  wolkig
+
+* WMO-Symbol für Regen nach Gewitter
+
+  Anstelle der Zahl 91 kann auch hier eine Variable genutzt werden. `width=50` skaliert die Graphik auf eine Größe von 50px.
+
+  ```
+  $presentweather(ww=91).wmo_symbol(width=50)
+  ```
+  
+  Ergebnis:
+
+  <img src="https://raw.githubusercontent.com/roe-dl/weathericons/master/ww-colored/wmo4677_ww91.svg" width="50px" />
+
+## Symboltabelle als Beispiel
 
 Als Beispiel dient hier ein Template, das eine Tabelle der ganzen Symbole erzeugt, die mit `$presentweather()` dargestellt werden können. Das ist natürlich nicht der eigentliche Verwendungszweck, bietet aber die Gelegenheit, alle Möglichkeiten zu zeigen.
 
