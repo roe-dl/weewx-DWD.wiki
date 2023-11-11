@@ -38,6 +38,6 @@ Parameter von `$presentweather`:
 * `barometer` (alternativ `PPPP`): Wenn dem Parameter ein einzelner Wert wie etwa `$current.barometer` zugewiesen wird, dann wird nur der aktuelle Luftdruck in das Stationsmodell aufgenommen. Wenn dagegen eine Zeitspanne übergeben wird wie im Beispiel gezeigt, werden aktueller Luftdruck, Luftdrucktendenz und das Symbol der Luftdrucktendenz dargestellt.
 
 Parameter von `station`:
-* `format`: Die Anordnung der Wetterelement ist nicht einheitlich. Die Norm der WMO sagt etwas anderes als der DWD. Mögliche Werte sind momentan `WMO` und `DWD`.
+* `format`: Die Anordnung der Wetterelemente ist nicht einheitlich. Die Norm der WMO sagt etwas anderes als der DWD. Mögliche Werte sind momentan `WMO` und `DWD`.
 * `width`: Durchmesser des Stationssymbols und abhängig davon die Größe aller anderen Elemente.
 * `color`: Darstellung des ganzen Symbols in der angegebenen Farbe
