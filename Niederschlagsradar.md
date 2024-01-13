@@ -41,6 +41,7 @@ Die Unterabschnitte `[[[Station]]]` und `[[[Karte]]]` können sich mit jeweils g
             prefix = ""
             map = 100, 100, 900, 1000
             borders = countrycoords.txt
+            background = light
 ```
 
 Wird die Konfiguration in eine Include-Datei ausgelagert, entfällt die Abschnittsbezeichnung `[WeatherServices]` und alle Abschnitte erhalten eine eckige Klammer weniger.
@@ -57,6 +58,7 @@ Die Schlüssel haben folgende Bedeutung:
 * `longitude`: geographische Länge des Ortes, für den die Daten ermittelt werden sollen (optional)
 * `map`: Abmessungen der zu erzeugenden Karte in Pixeln: Die ersten beiden Werte bezeichnen die Koordinaten der linken **unteren** Ecke der Karte, die anderen beiden Werte Breite und Höhe, Wertebereich 0...1100 in West-Ost-Richtung und 0...1200 in Süd-Nord-Richtung.
 * `borders`: Datei, die Linien enthält, die auf der Karte dargestellt werden sollen, z.B. als Landesgrenzen
+* `background`: Hintergrundfarbe. Mögliche Werte sind `light` und `dark` oder eine Farbangabe in #-Notation.
 
 ## Nutzung in Skins
 
