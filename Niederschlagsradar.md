@@ -2,7 +2,7 @@ Der Deutsche Wetterdienst bietet unterschiedlich aufbereitete Radar-Daten an, di
 
 ## Funktionsumfang
 
-Zur Zeit können nur Daten ausgewertet werden, die im Format HG bereitgestellt werden. Weitere Formate sind in Vorbereitung.
+Zur Zeit können nur Daten ausgewertet werden, die im Format HG ([Niederschlagsart 2m über Grund](https://www.dwd.de/DE/leistungen/radarprodukte/radarkomposit_hg.pdf;jsessionid=197B778365F9AE15F79A31F1701E7EBC.live11042?__blob=publicationFile&v=4)) bereitgestellt werden. Weitere Formate sind in Vorbereitung.
 
 Das Format HG liefert den aktuellen Niederschlagsstatus (d.h. gibt es Niederschlag und wenn ja, welcher Art) in einem 1km-Raster für Deutschland. Die Datei wird alle 5 Minuten aktualisiert. Das paßt insoweit sehr gut zum Standard-Aktualisierungsintervall von WeeWX. In Auswertung dieser Datei liefert das Modul folgende Daten:
 
@@ -142,7 +142,7 @@ Ort | geographische Breite | geographische Länge | Rechtswert | Hochwert
 ----|----------------------|---------------------|------------|----------
 Fichtelberg | 50.429444° | 12.954167° | 764264.57 m | -661198.14 m
 Brocken | 51.7991° | 10.6156° | 587565.63 m | -506791.63 m
-Zugspitze | 47.42122° | 10.9863 | 623159.66 m | -1022123.31 m
+Zugspitze | 47.42122° | 10.9863° | 623159.66 m | -1022123.31 m
 
 ## Beispielkarte
 
