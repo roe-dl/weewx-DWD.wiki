@@ -124,7 +124,7 @@ Der Deutsche Wetterdienst empfiehlt das Programm `proj`, das für Linux ganz nor
 
 Das Programm wird auf der Kommandozeile wie folgt aufgerufen:
 
-```
+```shell
 echo longitude latitude | proj +proj=stere +lat_0=90 +lat_ts=60 +lon_0=10 +a=6378137 +b=6356752.3142451802 +no_defs +x_0=543196.83521776402 +y_0=3622588.8619310018
 ```
 
@@ -132,9 +132,17 @@ echo longitude latitude | proj +proj=stere +lat_0=90 +lat_ts=60 +lon_0=10 +a=637
 
 Wenn man mehrere Koordinaten auf einmal umrechnen will, kann man die Werte auch in eine Datei schreiben (ein Koordinatenpaar pro Zeile) und beim Programmaufruf übergeben:
 
+```shell
+proj +proj=stere +lat_0=90 +lat_ts=60 +lon_0=10 +a=6378137 +b=6356752.3142451802 +no_defs +x_0=543196.83521776402 +y_0=3622588.8619310018 <datei_der_umzurechnenden_werte.txt >datei_der_umgerechneten_werte.txt
 ```
-proj +proj=stere +lat_0=90 +lat_ts=60 +lon_0=10 +a=6378137 +b=6356752.3142451802 +no_defs +x_0=543196.83521776402 +y_0=3622588.8619310018 <datei_der_umrechnenden_werte.txt >datei_der_umgerechneten_werte.txt
-```
+
+Beispiele:
+
+Ort | geographische Breite | geographische Länge | Rechtswert | Hochwert
+----|----------------------|---------------------|------------|----------
+Fichtelberg | 50.429444° | 12.954167° | 764264.57 m | -661198.14 m
+Brocken | 51.7991° | 10.6156° | 587565.63 m | -506791.63 m
+Zugspitze | 47.42122° | 10.9863 | 623159.66 m | -1022123.31 m
 
 ## Beispielkarte
 
@@ -143,4 +151,5 @@ proj +proj=stere +lat_0=90 +lat_ts=60 +lon_0=10 +a=6378137 +b=6356752.3142451802
 ## Links
 
 * [Radar-Produkte des Deutschen Wetterdienstes](https://www.dwd.de/DE/leistungen/radarprodukte/radarprodukte.html?nn=16102)
+* [Programm `proj`](https://proj.org)
 * [Beispielseite](https://www.woellsdorf-wetter.de/images/precipitation-radar-HG.html)
