@@ -20,7 +20,7 @@ Die Koordinaten der Projektion heißen **Rechtswert** (gemessen von West nach Os
 
 Die Konfiguration steht im Abschnitt `[WeatherServices]` in `weewx.conf`. Sollte es dabei zu Problemen mit der Größe der Konfigurationsdatei kommen, kann die Konfiguration auch mittels `include` in eine eigene Datei ausgelagert werden.
 
-Die Unterabschnitte `[[[Station]]]` und `[[[Karte]]]` können sich mit jeweils geändertem Namen (z.B. `Station1`, `Station2` usw.) wiederholen, wenn die Daten für mehrere Orte ermitteln oder mehrere Karten mit unterschiedlichen Ausschnitten erzeugen will.
+Die Unterabschnitte `[[[Station]]]` und `[[[Karte]]]` können sich mit jeweils geändertem Namen (z.B. `Station1`, `Station2` usw.) wiederholen, wenn man die Daten für mehrere Orte ermitteln oder mehrere Karten mit unterschiedlichen Ausschnitten erzeugen will.
 
 ```
 [WeatherServices]
@@ -43,7 +43,7 @@ Die Unterabschnitte `[[[Station]]]` und `[[[Karte]]]` können sich mit jeweils g
             borders = countrycoords.txt
 ```
 
-Wird die Konfiguration in eine Include-Datei ausgelagert, entfällt die Abschnittsbezeichnung `[[WeatherServices]]` und alle Abschnitte erhalten eine eckige Klammer weniger.
+Wird die Konfiguration in eine Include-Datei ausgelagert, entfällt die Abschnittsbezeichnung `[WeatherServices]` und alle Abschnitte erhalten eine eckige Klammer weniger.
 
 Die Schlüssel haben folgende Bedeutung:
 
@@ -55,7 +55,7 @@ Die Schlüssel haben folgende Bedeutung:
 * `northing`: Hochwert des Ortes, für den die Daten ermittelt werden sollen, in Meter
 * `latitude`: geographische Breite des Ortes, für den die Daten ermittelt werden sollen (optional)
 * `longitude`: geographische Länge des Ortes, für den die Daten ermittelt werden sollen (optional)
-* `map`: Abmessungen der zu erzeugenden Karte in Pixeln: Die ersten beiden Werte bezeichnen die Koordinaten linken **unteren** Ecke der Karte, die anderen beiden Werte Breite und Höhe, Wertebereich 0...1100 in West-Ost-Richtung und 0...1200 in Süd-Nord-Richtung.
+* `map`: Abmessungen der zu erzeugenden Karte in Pixeln: Die ersten beiden Werte bezeichnen die Koordinaten der linken **unteren** Ecke der Karte, die anderen beiden Werte Breite und Höhe, Wertebereich 0...1100 in West-Ost-Richtung und 0...1200 in Süd-Nord-Richtung.
 * `borders`: Datei, die Linien enthält, die auf der Karte dargestellt werden sollen, z.B. als Landesgrenzen
 
 ## Nutzung in Skins
@@ -65,10 +65,10 @@ Die Schlüssel haben folgende Bedeutung:
 Folgende Variablen (observation types) werden erzeugt:
 
 * `radarHGValue`: Niederschlagsstatus nach der Codierung des Deutschen Wetterdienstes (Rohwert)
-* `radarHGWawa`: zugehöriger w<sub>a</sub>w<sub>a</sub>-Code (Achtung! Es können keine Intensitäten dargestellt werden)
+* `radarHGWawa`: zugehöriger w<sub>a</sub>w<sub>a</sub>-Code (Achtung! Es können keine Intensitäten bereitgestellt werden)
 * `radarHGDateTime`: Zeitstempel der Information
 
-Wenn ein Präfix konfiguriert ist, ist es den o.g. Namen vorangestellt, wobei der erste Buchstabe in einen Großbuchstaben verwandelt wird. Ist das Präfix zum Beispiel `xyz`, lautet Name dann `xyzRadarHGValue`.
+Wenn ein Präfix konfiguriert ist, ist es den o.g. Namen vorangestellt, wobei der erste Buchstabe in einen Großbuchstaben verwandelt wird. Ist das Präfix zum Beispiel `xyz`, lautet der Name dann `xyzRadarHGValue`.
 
 Ein Wettersymbol kann wie folgt dargestellt werden:
 
@@ -130,8 +130,17 @@ echo longitude latitude | proj +proj=stere +lat_0=90 +lat_ts=60 +lon_0=10 +a=637
 
 `longitude` und `latitude` sind durch die entsprechenden Werte in Dezimalgrad mit Punkt als Dezimaltrennzeichen zu ersetzen. Bitte beachten Sie, daß die Reihenfolge der Werte umgekehrt zu den üblichen Gepflogenheiten ist.
 
+Wenn man mehrere Koordinaten auf einmal umrechnen will, kann man die Werte auch in eine Datei schreiben (ein Koordinatenpaar pro Zeile) und beim Programmaufruf übergeben:
+
+```
+proj +proj=stere +lat_0=90 +lat_ts=60 +lon_0=10 +a=6378137 +b=6356752.3142451802 +no_defs +x_0=543196.83521776402 +y_0=3622588.8619310018 <datei_der_umrechnenden_werte.txt >datei_der_umgerechneten_werte.txt
+```
+
 ## Beispielkarte
 
 ![radar-HG-2](https://github.com/roe-dl/weewx-DWD/assets/73126506/f5ebbf48-4b86-4dc6-a63d-9ef62c48782b)
 
+## Links
 
+* [Radar-Produkte des Deutschen Wetterdienstes](https://www.dwd.de/DE/leistungen/radarprodukte/radarprodukte.html?nn=16102)
+* [Beispielseite](https://www.woellsdorf-wetter.de/images/precipitation-radar-HG.html)
