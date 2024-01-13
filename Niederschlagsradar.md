@@ -41,6 +41,7 @@ Die Unterabschnitte `[[[Station]]]` und `[[[Karte]]]` können sich mit jeweils g
             prefix = ""
             map = 100, 100, 900, 1000
             borders = countrycoords.txt
+            filter = ..., ...
             background = light
 ```
 
@@ -58,7 +59,8 @@ Die Schlüssel haben folgende Bedeutung:
 * `longitude`: geographische Länge des Ortes, für den die Daten ermittelt werden sollen (optional)
 * `map`: Abmessungen der zu erzeugenden Karte in Pixeln: Die ersten beiden Werte bezeichnen die Koordinaten der linken **unteren** Ecke der Karte, die anderen beiden Werte Breite und Höhe, Wertebereich 0...1100 in West-Ost-Richtung und 0...1200 in Süd-Nord-Richtung.
 * `borders`: Datei, die Linien enthält, die auf der Karte dargestellt werden sollen, z.B. als Landesgrenzen
-* `background`: Hintergrundfarbe. Mögliche Werte sind `light` und `dark` oder eine Farbangabe in #-Notation.
+* `filter`: Liste von Orten, die *nicht* auf der Karte dargestellt werden sollen (optional)
+* `background`: Hintergrundfarbe. Mögliche Werte sind `light` und `dark` oder eine Farbangabe in #-Notation. (optional)
 
 ## Nutzung in Skins
 
