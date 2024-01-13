@@ -144,6 +144,12 @@ Fichtelberg | 50.429444° | 12.954167° | 764264.57 m | -661198.14 m
 Brocken | 51.7991° | 10.6156° | 587565.63 m | -506791.63 m
 Zugspitze | 47.42122° | 10.9863° | 623159.66 m | -1022123.31 m
 
+## Copyright/Urheberrechtsangaben
+
+Die Nutzungsbedingungen des Deutschen Wetterdienstes und der Anbieter geographischer Basisinformationen wie auch die GPL, unter der dieses Modul steht, verlangen Namensnennung. Dies ist bei der Veröffentlichung der Daten zu beachten. Deswegen enthält die erzeugte Graphik unten links solche Copyright- bzw. Urheberrechtsvermerke. Wenn der Kartenausschnitt so klein gewählt wird, daß diese Daten nicht direkt auf der Karte angebracht werden können, müssen sie anderweitig in räumlicher Nähe zu der Darstellung erscheinen.
+
+Auch für die Einzelwerte gilt die Vorschrift zur Nennung der Datenquellen.
+
 ## Beispielkarte
 
 ![radar-HG-2](https://github.com/roe-dl/weewx-DWD/assets/73126506/f5ebbf48-4b86-4dc6-a63d-9ef62c48782b)
