@@ -1,0 +1,137 @@
+Der Deutsche Wetterdienst bietet unterschiedlich aufbereitete Radar-Daten an, die in binären Formaten zur maschinellen Weiterverarbeitung bereitgestellt werden. Diese WeeWX-Erweiterung enthält auch ein Modul zur Verarbeitung von Radardaten.
+
+## Funktionsumfang
+
+Zur Zeit können nur Daten ausgewertet werden, die im Format HG bereitgestellt werden. Weitere Formate sind in Vorbereitung.
+
+Das Format HG liefert den aktuellen Niederschlagsstatus (d.h. gibt es Niederschlag und wenn ja, welcher Art) in einem 1km-Raster für Deutschland. Die Datei wird alle 5 Minuten aktualisiert. Das paßt insoweit sehr gut zum Standard-Aktualisierungsintervall von WeeWX. In Auswertung dieser Datei liefert das Modul folgende Daten:
+
+* den Niederschlagsstatus für in der Konfiguration definierte Orte als WeeWX-Variable (observation type) zur Darstellung in Skins
+* den zum Niederschlagsstatus passenden w<sub>a</sub>w<sub>a</sub>-Code zur Darstellung von Niederschlagssymbolen (Icons) mittels `$presentweather`
+* Karten des Niederschlagsstatus für Deutschland oder Teile davon 
+
+## Kartographie
+
+Da die Erde rund ist, kann man nicht so einfach ein 1km-Raster über einen Landstrich legen. Dazu muß man sich einer kartographischen Projektion bedienen. Eine solche hat der Deutsche Wetterdienst auch angewendet, um die Radardaten auf das Raster abzubilden. Von daher findet man die Daten für einen bestimmten Ort nicht an Hand der geographischen Koordinaten. Es ist eine Umrechnung erforderlich. Zum Glück empfiehlt der Deutsche Wetterdienst auch gleich ein passendes Programm, das frei verfügbar ist, und stellt die nötigen Parameter zu dessen Benutzung bereit.
+
+Die Koordinaten der Projektion heißen **Rechtswert** (gemessen von West nach Ost, englisch: easting) und **Hochwert** (gemessen von Süd nach Nord, englisch: northing).
+
+## Konfiguration
+
+Die Konfiguration steht im Abschnitt `[WeatherServices]` in `weewx.conf`. Sollte es dabei zu Problemen mit der Größe der Konfigurationsdatei kommen, kann die Konfiguration auch mittels `include` in eine eigene Datei ausgelagert werden.
+
+Die Unterabschnitte `[[[Station]]]` und `[[[Karte]]]` können sich mit jeweils geändertem Namen (z.B. `Station1`, `Station2` usw.) wiederholen, wenn die Daten für mehrere Orte ermitteln oder mehrere Karten mit unterschiedlichen Ausschnitten erzeugen will.
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/dwd
+    ...
+    [[radar]]
+        [[[Station]]]
+            provider = DWD
+            model = HG
+            easting = replace_me
+            northing = replace_me
+            prefix = ""
+            latitude = replace_me
+            longitude = replace_me
+        [[[Karte]]]
+            provider = DWD
+            model = HG
+            prefix = ""
+            map = 100, 100, 900, 1000
+            borders = countrycoords.txt
+```
+
+Wird die Konfiguration in eine Include-Datei ausgelagert, entfällt die Abschnittsbezeichnung `[[WeatherServices]]` und alle Abschnitte erhalten eine eckige Klammer weniger.
+
+Die Schlüssel haben folgende Bedeutung:
+
+* `path`: Ort, an den die erzeugte(n) Karte(n) gespeichert werden sollen
+* `provider`: hier immer `DWD`, weil die Daten vom Deutschen Wetterdienst stammen
+* `model`: zur Zeit nur `HG` möglich, weitere in Vorbereitung
+* `prefix`: Namenspräfix, der den Variablennamen (observation type) vorangestellt wird, wenn mehrere Orte konfiguriert sind; bei Karten Namensbestandteil des Dateinamens der erzeugten Datei
+* `easting`: Rechtswert des Ortes, für den die Daten ermittelt werden sollen, in Meter
+* `northing`: Hochwert des Ortes, für den die Daten ermittelt werden sollen, in Meter
+* `latitude`: geographische Breite des Ortes, für den die Daten ermittelt werden sollen (optional)
+* `longitude`: geographische Länge des Ortes, für den die Daten ermittelt werden sollen (optional)
+* `map`: Abmessungen der zu erzeugenden Karte in Pixeln: Die ersten beiden Werte bezeichnen die Koordinaten linken **unteren** Ecke der Karte, die anderen beiden Werte Breite und Höhe, Wertebereich 0...1100 in West-Ost-Richtung und 0...1200 in Süd-Nord-Richtung.
+* `borders`: Datei, die Linien enthält, die auf der Karte dargestellt werden sollen, z.B. als Landesgrenzen
+
+## Nutzung in Skins
+
+### Niederschlagsstatus für einzelne Orte
+
+Folgende Variablen (observation types) werden erzeugt:
+
+* `radarHGValue`: Niederschlagsstatus nach der Codierung des Deutschen Wetterdienstes (Rohwert)
+* `radarHGWawa`: zugehöriger w<sub>a</sub>w<sub>a</sub>-Code (Achtung! Es können keine Intensitäten dargestellt werden)
+* `radarHGDateTime`: Zeitstempel der Information
+
+Wenn ein Präfix konfiguriert ist, ist es den o.g. Namen vorangestellt, wobei der erste Buchstabe in einen Großbuchstaben verwandelt wird. Ist das Präfix zum Beispiel `xyz`, lautet Name dann `xyzRadarHGValue`.
+
+Ein Wettersymbol kann wie folgt dargestellt werden:
+
+```
+$presentweather($wawa=$current.radarHGWawa).svg_icon
+```
+
+Anstelle von `svg_icon` können auch andere Symbolsätze verwendet werden, siehe Beschreibung von `$presentweather`.
+
+### Karte
+
+Die Karten werden als Graphikdateien im PNG-Format erzeugt. 
+
+```
+<img src="radar-HG.png?v=$current.dateTime.raw" alt="Landkarte der Niederschlagssituation in Deutschland" style="max-width:900px" />
+```
+
+Die Anfügung mit `$current.dateTime.raw` ist nötig, um den Cache des Browsers zu überlisten, daß die Datei jedes Mal neu vom Server heruntergeladen wird.
+
+### Darstellung der Farblegende
+
+```
+#from user.weatherservicesradar import DwdRadar
+...
+                 #for $idx,$val in $DwdRadar.TEXT['de'].items()
+                 <p>
+                 <i class="statusIcon" style="background-color:$DwdRadar.COLORS[$idx]"></i>
+                 $val
+                 </p>
+                 #end for
+```
+
+Und in einer CSS-Datei:
+
+```
+.statusIcon {
+  width:14px;
+  height:14px;
+  display:inline-block;
+  border:1px solid #808080;
+}
+```
+
+Anstelle von `de` kann auch `en` stehen.
+
+## Koordinatenumrechnung
+
+Der Deutsche Wetterdienst empfiehlt das Programm `proj`, das für Linux ganz normal mit `apt-get` installiert werden kann. Der Konfigurationsstring lautet:
+
+```
++proj=stere +lat_0=90 +lat_ts=60 +lon_0=10 +a=6378137 +b=6356752.3142451802 +no_defs +x_0=543196.83521776402 +y_0=3622588.8619310018
+```
+
+Das Programm wird auf der Kommandozeile wie folgt aufgerufen:
+
+```
+echo longitude latitude | proj +proj=stere +lat_0=90 +lat_ts=60 +lon_0=10 +a=6378137 +b=6356752.3142451802 +no_defs +x_0=543196.83521776402 +y_0=3622588.8619310018
+```
+
+`longitude` und `latitude` sind durch die entsprechenden Werte in Dezimalgrad mit Punkt als Dezimaltrennzeichen zu ersetzen. Bitte beachten Sie, daß die Reihenfolge der Werte umgekehrt zu den üblichen Gepflogenheiten ist.
+
+## Beispielkarte
+
+![radar-HG-2](https://github.com/roe-dl/weewx-DWD/assets/73126506/f5ebbf48-4b86-4dc6-a63d-9ef62c48782b)
+
+
