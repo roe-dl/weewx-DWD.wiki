@@ -68,9 +68,17 @@ Die Schlüssel haben folgende Bedeutung:
 
 Folgende Variablen (observation types) werden erzeugt:
 
-* `radarHGValue`: Niederschlagsstatus nach der Codierung des Deutschen Wetterdienstes (Rohwert)
-* `radarHGWawa`: zugehöriger w<sub>a</sub>w<sub>a</sub>-Code (Achtung! Es können keine Intensitäten bereitgestellt werden)
-* `radarHGDateTime`: Zeitstempel der Information
+* für das Format HG:
+  * `radarHGValue`: Niederschlagsstatus nach der Codierung des Deutschen Wetterdienstes (Rohwert)
+  * `radarHGWawa`: zugehöriger w<sub>a</sub>w<sub>a</sub>-Code (Achtung! Es können keine Intensitäten bereitgestellt werden)
+  * `radarHGDateTime`: Zeitstempel der Information
+* für das Format WN:
+  * `radarWNDBZ`: Radarreflektivität in dBZ
+  * `radarWNDateTime`: Zeitstempel der Information
+* für das Format RV:
+  * `radarRVRain`: Niederschlagsmenge der letzten 5 Minuten
+  * `radarRVRainRate`: aktuelle Niederschlagsrate
+  * `radarRVDateTime`: Zeitstempel der Information
 
 Wenn ein Präfix konfiguriert ist, ist es den o.g. Namen vorangestellt, wobei der erste Buchstabe in einen Großbuchstaben verwandelt wird. Ist das Präfix zum Beispiel `xyz`, lautet der Name dann `xyzRadarHGValue`.
 
