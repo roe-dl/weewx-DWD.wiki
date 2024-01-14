@@ -51,7 +51,7 @@ Die Schlüssel haben folgende Bedeutung:
 
 * `path`: Ort, an den die erzeugte(n) Karte(n) gespeichert werden sollen
 * `provider`: hier immer `DWD`, weil die Daten vom Deutschen Wetterdienst stammen
-* `model`: zur Zeit nur `HG` möglich, weitere in Vorbereitung
+* `model`: `HG` für Niederschlagsart 2m über Grund, `WN` für Radarreflektivität, `RV` für Niederschlagsmenge und Niederschlagsrate
 * `prefix`: Namenspräfix, der den Variablennamen (observation type) vorangestellt wird, wenn mehrere Orte konfiguriert sind; bei Karten Namensbestandteil des Dateinamens der erzeugten Datei
 * `easting`: Rechtswert des Ortes, für den die Daten ermittelt werden sollen, in Meter
 * `northing`: Hochwert des Ortes, für den die Daten ermittelt werden sollen, in Meter
