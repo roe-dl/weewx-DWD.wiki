@@ -99,7 +99,7 @@ Die Anfügung mit `$current.dateTime.raw` ist nötig, um den Cache des Browsers 
 ...
                  #for $idx,$val in $DwdRadar.TEXT['de'].items()
                  <p>
-                 <i class="statusIcon" style="background-color:$DwdRadar.COLORS[$idx]"></i>
+                 <i class="statusIcon" style="background-color:$DwdRadar.COLORS_HG[$idx]"></i>
                  $val
                  </p>
                  #end for
