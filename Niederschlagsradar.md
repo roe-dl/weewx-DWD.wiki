@@ -2,13 +2,22 @@ Der Deutsche Wetterdienst bietet unterschiedlich aufbereitete Radar-Daten an, di
 
 ## Funktionsumfang
 
-Zur Zeit können nur Daten ausgewertet werden, die im Format HG ([Niederschlagsart 2m über Grund](https://www.dwd.de/DE/leistungen/radarprodukte/radarkomposit_hg.pdf;jsessionid=197B778365F9AE15F79A31F1701E7EBC.live11042?__blob=publicationFile&v=4)) bereitgestellt werden. Weitere Formate sind in Vorbereitung.
+Bei den Formaten, die von diesem Modul ausgewertet werden können, ist Deutschland in ein 1km-Raster eingeteilt. Für jeden Rasterpunkt werden verschiedene Meßwerte bereitgestellt. Die Daten werden alle 5 Minuten aktualisiert. Das paßt insoweit sehr gut zum Standard-Aktualisierungsintervall von WeeWX. In Auswertung dieser Daten liefert das Modul folgende Daten:
 
-Das Format HG liefert den aktuellen Niederschlagsstatus (d.h. gibt es Niederschlag und wenn ja, welcher Art) in einem 1km-Raster für Deutschland. Die Datei wird alle 5 Minuten aktualisiert. Das paßt insoweit sehr gut zum Standard-Aktualisierungsintervall von WeeWX. In Auswertung dieser Datei liefert das Modul folgende Daten:
+* aktuelle Meßwerte für in der Konfiguration definierte Orte als WeeWX-Variable (observation type) zur Darstellung in Skins
+* Karten für Deutschland oder einen Teil davon als PNG-Datei
 
-* den Niederschlagsstatus für in der Konfiguration definierte Orte als WeeWX-Variable (observation type) zur Darstellung in Skins
-* den zum Niederschlagsstatus passenden w<sub>a</sub>w<sub>a</sub>-Code zur Darstellung von Niederschlagssymbolen (Icons) mittels `$presentweather`
-* Karten des Niederschlagsstatus für Deutschland oder Teile davon 
+### Format HG
+
+Das Format HG liefert den aktuellen Niederschlagsstatus (d.h. gibt es Niederschlag und wenn ja, welcher Art). Die Werte werden zusätzlich in den passenden w<sub>a</sub>w<sub>a</sub>-Code zur Darstellung von Niederschlagssymbolen (Icons) mittels `$presentweather` umgewandelt. Die Karte zeigt die Niederschlagsart durch Farben. Eine Vorhersage stellt der Deutsche Wetterdienst für dieses Format nicht bereit.
+
+### Format WN
+
+Das Format WN liefert den Wert der Radarreflektivität dBZ. Dabei werden nicht nur die aktuellen Meßwerte übermittelt, sondern auch eine Vorhersage für die nächsten 2 Stunden. Diese ist im Moment noch nicht auswertbar. Die Karte zeigt die Werte in einer Farbskala.
+
+### Format RV
+
+Das Format RV liefert die Niederschlagsmenge der letzten 5 Minuten und die Niederschlagsrate. Dabei werden nicht nur die aktuellen Meßwerte übermittelt, sondern auch eine Vorhersage für die nächsten 2 Stunden. Diese ist im Moment noch nicht auswertbar. Die Karte zeigt die Werte (die sich wahlweise als Niederschlagsmenge der letzten 5 Minuten oder als aktuelle Niederschlagsrate interpretieren lassen) in einer Farbskala.
 
 ## Kartographie
 
