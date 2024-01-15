@@ -6,6 +6,7 @@ Bei den Formaten, die von diesem Modul ausgewertet werden können, ist Deutschla
 
 * aktuelle Meßwerte für in der Konfiguration definierte Orte als WeeWX-Variable (observation type) zur Darstellung in Skins
 * Karten für Deutschland oder einen Teil davon als PNG-Datei
+* Vorhersage der Radarreflektivität und der Niederschlagsintensität für die nächsten zwei Stunden als animierte GIF-Datei
 
 ### Format HG
 
