@@ -70,6 +70,7 @@ Die Schlüssel haben folgende Bedeutung:
 * `borders`: Datei, die Linien enthält, die auf der Karte dargestellt werden sollen, z.B. als Landesgrenzen
 * `filter`: Liste von Orten, die *nicht* auf der Karte dargestellt werden sollen (optional)
 * `background`: Hintergrundfarbe. Mögliche Werte sind `light` und `dark` oder eine Farbangabe in #-Notation. (optional)
+* `forecast`: nur bei `WN` und `RV`. Mögliche Werte sind `none` (keine Vorhersage), `PNG` (jeden Vorhersagezeitpunkt als eigenständige PNG-Datei speichern) oder `GIF` (Vorhersage als animierte GIF-Datei speichern).
 
 ## Nutzung in Skins
 
