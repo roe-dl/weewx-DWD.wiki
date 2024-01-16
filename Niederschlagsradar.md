@@ -67,7 +67,7 @@ Die Schlüssel haben folgende Bedeutung:
 * `northing`: Hochwert des Ortes, für den die Daten ermittelt werden sollen, in Meter
 * `latitude`: geographische Breite des Ortes, für den die Daten ermittelt werden sollen (optional)
 * `longitude`: geographische Länge des Ortes, für den die Daten ermittelt werden sollen (optional)
-* `map`: Abmessungen der zu erzeugenden Karte in Pixeln: Die ersten beiden Werte bezeichnen die Koordinaten der linken **unteren** Ecke der Karte, die anderen beiden Werte Breite und Höhe, Wertebereich 0...1100 in West-Ost-Richtung und 0...1200 in Süd-Nord-Richtung.
+* `map`: Abmessungen der zu erzeugenden Karte in Pixeln: Die ersten beiden Werte bezeichnen die Koordinaten der linken **unteren** Ecke der Karte, die anderen beiden Werte Breite und Höhe, Wertebereich 0...1100 in West-Ost-Richtung und 0...1200 in Süd-Nord-Richtung. Alternativ dazu kann der Kartenausschnitt auch durch Angabe eines Bundeslandes im ISO3166-2-Code (z.B. `DE-MV` für Mecklenburg-Vorpommern) angegeben werden. 
 * `borders`: Datei, die Linien enthält, die auf der Karte dargestellt werden sollen, z.B. als Landesgrenzen
 * `filter`: Liste von Orten, die *nicht* auf der Karte dargestellt werden sollen (optional)
 * `background`: Hintergrundfarbe. Mögliche Werte sind `light` und `dark` oder eine Farbangabe in #-Notation. (optional)
