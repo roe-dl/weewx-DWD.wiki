@@ -137,6 +137,44 @@ Und in einer CSS-Datei:
 
 Anstelle von `de` kann auch `en` stehen.
 
+## Testbetrieb
+
+Zu Testzwecken kann das Modul auch von der Kommandozeile aus aufgerufen werden. Auf diesem Wege kann man die Erzeugung der Karten testen und verschiedene Koordinaten ausprobieren, ohne jeweils WeeWX neu starten zu müssen. Es ist auch möglich, vorab heruntergeladene Dateien zu verarbeiten.
+
+Mit dem Aufruf
+
+```shell
+python3 /usr/share/weewx/user/weatherservicesradar.py --help
+```
+
+können die verfügbaren Aufrufparameter angezeigt werden. Dieser Aufruf gibt Folgendes aus:
+
+```
+Usage: weatherservicesradar.py [options] [file.bz2]
+
+Direct call is for testing only.
+
+Options:
+  -h, --help            show this help message and exit
+  --write-map           write map image
+  --image-size=X,Y,W,H  optional x y width height
+  --filter=LIST         optional list of locations to filter
+  --background=TYPE     optional background type light or dark
+  --svg                 output in SVG format
+  --print-locations     print locations list
+  --test-thread         test thread
+  -v, --verbose         Verbose output
+
+The maximum image size for HG is 1100px wide and 1200px high, referring to
+1100 km west-east and 1200 km south-north. Coordinates go from west to east
+and south to north, respectively.
+
+```
+
+Ohne Angabe einer Datei werden die aktuellen Daten im Format `HG` heruntergeladen und verarbeitet. Soll ein anderes Format heruntergeladen werden, ist anstelle eines Dateinamens `=WN` für das WN-Format und `=RV` für das RV-Format anzugeben. Wird eine Datei angegeben, ergibt sich das Format aus dem Inhalt der Datei.
+
+Bei `image-size` können wie auch in der WeeWX-Konfiguration die Namen der Bundesländer im ISO3166-2-Code angegeben werden. Beispielsweise führt die Option `--image-size=DE-MV` zur Erzeugung einer Karte für das Land Mecklenburg-Vorpommern.
+
 ## Koordinatenumrechnung
 
 Der Deutsche Wetterdienst empfiehlt das Programm `proj`, das für Linux ganz normal mit `apt-get` installiert werden kann. Der Konfigurationsstring lautet:
