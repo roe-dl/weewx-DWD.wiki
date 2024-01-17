@@ -51,6 +51,7 @@ Die Unterabschnitte `[[[Station]]]` und `[[[Karte]]]` können sich mit jeweils g
             prefix = ""
             map = 100, 100, 900, 1000
             borders = countrycoords.txt
+            borders_copyright = EuroGeographics
             filter = ..., ...
             background = light
 ```
@@ -69,9 +70,18 @@ Die Schlüssel haben folgende Bedeutung:
 * `longitude`: geographische Länge des Ortes, für den die Daten ermittelt werden sollen (optional)
 * `map`: Abmessungen der zu erzeugenden Karte in Pixeln: Die ersten beiden Werte bezeichnen die Koordinaten der linken **unteren** Ecke der Karte, die anderen beiden Werte Breite und Höhe, Wertebereich 0...1100 in West-Ost-Richtung und 0...1200 in Süd-Nord-Richtung. Alternativ dazu kann der Kartenausschnitt auch durch Angabe eines Bundeslandes im ISO3166-2-Code (z.B. `DE-MV` für Mecklenburg-Vorpommern) angegeben werden. 
 * `borders`: Datei, die Linien enthält, die auf der Karte dargestellt werden sollen, z.B. als Landesgrenzen
+* `borders_copyright`: Urheberrechtshinweistext, der auf die Quelle der Daten von `borders` verweist und auf der Karte unten links dargestellt wird
 * `filter`: Liste von Orten, die *nicht* auf der Karte dargestellt werden sollen (optional)
 * `background`: Hintergrundfarbe. Mögliche Werte sind `light` und `dark` oder eine Farbangabe in #-Notation. (optional)
 * `forecast`: nur bei `WN` und `RV`. Mögliche Werte sind `none` (keine Vorhersage), `PNG` (jeden Vorhersagezeitpunkt als eigenständige PNG-Datei speichern) oder `GIF` (Vorhersage als animierte GIF-Datei speichern).
+
+## Landesgrenzen und andere Linien
+
+Koordinatendateien für Landesgrenzen sind u.a. bei [EuroGeographics](https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/countries#countries20) und [Geofabrik](https://www.geofabrik.de) erhältlich. 
+
+Dateien, die pro Zeile ein Koordinatenpaar enthalten, können direkt dem Programm `proj` übergeben werden und erzeugen eine gleichartige Datei mit Rechts- und Hochwerten, die direkt bei der Option `borders` referenziert werden kann. Verschiedene Linien werden durch eine Zeile mit zwei Sternchen und einem Leerzeichen dazwischen getrennt. In der Koordinatendatei vor dem Aufruf von `proj` müssen es vier Sternchen sein.
+
+Zu beachten ist, daß alle diese Anbieter einen Urheberrechtshinweis verlangen. Dazu ist der Schlüssel `borders_copyright` zu benutzen. Im Falle von EuroGeographics ist das `EuroGeographics`, im Falle der bei Geofabrik heruntergeladenen Daten `OpenStreetMap, ODbL 1.0`.
 
 ## Nutzung in Skins
 
@@ -156,19 +166,24 @@ Direct call is for testing only.
 
 Options:
   -h, --help            show this help message and exit
-  --write-map           write map image
-  --image-size=X,Y,W,H  optional x y width height
-  --filter=LIST         optional list of locations to filter
-  --background=TYPE     optional background type light or dark
-  --svg                 output in SVG format
-  --print-locations     print locations list
-  --test-thread         test thread
-  -v, --verbose         Verbose output
+  -v, --verbose         verbose output
 
-The maximum image size for HG is 1100px wide and 1200px high, referring to
-1100 km west-east and 1200 km south-north. Coordinates go from west to east
-and south to north, respectively.
+  Commands:
+    --write-map         write map image
+    --print-locations   print locations list
+    --test-thread       test thread
 
+  Map creation options:
+    --image-size=X,Y,W,H
+                        optional x y width height
+    --filter=LIST       optional list of locations to filter
+    --borders=FILE      file of border coordinates
+    --background=TYPE   optional background type light or dark
+    --svg               output in SVG format
+
+The maximum image size for HG, WN, and RV is 1100px wide and 1200px high,
+referring to 1100 km west-east and 1200 km south-north. Coordinates go from
+west to east and south to north, respectively.
 ```
 
 Ohne Angabe einer Datei werden die aktuellen Daten im Format `HG` heruntergeladen und verarbeitet. Soll ein anderes Format heruntergeladen werden, ist anstelle eines Dateinamens `=WN` für das WN-Format und `=RV` für das RV-Format anzugeben. Wird eine Datei angegeben, ergibt sich das Format aus dem Inhalt der Datei.
