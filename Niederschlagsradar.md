@@ -37,6 +37,7 @@ Die Unterabschnitte `[[[Station]]]` und `[[[Karte]]]` können sich mit jeweils g
     path = /etc/weewx/skins/SKINNAME/dwd
     ...
     [[radar]]
+        places_de1200 = /path/to/file
         [[[Station]]]
             provider = DWD
             model = HG
@@ -73,15 +74,47 @@ Die Schlüssel haben folgende Bedeutung:
 * `borders_copyright`: Urheberrechtshinweistext, der auf die Quelle der Daten von `borders` verweist und auf der Karte unten links dargestellt wird
 * `filter`: Liste von Orten, die *nicht* auf der Karte dargestellt werden sollen (optional)
 * `background`: Hintergrundfarbe. Mögliche Werte sind `light` und `dark` oder eine Farbangabe in #-Notation. (optional)
+* `background_img`: Bilddatei, die als Hintergrund der Karte verwendet werden soll (optional)
 * `forecast`: nur bei `WN` und `RV`. Mögliche Werte sind `none` (keine Vorhersage), `PNG` (jeden Vorhersagezeitpunkt als eigenständige PNG-Datei speichern) oder `GIF` (Vorhersage als animierte GIF-Datei speichern).
+* `places_de1200`: Datei, die eine Tabelle zusätzlicher Orte zur Darstellung auf der Karte enthält (optional)
 
 ## Landesgrenzen und andere Linien
 
-Koordinatendateien für Landesgrenzen sind u.a. bei [EuroGeographics](https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/countries#countries20) und [Geofabrik](https://www.geofabrik.de) erhältlich. 
+Koordinatendateien für Landesgrenzen sind u.a. bei [EuroGeographics](https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/countries#countries20), [Geofabrik](https://www.geofabrik.de) und [Overpass-Turbo](http://overpass-turbo.eu) erhältlich. 
 
 Dateien, die pro Zeile ein Koordinatenpaar enthalten, können direkt dem Programm `proj` übergeben werden und erzeugen eine gleichartige Datei mit Rechts- und Hochwerten, die direkt bei der Option `borders` referenziert werden kann. Verschiedene Linien werden durch eine Zeile mit zwei Sternchen und einem Leerzeichen dazwischen getrennt. In der Koordinatendatei vor dem Aufruf von `proj` müssen es vier Sternchen sein.
 
-Zu beachten ist, daß alle diese Anbieter einen Urheberrechtshinweis verlangen. Dazu ist der Schlüssel `borders_copyright` zu benutzen. Im Falle von EuroGeographics ist das `EuroGeographics`, im Falle der bei Geofabrik heruntergeladenen Daten `OpenStreetMap, ODbL 1.0`.
+Zu beachten ist, daß alle diese Anbieter einen Urheberrechtshinweis verlangen. Dazu ist der Schlüssel `borders_copyright` zu benutzen. Im Falle von EuroGeographics ist das `EuroGeographics`, im Falle der bei Geofabrik und Overpass-Turbo heruntergeladenen Daten `OpenStreetMap, ODbL 1.0`.
+
+## Orte auf der Karte
+
+Zur Einordnung des Kartenbildes wird auf der Karte die Lage von Ortschaften dargestellt. Für die Darstellung Deutschlands im Ganzen sind ausreichend Ortschaften bereits vorkonfiguriert. Weitere Orte können hinzugefügt werden. Dazu muß der Schlüssel `places_de1200` existieren und auf eine Textdatei zeigen, die eine Tabelle der Orte enthält. Jede Zeile enthält einen Ort. Durch jeweils ein Leerzeichen getrennt muß die Zeile folgende Informationen enthalten:
+
+`Rechtswert` `Hochwert` `Ortsname` `Breite` `Höhe` `Maßstab`
+
+Die Spalten haben folgende Bedeutung:
+
+* `Rechtswert`, `Hochwert`: Koordinaten des Ortes in der Projektion in Metern (können mit dem Programm `proj` berechnet werden)
+* `Ortsname`: Name des Ortes (darf keine Leerzeichen enthalten, diese sind demzufolge durch Unterstreichstriche zu ersetzen)
+* `Breite`, `Höhe`: geographische Breite und Höhe des Ortes (die Zahlen werden zur Zeit nicht genutzt)
+* `Maßstab`: Um so größer die Zahl ist, um so kleiner muß der Kartenausschnitt sein, daß der Ort angezeigt wird. Das dient dazu, Übersichtskarten nicht mit Ortsnamen zu überfrachten.
+
+Für den Maßstab gilt folgende Zuordnung:
+
+Breite des Kartenausschnitts in km | Anzeige von Orten mit Maßstabswert
+-----------------------|-----------------------------------
+513...1100 km | 1.0
+301...512 km | bis 2.0
+257...300 km | bis 3.0
+201...256 km | bis 4.0
+167...200 km | bis 5.0
+129...166 km | bis 6.0
+101...128 km | bis 8.0
+51...100 km | bis 10.0
+bis 50 km | bis 20.0
+keine Darstellung | über 20.0
+
+Soll ein Ort, der in der Voreinstellung enthalten ist, ausgeblendet werden, ist er in die Datei aufzunehmen und mit einem Maßstabswert >20.0 zu versehen.
 
 ## Nutzung in Skins
 
@@ -167,6 +200,7 @@ Direct call is for testing only.
 Options:
   -h, --help            show this help message and exit
   -v, --verbose         verbose output
+  --places=FILE         optional list of places to show on the map
 
   Commands:
     --write-map         write map image
