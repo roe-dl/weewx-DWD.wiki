@@ -90,13 +90,13 @@ Zu beachten ist, daß alle diese Anbieter einen Urheberrechtshinweis verlangen. 
 
 Zur Einordnung des Kartenbildes wird auf der Karte die Lage von Ortschaften dargestellt. Für die Darstellung Deutschlands im Ganzen sind ausreichend Ortschaften bereits vorkonfiguriert. Weitere Orte können hinzugefügt werden. Dazu muß der Schlüssel `places_de1200` existieren und auf eine Textdatei zeigen, die eine Tabelle der Orte enthält. Jede Zeile enthält einen Ort. Durch jeweils ein Leerzeichen getrennt muß die Zeile folgende Informationen enthalten:
 
-`Rechtswert` `Hochwert` `Ortsname` `Breite` `Höhe` `Maßstab`
+`Rechtswert` `Hochwert` `Ortsname` `Breite` `Länge` `Maßstab`
 
 Die Spalten haben folgende Bedeutung:
 
 * `Rechtswert`, `Hochwert`: Koordinaten des Ortes in der Projektion in Metern (können mit dem Programm `proj` berechnet werden)
 * `Ortsname`: Name des Ortes (darf keine Leerzeichen enthalten, diese sind demzufolge durch Unterstreichstriche zu ersetzen)
-* `Breite`, `Höhe`: geographische Breite und Höhe des Ortes (die Zahlen werden zur Zeit nicht genutzt)
+* `Breite`, `Länge`: geographische Breite und Höhe des Ortes (die Zahlen werden zur Zeit nicht genutzt)
 * `Maßstab`: Um so größer die Zahl ist, um so kleiner muß der Kartenausschnitt sein, daß der Ort angezeigt wird. Das dient dazu, Übersichtskarten nicht mit Ortsnamen zu überfrachten.
 
 Für den Maßstab gilt folgende Zuordnung:
