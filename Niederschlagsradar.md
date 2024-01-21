@@ -96,7 +96,7 @@ Die Spalten haben folgende Bedeutung:
 
 * `Rechtswert`, `Hochwert`: Koordinaten des Ortes in der Projektion in Metern (können mit dem Programm `proj` berechnet werden)
 * `Ortsname`: Name des Ortes (darf keine Leerzeichen enthalten, diese sind demzufolge durch Unterstreichstriche zu ersetzen)
-* `Breite`, `Länge`: geographische Breite und Höhe des Ortes (die Zahlen werden zur Zeit nicht genutzt)
+* `Breite`, `Länge`: geographische Breite und Länge des Ortes (die Zahlen werden zur Zeit nicht genutzt)
 * `Maßstab`: Um so größer die Zahl ist, um so kleiner muß der Kartenausschnitt sein, daß der Ort angezeigt wird. Das dient dazu, Übersichtskarten nicht mit Ortsnamen zu überfrachten.
 
 Für den Maßstab gilt folgende Zuordnung:
@@ -115,6 +115,8 @@ bis 50 km | bis 20.0
 keine Darstellung | über 20.0
 
 Soll ein Ort, der in der Voreinstellung enthalten ist, ausgeblendet werden, ist er in die Datei aufzunehmen und mit einem Maßstabswert >20.0 zu versehen.
+
+Als Koordinaten eines Ortes wurde bei Städten der jeweilige Marktplatz (und dort, soweit vorhanden, der Brunnen) verwendet. Bei Dörfern, die keinen zentralen Platz haben, ist es der ungefähre Mittelpunkt der von der Bebauung eingenommenen Fläche.
 
 ## Nutzung in Skins
 
