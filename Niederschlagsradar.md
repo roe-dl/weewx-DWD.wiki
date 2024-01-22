@@ -14,11 +14,11 @@ Das Format HG liefert den aktuellen Niederschlagsstatus (d.h. gibt es Niederschl
 
 ### Format WN
 
-Das Format WN liefert den Wert der Radarreflektivität dBZ. Dabei werden nicht nur die aktuellen Meßwerte übermittelt, sondern auch eine Vorhersage für die nächsten 2 Stunden. Diese ist im Moment noch nicht auswertbar. Die Karte zeigt die Werte in einer Farbskala.
+Das Format WN liefert den Wert der Radarreflektivität dBZ. Dabei werden nicht nur die aktuellen Meßwerte übermittelt, sondern auch eine Vorhersage für die nächsten 2 Stunden. Die Karte zeigt die Werte in einer Farbskala.
 
 ### Format RV
 
-Das Format RV liefert die Niederschlagsmenge der letzten 5 Minuten und die Niederschlagsrate. Dabei werden nicht nur die aktuellen Meßwerte übermittelt, sondern auch eine Vorhersage für die nächsten 2 Stunden. Diese ist im Moment noch nicht auswertbar. Die Karte zeigt die Werte (die sich wahlweise als Niederschlagsmenge der letzten 5 Minuten oder als aktuelle Niederschlagsrate interpretieren lassen) in einer Farbskala.
+Das Format RV liefert die Niederschlagsmenge der letzten 5 Minuten und die Niederschlagsrate. Dabei werden nicht nur die aktuellen Meßwerte übermittelt, sondern auch eine Vorhersage für die nächsten 2 Stunden. Die Karte zeigt die Werte (die sich wahlweise als Niederschlagsmenge der letzten 5 Minuten oder als aktuelle Niederschlagsrate interpretieren lassen) in einer Farbskala.
 
 ## Kartographie
 
