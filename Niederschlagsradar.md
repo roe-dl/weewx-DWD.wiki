@@ -270,4 +270,4 @@ Auch für die Einzelwerte gilt die Vorschrift zur Nennung der Datenquellen.
 
 * [Radar-Produkte des Deutschen Wetterdienstes](https://www.dwd.de/DE/leistungen/radarprodukte/radarprodukte.html?nn=16102)
 * [Programm `proj`](https://proj.org)
-* [Beispielseite](https://www.woellsdorf-wetter.de/images/precipitation-radar-HG.html)
+* [Beispielseite](https://www.woellsdorf-wetter.de/maps/precipitation-radar-HG.html)
