@@ -20,6 +20,14 @@ Das Format WN liefert den Wert der Radarreflektivität dBZ. Dabei werden nicht n
 
 Das Format RV liefert die Niederschlagsmenge der letzten 5 Minuten und die Niederschlagsrate. Dabei werden nicht nur die aktuellen Meßwerte übermittelt, sondern auch eine Vorhersage für die nächsten 2 Stunden. Die Karte zeigt die Werte (die sich wahlweise als Niederschlagsmenge der letzten 5 Minuten oder als aktuelle Niederschlagsrate interpretieren lassen) in einer Farbskala.
 
+### Format HGRV
+
+Ein Format mit dieser Kennung gibt es beim Deutschen Wetterdienst nicht. Die Bezeichnung wird hier verwendet, um eine Zusammenfassung der Werte aus den Formaten HG und RV zu bezeichnen. Sie dient dazu, den Wetterzustand w<sub>a</sub>w<sub>a</sub> zu bestimmen (nur ausgewählte Codes, die mit Niederschlägen zusammenhängen). Außerdem kann eine Karte gezeichnet werden, bei der die Niederschlagsart durch die Farbe und die Niederschlagsintensität durch die Farbsättigung gekennzeichnet wird.
+
+### weitere Formate
+
+Die Formatbeschreibung beim Deutschen Wetterdienst enthält eine lange Liste von ähnlichen Formaten, die nicht alle öffentlich erhältlich sind. Einige davon aber schon. Sie lassen sich herunterladen und eingeschränkt auch zu Karten verarbeiten. Die für die Formate HG, WN und RV bereitgestellten Koordinatendateien sind dafür aber nicht nutzbar, da eine andere Projektion verwendet wird.
+
 ## Kartographie
 
 Da die Erde rund ist, kann man nicht so einfach ein 1km-Raster über einen Landstrich legen. Dazu muß man sich einer kartographischen Projektion bedienen. Eine solche hat der Deutsche Wetterdienst auch angewendet, um die Radardaten auf das Raster abzubilden. Von daher findet man die Daten für einen bestimmten Ort nicht an Hand der geographischen Koordinaten. Es ist eine Umrechnung erforderlich. Zum Glück empfiehlt der Deutsche Wetterdienst auch gleich ein passendes Programm, das frei verfügbar ist, und stellt die nötigen Parameter zu dessen Benutzung bereit.
@@ -63,7 +71,7 @@ Die Schlüssel haben folgende Bedeutung:
 
 * `path`: Ort, an den die erzeugte(n) Karte(n) gespeichert werden sollen
 * `provider`: hier immer `DWD`, weil die Daten vom Deutschen Wetterdienst stammen
-* `model`: `HG` für Niederschlagsart 2m über Grund, `WN` für Radarreflektivität, `RV` für Niederschlagsmenge und Niederschlagsrate
+* `model`: `HG` für Niederschlagsart 2m über Grund, `WN` für Radarreflektivität, `RV` für Niederschlagsmenge und Niederschlagsrate, `HGRV` für die kombinierten Daten aus Niederschlagsart und Niederschlagsrate. Es ist möglich, mehrere dieser Werte durch Komma getrennt anzugeben.
 * `prefix`: Namenspräfix, der den Variablennamen (observation type) vorangestellt wird, wenn mehrere Orte konfiguriert sind; bei Karten Namensbestandteil des Dateinamens der erzeugten Datei
 * `easting`: Rechtswert des Ortes, für den die Daten ermittelt werden sollen, in Meter
 * `northing`: Hochwert des Ortes, für den die Daten ermittelt werden sollen, in Meter
@@ -135,13 +143,16 @@ Folgende Variablen (observation types) werden erzeugt:
   * `radarRVRain`: Niederschlagsmenge der letzten 5 Minuten
   * `radarRVRainRate`: aktuelle Niederschlagsrate
   * `radarRVDateTime`: Zeitstempel der Information
+* für das kombinierte Format HGRV:
+  * `radarWawa`: w<sub>a</sub>w<sub>a</sub>-Code unter Einbeziehung der Intensität
+  * `radarRainRate`: Niederschlagsrate (derselbe Wert wie `radarRVRainRate`)
 
 Wenn ein Präfix konfiguriert ist, ist es den o.g. Namen vorangestellt, wobei der erste Buchstabe in einen Großbuchstaben verwandelt wird. Ist das Präfix zum Beispiel `xyz`, lautet der Name dann `xyzRadarHGValue`.
 
 Ein Wettersymbol kann wie folgt dargestellt werden:
 
 ```
-$presentweather($wawa=$current.radarHGWawa).svg_icon
+$presentweather($wawa=$current.radarWawa).svg_icon
 ```
 
 Anstelle von `svg_icon` können auch andere Symbolsätze verwendet werden, siehe Beschreibung von `$presentweather`.
