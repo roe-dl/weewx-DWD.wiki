@@ -143,6 +143,7 @@ Folgende Variablen (observation types) werden erzeugt:
   * `radarRVRain`: Niederschlagsmenge der letzten 5 Minuten
   * `radarRVRainRate`: aktuelle Niederschlagsrate
   * `radarRVDateTime`: Zeitstempel der Information
+  * `radarRVRainRateForecast`: Kurzfristvorhersage der Niederschlagsrate für die nächsten zwei Stunden im 5-Minuten-Intervall. Nur in der Form `$day.radarRVRainRateForecast.series` nutzbar.
 * für das kombinierte Format HGRV:
   * `radarWawa`: w<sub>a</sub>w<sub>a</sub>-Code unter Einbeziehung der Intensität
   * `radarRainRate`: Niederschlagsrate (derselbe Wert wie `radarRVRainRate`)
