@@ -194,6 +194,33 @@ Und in einer CSS-Datei:
 
 Anstelle von `de` kann auch `en` stehen.
 
+### Kurzfrist-Niederschlagsvorhersage
+
+Das Beispiel liefert eine waagerechte Tabelle mit den zu erwartenden Niederschlagsintensitäten der nächsten zwei Stunden im 5-Minuten-Abstand.
+
+```
+<table>
+  #set $forecast = $day.radarRVRainRateForecast.series
+  <tr>
+    <th>Zeit</th>
+    #for $i in $forecast
+    #if $i[1].raw>$current.dateTime.raw
+    <td class="center">$i[1].format("%H:%M")</td>
+    #end if
+    #end for
+  </tr>
+  <tr>
+    <th>mm/h</th>
+    #for $i in $forecast
+    #if $i[1].raw>$current.dateTime.raw
+    <td class="center">$i[2].format(add_label=False)</td>
+    #end if
+    #end for
+  </tr>
+</table>
+<p style="font-size:65%">vom DWD aus Radardaten berechnet, herausgegeben am ${current.radarRVDateTime}</p>
+```
+
 ## Testbetrieb
 
 Zu Testzwecken kann das Modul auch von der Kommandozeile aus aufgerufen werden. Auf diesem Wege kann man die Erzeugung der Karten testen und verschiedene Koordinaten ausprobieren, ohne jeweils WeeWX neu starten zu müssen. Es ist auch möglich, vorab heruntergeladene Dateien zu verarbeiten.
