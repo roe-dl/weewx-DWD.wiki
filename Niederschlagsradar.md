@@ -88,6 +88,8 @@ Die Schlüssel haben folgende Bedeutung:
 
 ## Landesgrenzen und andere Linien
 
+Drei vorbereitete Dateien mit Landesgrenzen zur unmittelbaren Verwendung finden Sie unter [skins/DWD/geo](https://github.com/roe-dl/weewx-DWD/tree/master/skins/DWD/geo). Sie unterscheiden sich in Umfang und Auflösung. Wenn Sie selbst so eine Datei erstellen wollen, gelten die folgenden Informationen.
+
 Koordinatendateien für Landesgrenzen sind u.a. bei [EuroGeographics](https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/countries#countries20), [Geofabrik](https://www.geofabrik.de) und [Overpass-Turbo](http://overpass-turbo.eu) erhältlich. 
 
 Dateien, die pro Zeile ein Koordinatenpaar enthalten, können direkt dem Programm `proj` übergeben werden und erzeugen eine gleichartige Datei mit Rechts- und Hochwerten, die direkt bei der Option `borders` referenziert werden kann. Verschiedene Linien werden durch eine Zeile mit zwei Sternchen und einem Leerzeichen dazwischen getrennt. In der Koordinatendatei vor dem Aufruf von `proj` müssen es vier Sternchen sein.
