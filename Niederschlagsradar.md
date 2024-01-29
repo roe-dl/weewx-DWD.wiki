@@ -194,7 +194,7 @@ Und in einer CSS-Datei:
 
 Anstelle von `de` kann auch `en` stehen.
 
-### Kurzfrist-Niederschlagsvorhersage
+### Kurzfrist-Niederschlagsvorhersage als Tabelle
 
 Das Beispiel liefert eine waagerechte Tabelle mit den zu erwartenden Niederschlagsintensitäten der nächsten zwei Stunden im 5-Minuten-Abstand.
 
@@ -220,6 +220,17 @@ Das Beispiel liefert eine waagerechte Tabelle mit den zu erwartenden Niederschla
 </table>
 <p style="font-size:65%">vom DWD aus Radardaten berechnet, herausgegeben am ${current.radarRVDateTime}</p>
 ```
+
+### Kurzfrist-Niederschlagsvorhersage als Diagramm in Belchertown-Skin
+
+in `graphs.conf`:
+
+```
+    [[RV]]
+        [[[radarRVRainRateForecast]]]
+```
+
+Wenn ein Präfix konfiguriert ist, ist es dem Namen voranzustellen. Wenn mehrere Orte konfiguriert sind, kann man sie in einem Diagramm darstellen, indem man die weiteren Variablen (observation type) jeweils in drei eckige Klammern eingeschlossen hinzufügt.
 
 ## Testbetrieb
 
