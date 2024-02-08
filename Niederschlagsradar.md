@@ -248,6 +248,7 @@ können die verfügbaren Aufrufparameter angezeigt werden. Dieser Aufruf gibt Fo
 
 ```
 Usage: weatherservicesradar.py [options] [file.bz2]
+       weatherservicesradar.py --convert-geojson [options] sourcefile targetfile
 
 Direct call is for testing only.
 
@@ -258,8 +259,10 @@ Options:
 
   Commands:
     --write-map         write map image
+    --get=LOCATION      print reading for the specified location
     --print-locations   print locations list
     --test-thread       test thread
+    --convert-geojson   convert geojson file to list for proj
 
   Map creation options:
     --image-size=X,Y,W,H
@@ -268,6 +271,10 @@ Options:
     --borders=FILE      file of border coordinates
     --background=TYPE   optional background type light or dark
     --svg               output in SVG format
+
+  GEOJSON options:
+    --include-comment   include comments in list
+    --color=COLOR       line color
 
 The maximum image size for HG, WN, and RV is 1100px wide and 1200px high,
 referring to 1100 km west-east and 1200 km south-north. Coordinates go from
