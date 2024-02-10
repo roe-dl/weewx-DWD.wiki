@@ -106,6 +106,9 @@ Die Spalten haben folgende Bedeutung:
 
 * `Rechtswert`, `Hochwert`: Koordinaten des Ortes in der Projektion in Metern (können mit dem Programm `proj` berechnet werden)
 * `Ortsname`: Name des Ortes (darf keine Leerzeichen enthalten, diese sind demzufolge durch Unterstreichstriche zu ersetzen)
+
+  Wird der Ortsbezeichnung ein Zirkumflex-Zeichen (Dach, Caret, `^`) vorangestellt, handelt es sich um einen Berg, der auf der Karte mit einem Dreieck anstelle eines Punktes markiert wird.
+
 * `Breite`, `Länge`: geographische Breite und Länge des Ortes (die Zahlen werden zur Zeit nicht genutzt)
 * `Maßstab`: Um so größer die Zahl ist, um so kleiner muß der Kartenausschnitt sein, daß der Ort angezeigt wird. Das dient dazu, Übersichtskarten nicht mit Ortsnamen zu überfrachten.
 
