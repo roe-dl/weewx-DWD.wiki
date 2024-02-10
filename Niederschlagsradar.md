@@ -327,7 +327,13 @@ Auch für die Einzelwerte gilt die Vorschrift zur Nennung der Datenquellen.
 
 ## Beispielkarte
 
+### Deutschland insgesamt
+
 ![radar-HG-2](https://github.com/roe-dl/weewx-DWD/assets/73126506/f5ebbf48-4b86-4dc6-a63d-9ef62c48782b)
+
+### Ausschnittskarte mit zusätzlichen Daten, gesetzt mittels der Optionen `places_de1200` and `borders`
+
+![image](https://github.com/roe-dl/weewx-DWD/assets/73126506/ce1d3de7-374b-47f0-b03d-7070f6d0761b)
 
 ## Links
 
