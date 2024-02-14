@@ -80,6 +80,7 @@ Die Schlüssel haben folgende Bedeutung:
 * `map`: Abmessungen der zu erzeugenden Karte in Pixeln: Die ersten beiden Werte bezeichnen die Koordinaten der linken **unteren** Ecke der Karte, die anderen beiden Werte Breite und Höhe, Wertebereich 0...1100 in West-Ost-Richtung und 0...1200 in Süd-Nord-Richtung. Alternativ dazu kann der Kartenausschnitt auch durch Angabe eines Bundeslandes im [ISO3166-2-Code](https://github.com/roe-dl/weewx-DWD/wiki/Abkürzungen-der-Bundesländer-beim-Deutschen-Wetterdienst)  (z.B. `DE-MV` für Mecklenburg-Vorpommern) angegeben werden. 
 * `borders`: Datei, die Linien enthält, die auf der Karte dargestellt werden sollen, z.B. als Landesgrenzen
 * `borders_copyright`: Urheberrechtshinweistext, der auf die Quelle der Daten von `borders` verweist und auf der Karte unten links dargestellt wird
+* `credits`: Copyright-Text auf der Karte (optional)
 * `filter`: Liste von Orten, die *nicht* auf der Karte dargestellt werden sollen (optional)
 * `background`: Hintergrundfarbe. Mögliche Werte sind `light` und `dark` oder eine Farbangabe in #-Notation. (optional)
 * `background_img`: Bilddatei, die als Hintergrund der Karte verwendet werden soll (optional)
