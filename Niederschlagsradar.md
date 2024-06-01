@@ -59,6 +59,7 @@ Die Unterabschnitte `[[[Station]]]` und `[[[Karte]]]` können sich mit jeweils g
             model = HG
             prefix = ""
             map = 100, 100, 900, 1000
+            name = Deutschland
             borders = countrycoords.txt
             borders_copyright = EuroGeographics
             filter = ..., ...
@@ -78,6 +79,7 @@ Die Schlüssel haben folgende Bedeutung:
 * `latitude`: geographische Breite des Ortes, für den die Daten ermittelt werden sollen (optional)
 * `longitude`: geographische Länge des Ortes, für den die Daten ermittelt werden sollen (optional)
 * `map`: Abmessungen der zu erzeugenden Karte in Pixeln: Die ersten beiden Werte bezeichnen die Koordinaten der linken **unteren** Ecke der Karte, die anderen beiden Werte Breite und Höhe, Wertebereich 0...1100 in West-Ost-Richtung und 0...1200 in Süd-Nord-Richtung. Alternativ dazu kann der Kartenausschnitt auch durch Angabe eines Bundeslandes im [ISO3166-2-Code](https://github.com/roe-dl/weewx-DWD/wiki/Abkürzungen-der-Bundesländer-beim-Deutschen-Wetterdienst)  (z.B. `DE-MV` für Mecklenburg-Vorpommern) angegeben werden. 
+* `name`: Name der Karte, der in das Titelfeld der Bilddatei aufgenommen werden soll
 * `borders`: Datei, die Linien enthält, die auf der Karte dargestellt werden sollen, z.B. als Landesgrenzen
 * `borders_copyright`: Urheberrechtshinweistext, der auf die Quelle der Daten von `borders` verweist und auf der Karte unten links dargestellt wird
 * `credits`: Copyright-Text auf der Karte (optional)
