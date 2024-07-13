@@ -8,10 +8,12 @@ Das Gebiet, für das die Vorhersage gilt, wird mit einem Buchstaben beschrieben:
 
 `area` | Gebiet
 -------|---------
-A | Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen B: Mecklenburg-Vorpommern
+A | Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen 
+B | Mecklenburg-Vorpommern
 C | Südwestliches Niedersachsen, Nordrhein-Westfalen
 D | Östliches und südliches Niedersachsen
-E | Berlin, Brandenburg und im nördlichen Sachsen-Anhalt F: Hessen, Rheinland-Pfalz, Saarland
+E | Berlin, Brandenburg und im nördlichen Sachsen-Anhalt 
+F | Hessen, Rheinland-Pfalz, Saarland
 G | südl. Sachsen-Anhalt, Thüringen, Sachsen
 H | Baden
 I | Württemberg, Franken ohne östl. Oberfranken 
