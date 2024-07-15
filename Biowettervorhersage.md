@@ -4,6 +4,44 @@ Unter *Biowetter* wird der Einfluß des Wetters auf das Befinden und auf die Aus
 
 Der DWD berechnet Indizes für verschiedene Einflußgrößen. Sie gelten für jeweils größere Gebiete. 
 
+### Konfiguration
+
+Die Konfiguration steht im Abschnitt `[WeatherServices]` und `[[forecast]]`.
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/dwd
+    ...
+    [[forecast]]
+        ...
+        [[[Health]]]
+            # Biowetter
+            log_sleeping = true
+            # Anbieter
+            provider = DWD
+            model = biowetter
+            # Vorhersageregion (Beispiel)
+            area = 'G'
+            # Dateiname der zu erzeugenden Datei health-biowetter-<file>*
+            file = 'G'
+            # Präfix für Meßgrößen
+            prefix = ''
+```
+
+Die Schlüssel haben folgende Bedeutung:
+
+* `path`: Ort, an dem die erzeugten HTML-*.inc-Dateien gespeichert werden sollen
+* `provider`: hier immer `DWD` für den Deutschen Wetterdienst
+* `model`: hier `biowetter` für die Biowettervorhersage
+* `area`: Vorhersagegebiet, für das die Vorhersage erzeugt werden soll; Schlüssel siehe [Vorhersagegebiete](#Vorhersagegebiete)
+* `file`: Dateiname `health-biowetter-<file>.inc`
+* `prefix`: Präfix für die Meßgrößen
+* `log_success`: Soll bei Erfolg eine Syslog-Meldung erzeugt werden?
+* `log_failure`: Soll bei Fehlern eine Syslog-Meldung erzeugt werden?
+* `log_sleeping`: Soll eine Syslog-Meldung erzeugt werden, wie lange der Thread bis zur nächsten Abfrage der Daten schläft?
+
+### Vorhersagegebiete
+
 Das Gebiet, für das die Vorhersage gilt, wird mit einem Buchstaben beschrieben:
 
 `area` | Gebiet
@@ -21,3 +59,22 @@ J | Niederbayern, Oberpfalz, östl. Oberfranken
 K | Schwaben, Oberbayern
 
 Quelle: [Gefahrenindizes für Wetterfühlige](https://opendata.dwd.de/climate_environment/health/alerts/Beschreibung_biowetter.pdf)
+
+### Nutzung in Skins
+
+Folgende Meßgrößen (observation type) werden bereitgestellt, die wie andere Meßgrößen auch benutzt werden können:
+
+* `biowetterLastUpdate`: Zeitstempel des letzten Updates
+* `biowetterNextUpdate`: wann das nächste Update geplant ist
+* `biowetterIssued`: Ausgabedatum der aktuellen Vorhersage
+* `biowetterValidFrom`: Werte gültig seit
+* `biowetterValidTo`: Werte gültig bis
+* `biowetterValue`: Code (Type String)
+
+Beispiel: `$current.biowetterIssued`
+
+Wurde in der Konfiguration ein Präfix spezifiziert, beginnen die Meßgrößennamen mit dem Präfix, und es folgen die obigen Bezeichnungen jeweils mit großem Anfangsbuchstaben.
+
+Außerdem werden HTML-Tabellen erzeugt, die mit der `#include`-Direktive in Skins eingefügt werden können.
+
+Beispiel: `#include "dwd/health-biowetter-G.inc` (falls `file = 'G'` gesetzt wurde)
