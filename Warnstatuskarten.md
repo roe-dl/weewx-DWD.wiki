@@ -62,6 +62,60 @@ Die Datei wird als Graphik eingebunden.
 
 `LZ` ist durch den Gebietscode zu ersetzen, der beim Schlüssel `area` angegeben wurde. `os.path.getmtime` ist erforderlich, damit beim Nutzer bei einem Update die aktuelle Datei vom Server geladen und nicht eine veraltete Version aus dem Cache angezeigt wird. `$relative_url` steht für den relativen Pfad zwischen der Webseite, in die die Graphik eingebunden wurde, und dem Grundverzeichnis der Skin. Aufgelöst ist das typischerweise entweder `.` oder `..`.
 
+## DWD-Warnkarte "Bundesländer"
+
+Die Karten zeigen den Warnstatus mit Farben innerhalb des gewählten Bundeslandes. Auf der Karte sind Gebietsgrenzen markiert.
+
+### Konfiguration
+
+Die Konfiguration steht im Abschnitt `[WeatherServices]` der `weewx.conf`.
+
+Der Unterabschnitt `[[[Bundesland]]]` kann sich mit unterschiedlichen Namen (z.B. `WarnungenNRW`, `WarnungenSHH` usw.) wiederholen, wenn mehrere Karten heruntergeladen werden sollen.
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/dwd
+    ...
+    [[download]]
+        [[[Bundesland]]]
+            provider = DWD
+            model = warning-map
+            area = ...
+```
+
+Die Schlüssel haben folgende Bedeutung:
+
+* `path`: Ort, an den die heruntergeladene Karte gespeichert werden soll
+* `provider`: hier `DWD`, da die Karte vom Deutschen Wetterdienst bereitgestellt wird
+* `model`: hier `warning-map` für diese Karte
+* `area`: Gebiet, für das die Karte heruntergeladen werden soll
+
+Damit die Warnkarte auf den Server hochgeladen wird, muß sie in `skin.conf` ergänzt werden, zum Beispiel:
+
+```
+[CopyGenerator]
+    ...
+    copy_always = ...,dwd/warnungen_gemeinde_map_nrw.png
+```
+
+`nrw` ist durch den Gebietscode zu ersetzen, der beim Schlüssel `area` angegeben wurde.
+
+### Gebiete
+
+Die hier zu verwendenden Kürzel der Bundesländer sind unter [Abkürzungen der Bundesländer beim Deutschen Wetterdienst](https://github.com/roe-dl/weewx-DWD/wiki/Abkürzungen-der-Bundesländer-beim-Deutschen-Wetterdienst) in der Spalte "Warnlage" zu finden.
+
+Daneben kann die Karte noch auf einzelne Warnkriterien beschränkt werden. Dazu muß das Warnkriterium durch Unterstreichstrich getrennt an das Bundesland angefügt werden, z.B. `nrw_gewitter` für den Gewitterwarnstatus in Nordrhein-Westfalen. Definiert sind die Warnkriterien `gewitter`, `schnee`, `nebel`, `glatteis`, `hitze`, `regen`, `sturm`, `frost`, `tauwetter` und `uv`.
+
+### Verwendung in Skins
+
+Die Datei wird als Graphik eingebunden. 
+
+```
+<img src="$relative_url/dwd/warnungen_gemeinde_map_nrw.png?v=<%=os.path.getmtime("/etc/weewx/skins/SKINNAME/dwd/warnungen_gemeinde_map_nrw.png")%>" />
+```
+
+`nrw` ist durch das Kürzel des Bundeslandes zu ersetzen, das bei `area` angegeben wurde.
+
 ## Copyright/Urheberrechtsangaben/Nutzungsbedingungen
 
 Bitte beachten Sie die Nutzungsbedingungen des Herausgebers, hier des Deutschen Wetterdienstes. 
