@@ -62,6 +62,10 @@ Die Datei wird als Graphik eingebunden.
 
 `LZ` ist durch den Gebietscode zu ersetzen, der beim Schlüssel `area` angegeben wurde. `os.path.getmtime` ist erforderlich, damit beim Nutzer bei einem Update die aktuelle Datei vom Server geladen und nicht eine veraltete Version aus dem Cache angezeigt wird. `$relative_url` steht für den relativen Pfad zwischen der Webseite, in die die Graphik eingebunden wurde, und dem Grundverzeichnis der Skin. Aufgelöst ist das typischerweise entweder `.` oder `..`.
 
+## Copyright/Urheberrechtsangaben/Nutzungsbedingungen
+
+Bitte beachten Sie die Nutzungsbedingungen des Herausgebers, hier des Deutschen Wetterdienstes. 
+
 ## Verweise
 
 * [DWD-Homepagewetter](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/objekteinbindung_node.html#doc582840bodyText6)
