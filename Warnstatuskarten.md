@@ -116,6 +116,70 @@ Die Datei wird als Graphik eingebunden.
 
 `nrw` ist durch das Kürzel des Bundeslandes zu ersetzen, das bei `area` angegeben wurde.
 
+## DWD-Warnkarten mit beliebigem Ausschnitt
+
+Vom Geoserver des Deutschen Wetterdienstes kann man Karten mit beliebigen Ausschnitten herunterladen, so etwa für den eigenen Landkreis. Lediglich die eigene Stadt oder Gemeinde lohnt sich hier nicht, denn dann erhielte man nur eine einheitlich eingefärbte Fläche. Innerhalb eines Landkreises kann sich der Warnstatus von Gemeinde zu Gemeinde aber unterscheiden.
+
+### Konfiguration
+
+Die Konfiguration steht im Abschnitt `[WeatherServices]` der `weewx.conf`.
+
+Der Unterabschnitt `[[[Warnkarte]]]` kann sich mit unterschiedlichen Namen (z.B. `WarnkarteA`, `WarnkarteB` usw.) wiederholen, wenn mehrere Karten heruntergeladen werden sollen.
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/dwd
+    ...
+    [[download]]
+        [[[Warnkarte]]]
+            provider = DWD
+            url = "https://maps.dwd.de/geoserver/dwd/ows?..."
+            file = "..."
+```
+
+Die Schlüssel haben folgende Bedeutung:
+
+* `path`: Ort, an den die heruntergeladene Karte gespeichert werden soll
+* `provider`: hier `DWD`, da die Karte vom Deutschen Wetterdienst bereitgestellt wird (hier optional)
+* `url`: URL zum Herunterladen der Karte
+* `file`: Dateiname, unter dem die Karte gespeichert werden soll
+
+Damit die Warnkarte auf den Server hochgeladen wird, muß sie in `skin.conf` ergänzt werden, zum Beispiel:
+
+```
+[CopyGenerator]
+    ...
+    copy_always = ...,dwd/warnkarte.png
+```
+
+`warnkarte.png` ist durch den Dateinamen zu ersetzen, der beim Schlüssel `file` angegeben wurde.
+
+### Abfrageparameter
+
+Der gewünschte Ausschnitt ist in der URL nach dem Fragezeichen zu spezifizieren.
+
+---------------
+
+service=WMS&version=1.3&request=GetMap&layers=dwd:Warngebiete_Gemeinden,dwd:Gewaessernetz_Deutschland_fein,dwd:Warnungen_Gemeinden&bbox=**Grenzkoordinaten**&width=**Bildbreite**&height=**Bildhöhe**&format=image%2Fpng&cql_filter=WARNCELLID%20IN%20(**...**);INCLUDE;WARNCELLID%20IN%20(**...**)
+
+---------------
+
+**Grenzkoordinaten** ist eine kommagetrennte Liste aus vier geographischen Koordinaten (West, Süd, Ost und Nord). **Bildbreite** und **Bildhöhe** geben die Bildgröße in Pixeln an.
+
+Anstelle der drei Punkte ist eine kommagetrennte Liste der Warncell-IDs der Gemeinden anzugeben, die dargestellt werden sollen. An beiden Stellen muß dieselbe Liste stehen. Jede Warncell-ID ist in `%27` einzuschließen.
+
+Details sind dem Dokument [WMS-Dienste für die eigene Website mit den DWD-Geodiensten](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/einbindung_karten_geodienste.pdf?__blob=publicationFile&v=14) zu entnehmen, das beim Deutschen Wetterdienst heruntergeladen werden kann.
+
+### Verwendung in Skins
+
+Die Datei wird als Graphik eingebunden. 
+
+```
+<img src="$relative_url/dwd/warnkarte.png?v=<%=os.path.getmtime("/etc/weewx/skins/SKINNAME/dwd/warnkarte.png")%>" />
+```
+
+`warnkarte.png` ist durch den Dateinamen zu ersetzen, das bei `file` angegeben wurde.
+
 ## Copyright/Urheberrechtsangaben/Nutzungsbedingungen
 
 Bitte beachten Sie die Nutzungsbedingungen des Herausgebers, hier des Deutschen Wetterdienstes. 
@@ -123,3 +187,5 @@ Bitte beachten Sie die Nutzungsbedingungen des Herausgebers, hier des Deutschen 
 ## Verweise
 
 * [DWD-Homepagewetter](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/objekteinbindung_node.html#doc582840bodyText6)
+* [WMS-Dienste für die eigene Website mit den DWD-Geodiensten](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/einbindung_karten_geodienste.pdf?__blob=publicationFile&v=14)
+
