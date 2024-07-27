@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/69ada32e-bce9-4354-b5d4-6f82bedc66ab)
+
 Unter *Biowetter* wird der Einfluß des Wetters auf das Befinden und auf die Ausprägung der Symptome verschiedener chronischer Krankheiten verstanden. Die Auswirkungen sind nicht bei allen Menschen gleich. Für einen einzelnen Menschen können bestimmte Faktoren auch gar nicht relevant sein. Der Nutzer muß die Werte deshalb stets mit einer persönlichen Gewichtung versehen.
 
 ## Deutscher Wetterdienst
