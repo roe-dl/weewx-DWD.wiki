@@ -90,6 +90,8 @@ Die Gebiete werden durch eine Zahl beschrieben:
 
 Quelle: [Pollenflug-Gefahrenindex](https://opendata.dwd.de/climate_environment/health/alerts/Beschreibung_pollen_s31fg.pdf)
 
+Wenn das Bundesland in Teilgebiete untergliedert ist (Einerstelle ungleich 0), dann gibt es nur Vorhersagen für diese Teilgebiete, nicht für das komplette Bundesland.
+
 ### Nutzung in Skins
 
 Folgende Meßgrößen (observation type) werden bereitgestellt, die wie andere Meßgrößen auch benutzt werden können:
