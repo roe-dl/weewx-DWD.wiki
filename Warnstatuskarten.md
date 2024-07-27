@@ -170,6 +170,11 @@ Anstelle der drei Punkte ist eine kommagetrennte Liste der Warncell-IDs der Geme
 
 Details sind dem Dokument [WMS-Dienste für die eigene Website mit den DWD-Geodiensten](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/einbindung_karten_geodienste.pdf?__blob=publicationFile&v=14) zu entnehmen, das beim Deutschen Wetterdienst heruntergeladen werden kann.
 
+Beispiel Warnstatuskarte für den ehemaligen Landkreis Döbeln:
+```
+url = "https://maps.dwd.de/geoserver/dwd/ows?service=WMS&version=1.3&request=GetMap&layers=dwd:Warngebiete_Gemeinden,dwd:Gewaessernetz_Deutschland_fein,dwd:Warnungen_Gemeinden&bbox=12.83,51.04,13.28,51.24&width=512&height=362&format=image%2Fpng&cql_filter=WARNCELLID%20IN%20(%27814522080%27,%27814522220%27,%27814522250%27,%27814522310%27,%27814522450%27,%27814522510%27,%27814522570%27,%27814522620%27);INCLUDE;WARNCELLID%20IN%20(%27814522080%27,%27814522250%27,%27814522310%27,%27814522450%27,%27814522510%27,%27814522570%27,%27814522620%27,%27814522220%27)"
+```
+
 ### Verwendung in Skins
 
 Die Datei wird als Graphik eingebunden. 
