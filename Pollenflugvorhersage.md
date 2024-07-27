@@ -50,39 +50,39 @@ Die Gebiete werden durch eine Zahl beschrieben:
 
 `area` | Gebiet
 -------|----------
-10 | Schleswig-Holstein und Hamburg 
+(10) | Schleswig-Holstein und Hamburg 
 11 | Inseln und Marschen 
 12 | Geest,Schleswig-Holstein und Hamburg 
 20 | Mecklenburg-Vorpommern 
-30 | Niedersachsen und Bremen
+(30) | Niedersachsen und Bremen
 31 | Westl. Niedersachsen/Bremen 
 32 | Östl. Niedersachsen 
-40 | Nordrhein-Westfalen 
+(40) | Nordrhein-Westfalen 
 41 | Rhein.-Westfäl. Tiefland
 42 | Ostwestfalen 
 43 | Mittelgebirge NRW 
 50 | Brandenburg und Berlin 
-60 | Sachsen-Anhalt 
+(60) | Sachsen-Anhalt 
 61 | Tiefland Sachsen-Anhalt 
 62 | Harz
-70 | Thüringen
+(70) | Thüringen
 71 | Tiefland Thüringen
 72 | Mittelgebirge Thüringen
-80 | Sachsen
+(80) | Sachsen
 81 | Tiefland Sachsen
 82 | Mittelgebirge Sachsen
-90 | Hessen
+(90) | Hessen
 91 | Nordhessen und hess. Mittelgebirge
 92 | Rhein-Main
-100 | Rheinland-Pfalz und Saarland
+(100) | Rheinland-Pfalz und Saarland
 101 | Rhein, Pfalz, Nahe und Mosel 
 102 | Mittelgebirgsbereich Rheinland-Pfalz
 103 | Saarland
-110 | Baden-Württemberg
+(110) | Baden-Württemberg
 111 | Oberrhein und unteres Neckartal 
 112 | Hohenlohe/mittlerer Neckar/Oberschwaben 
 113 | Mittelgebirge Baden-Württemberg
-120 | Bayern
+(120) | Bayern
 121 | Allgäu/Oberbayern/Bay. Wald
 122 | Donauniederungen
 123 | Bayern nördl. der Donau, o. Bayr. Wald, o. Mainfranken 
