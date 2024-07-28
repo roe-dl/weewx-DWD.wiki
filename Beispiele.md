@@ -4,4 +4,4 @@ Diese Seite soll Links auf Beispielseiten zeigen. Sie können einen Link auf Ihr
 
 * Wetterstation Moritzberg, Hildesheim: [Vorhersage, Warnungen, Warnkarte, Biowetter und Pollenflug](http://weather.stegli.de/forecast/)
 
-* Mobile Wetterstation: [Vorhersage, Warnungen, Warnkarte](<a href="http://rv.stegli.de/" target="_blank" rel="noopener noreferrer">http://rv.stegli.de/</a>) 
+* Mobile Wetterstation: (<a href="http://rv.stegli.de/" target="_blank" rel="noopener noreferrer">[Vorhersage, Warnungen, Warnkarte]</a>) 
