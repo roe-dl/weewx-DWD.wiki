@@ -30,6 +30,10 @@ Der Unterabschnitt `[[[Pollen]]]` kann sich unter jeweils anderem Namen (z.B. `P
             file = '81'
             # Präfix für Meßgrößen
             prefix = ''
+            # Name des Vorhersagegebietes über der Tabelle darstellen oder nicht (optional)
+            show_placemark = true
+            # Überschreiben der Klassenzuordnung der Tabelle (optional)
+            horizontal_table_classes = "dwdpollentable table-striped"
 ```
 
 Die Schlüssel haben folgende Bedeutung:
