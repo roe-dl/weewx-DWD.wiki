@@ -28,6 +28,14 @@ Die Konfiguration steht im Abschnitt `[WeatherServices]` und `[[forecast]]`.
             file = 'G'
             # Präfix für Meßgrößen
             prefix = ''
+            # Größe der Symbole (optional)
+            plusminus_icon_size = 20
+            # Name des Vorhersagegebietes über der Tabelle darstellen oder nicht (optional)
+            show_placemark = true
+            # Überschreiben der Klassenzuordnung der Tabelle (optional)
+            horizontal_table_classes = "dwdbiowettertable table-striped"
+            # Überschreiben der Klassenzuordnung der Zwischenüberschriften (optional)
+            horizontal_main_effect_td_classes = "records-header"
 ```
 
 Die Schlüssel haben folgende Bedeutung:
