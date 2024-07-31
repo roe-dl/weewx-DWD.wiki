@@ -49,6 +49,10 @@ Die Schlüssel haben folgende Bedeutung:
 * `log_success`: Soll bei Erfolg eine Syslog-Meldung erzeugt werden?
 * `log_failure`: Soll bei Fehlern eine Syslog-Meldung erzeugt werden?
 * `log_sleeping`: Soll eine Syslog-Meldung erzeugt werden, wie lange der Thread bis zur nächsten Abfrage der Daten schläft?
+* `plusminus_icon_size`: Wenn der Schlüssel existiert, bestimmt er die Größe der Symbole. Wenn der Schlüssel fehlt, ist die Höhe `20px`.
+* `show_placemark`: Ist der Schlüssel `true` oder fehlt, dann wird die Bezeichnung des Vorhersagegebietes oberhalb der Tabelle in Fettdruck dargestellt. Bei 'false' entfällt die Angabe.
+* `horizontal_table_classes`: Hiermit können die Klassen überschrieben werden, die der Tabelle zugeordnet sind. Fehlt der Schlüssel, lauten sie `dwdbiowettertable table-striped`. Ist der Schlüssel vorhanden, wird dessen Wert verwendet.
+* `horizontal_main_effect_td_classes`: Hiermit können die Klassen überschrieben werden, die den Zwischenüberschriften zugeordnet sind. Fehlt der Schlüssel, lauten sie `records-header`. Ist der Schlüssel vorhanden, wird dessen Wert verwendet.
 
 ### Vorhersagegebiete
 
