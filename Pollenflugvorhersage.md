@@ -117,3 +117,28 @@ Wurde in der Konfiguration ein Präfix spezifiziert, beginnen die Meßgrößenna
 Außerdem werden HTML-Tabellen erzeugt, die mit der `#include`-Direktive in Skins eingefügt werden können.
 
 Beispiel: `#include "dwd/health-pollen-81.inc` (falls `file = '81'` gesetzt wurde)
+
+Dafür muß unter Umständen das CSS erweitert werden. Wenn das Bootstrap-Framework verwendet wird, sind die Klassen `hidden-xs` und `visible-xs-block` schon definiert und müssen nicht noch einmal definiert werden. Anderenfalls sind sie wie folgt zu definieren:
+
+```
+.visible-xs-block {
+    display:none !important;
+}
+@media (max-width:767px) {
+    .hidden-xs {
+        display:none !important;
+    }
+    .visible-xs-block {
+        display:block !important;
+    }
+}
+```
+
+Wenn es vergleichbare Klassen in dem verwendeten Framework gibt und sie nur anders heißen, können die Schlüssel `class_hidden` und `class_visible` in der Konfiguration genutzt werden, um die Klassennamen zuzuordnen.
+
+Außerdem gibt es folgende Klassen, die verwendet werden können, um das Aussehen der Tabelle zu beeinflussen:
+
+Klasse | Verwendung
+-------|------------
+`.horizontalpollentable` | komplette Tabelle
+`.table-striped` | gestreifte Tabellenzeilen
