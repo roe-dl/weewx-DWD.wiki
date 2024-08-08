@@ -136,6 +136,17 @@ Dafür muß unter Umständen das CSS erweitert werden. Wenn das Bootstrap-Framew
 
 Wenn es vergleichbare Klassen in dem verwendeten Framework gibt und sie nur anders heißen, können die Schlüssel `class_hidden` und `class_visible` in der Konfiguration genutzt werden, um die Klassennamen zuzuordnen.
 
+Damit der Tabellenkopf beim Scrollen einen undurchsichtigen Hintergrund bekommt, sind folgende CSS-Regeln nötig:
+
+```
+.light thead {
+    background-color: #000;
+}
+.dark thead {
+    background-color: #222;
+}
+```
+
 Außerdem gibt es folgende Klassen, die verwendet werden können, um das Aussehen der Tabelle zu beeinflussen:
 
 Klasse | Verwendung
