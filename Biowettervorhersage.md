@@ -80,10 +80,11 @@ Folgende Meßgrößen (observation type) werden bereitgestellt, die wie andere M
 
 * `biowetterLastUpdate`: Zeitstempel des letzten Updates
 * `biowetterNextUpdate`: wann das nächste Update geplant ist
-* `biowetterIssued`: Ausgabedatum der aktuellen Vorhersage
+* `biowetterIssued`: Ausgabedatum der Vorhersage, die für die momentane Uhrzeit gilt (Für den Zeitraum von 11:00 Uhr bis 12:00 Uhr ist das noch die Ausgabe vom Vortag.)
 * `biowetterValidFrom`: Werte gültig seit
 * `biowetterValidTo`: Werte gültig bis
 * `biowetterValue`: Code (Type String)
+* `biowetterExpectedThermalStress`: Thermische Belastung durch Wärme (positive Werte) oder Kälte (negative Werte), jeweils in den Stufen schwach, mäßig, stark und extrem
 
 Beispiel: `$current.biowetterIssued`
 
