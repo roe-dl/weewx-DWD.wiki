@@ -160,7 +160,7 @@ Der gewünschte Ausschnitt ist in der URL nach dem Fragezeichen zu spezifizieren
 
 ---------------
 
-service=WMS&version=1.3&request=GetMap&layers=dwd:Warngebiete_Gemeinden,dwd:Gewaessernetz_Deutschland_fein,dwd:Warnungen_Gemeinden&bbox=**Grenzkoordinaten**&width=**Bildbreite**&height=**Bildhöhe**&format=image%2Fpng&cql_filter=WARNCELLID%20IN%20(**...**);INCLUDE;WARNCELLID%20IN%20(**...**)
+service=WMS&version=1.3&request=GetMap&layers=dwd:Warngebiete_Gemeinden,dwd:Warnungen_Gemeinden,dwd:Gewaessernetz_Deutschland_fein&bbox=**Grenzkoordinaten**&width=**Bildbreite**&height=**Bildhöhe**&format=image%2Fpng&cql_filter=WARNCELLID%20IN%20(**...**);WARNCELLID%20IN%20(**...**);INCLUDE&styles=,,gewaessernetz_deutschland_fein_blau
 
 ---------------
 
@@ -177,7 +177,7 @@ Beispiel Warnstatuskarte für den ehemaligen Landkreis Döbeln:
     [[download]]
         ...
         [[[Landkreis Döbeln]]]
-            url = "https://maps.dwd.de/geoserver/dwd/ows?service=WMS&version=1.3&request=GetMap&layers=dwd:Warngebiete_Gemeinden,dwd:Gewaessernetz_Deutschland_fein,dwd:Warnungen_Gemeinden&bbox=12.83,51.04,13.28,51.24&width=512&height=362&format=image%2Fpng&cql_filter=WARNCELLID%20IN%20(%27814522080%27,%27814522220%27,%27814522250%27,%27814522310%27,%27814522450%27,%27814522510%27,%27814522570%27,%27814522620%27);INCLUDE;WARNCELLID%20IN%20(%27814522080%27,%27814522250%27,%27814522310%27,%27814522450%27,%27814522510%27,%27814522570%27,%27814522620%27,%27814522220%27)"
+            url = "https://maps.dwd.de/geoserver/dwd/ows?service=WMS&version=1.3&request=GetMap&layers=dwd:Warngebiete_Gemeinden,dwd:Warnungen_Gemeinden,dwd:Gewaessernetz_Deutschland_fein&bbox=12.83,51.04,13.28,51.24&width=512&height=362&format=image%2Fpng&cql_filter=WARNCELLID%20IN%20(%27814522080%27,%27814522220%27,%27814522250%27,%27814522310%27,%27814522450%27,%27814522510%27,%27814522570%27,%27814522620%27);WARNCELLID%20IN%20(%27814522080%27,%27814522250%27,%27814522310%27,%27814522450%27,%27814522510%27,%27814522570%27,%27814522620%27,%27814522220%27);INCLUDE&styles=,,gewaessernetz_deutschland_fein_blau"
             file = "warnungen-landkreis-doebeln.png"
 ```
 
