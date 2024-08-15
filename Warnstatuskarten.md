@@ -166,7 +166,7 @@ service=WMS&version=1.3&request=GetMap&layers=dwd:Warngebiete_Gemeinden,dwd:Warn
 
 **Grenzkoordinaten** ist eine kommagetrennte Liste aus vier geographischen Koordinaten (West, Süd, Ost und Nord). **Bildbreite** und **Bildhöhe** geben die Bildgröße in Pixeln an.
 
-Anstelle der drei Punkte ist eine kommagetrennte Liste der Warncell-IDs der Gemeinden anzugeben, die dargestellt werden sollen. An beiden Stellen muß dieselbe Liste stehen. Jede Warncell-ID ist in `%27` einzuschließen.
+Anstelle der drei Punkte ist eine kommagetrennte [Liste der Warncell-IDs](https://github.com/roe-dl/weewx-DWD/wiki/Namen-der-Landkreise-in-der-Schreibweise-des-Deutschen-Wetterdienstes) der Gemeinden anzugeben, die dargestellt werden sollen. An beiden Stellen muß dieselbe Liste stehen. Jede Warncell-ID ist in `%27` einzuschließen.
 
 Details sind dem Dokument [WMS-Dienste für die eigene Website mit den DWD-Geodiensten](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/einbindung_karten_geodienste.pdf?__blob=publicationFile&v=14) zu entnehmen, das beim Deutschen Wetterdienst heruntergeladen werden kann.
 
