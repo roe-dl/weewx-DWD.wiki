@@ -200,3 +200,5 @@ Bitte beachten Sie die Nutzungsbedingungen des Herausgebers, hier des Deutschen 
 * [DWD-Homepagewetter](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/objekteinbindung_node.html#doc582840bodyText6)
 * [WMS-Dienste für die eigene Website mit den DWD-Geodiensten](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/einbindung_karten_geodienste.pdf?__blob=publicationFile&v=14)
 
+* [Anleitung zur Abfrage des WMS-Dienstes auf einem GeoServer](https://docs.geoserver.org/stable/en/user/services/wms/reference.html)
+* [Legende von einem GeoServer abfragen](https://docs.geoserver.org/stable/en/user/services/wms/get_legend_graphic/index.html)
