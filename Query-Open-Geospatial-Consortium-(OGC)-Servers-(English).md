@@ -53,6 +53,26 @@ The above example would download the file using the following URL:
 https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?SERVICE=WMS&request=GetMap&format=image%2Fpng&layers=conus_bref_qcd&width=512&height=512&bbox=-130,20,-60,55
 ```
 
+another example: Meteosat satellite picture of Europe:
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/SUBDIRECTORY
+    ...
+    [[download]]
+        ...
+        [[[satellite picture europe]]]
+            provider = DWD
+            model = wms
+            map = -53.99411011583333,22.998440489999993,107.99722,53.99412
+            file = meteosat-europe.png
+            [[[[parameters]]]]
+                layers = dwd:Satellite_meteosat_1km_euat_rgb_day_hrv_and_night_ir108_3h
+                width = 1024
+                height = 574
+                format = "image/png"
+```
+
 ## Links
 
 * [NOAA OGC server overview](https://opengeo.ncep.noaa.gov/geoserver/www/index.html)
