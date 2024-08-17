@@ -8,6 +8,7 @@ Beispiel für eine Konfiguration:
 
 ```
 [WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/SUBDIRECTORY
     ...
     [[download]]
         ...
@@ -30,6 +31,7 @@ Beispiel für eine Konfiguration:
 
 Die einzelnen Schlüssel bedeuten:
 
+* `path`: Verzeichnis, in das die heruntergeladenen Dateien gespeichert werden sollen.
 * `provider`: Name des Anbieters, z.B. `DWD`, `ZAMG`, `NOAA` etc.
 * `model`: hier immer `wms`
 * `server_url`: URL zur Abfrage beim Anbieter (Das ist der Teil bis zum Fragezeichen.)
@@ -44,6 +46,9 @@ Die einzelnen Schlüssel bedeuten:
   * `cql_filter`: Datenfilterbedingungen. Die Liste muß exakt so lang sein wie die Liste bei `layers` und für jeden Layer eine Bedingung enthalten. Wenn man keine Einschränkungen vornehmen will, kann man `INCLUDE` schreiben. 
   * `styles`: Manche Layer haben verschiedene Darstellungsoptionen. Die Liste muß auch hier exakt so lang sein wie die Liste bei `layers`. Wenn für einen Layer keine Darstellungsoption festgelegt werden soll, sind zwei Hochkommata zu schreiben (`''`).
   * `transparent`: transparenter (`true`) oder weißer (`false`) Hintergrund (optional)
+* `log_success`: Legt fest, ob ein erfolgreicher Download im Syslog protokolliert soll. Wird von der WeeWX-Grundkonfiguration übernommen, kann aber auch auf jeder Ebene neu definiert werden. (optional)
+* `log_failure`: Legt fest, ob Fehler im Syslog protokolliert werden sollen. Wird von der WeeWX-Grundkonfiguration übernommen, kann aber auch auf jeder Ebene neu definiert werden. (optional)
+* `log_sleeping`: Legt fest, ob die Schlafenszeit des Threads protokolliert werden soll (optional)
 
 ## Verweise
 
