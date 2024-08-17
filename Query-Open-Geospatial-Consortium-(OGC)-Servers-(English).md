@@ -1,0 +1,62 @@
+## What is OGC?
+
+The Open Geospatial Consortium is a association of governmental weather services, IT companies like Google, and others. It created a format for querying location related information from servers. The american NOAA, the german DWD, and others operate OGC servers to provide weather maps, warning maps, satellite pictures, etc.
+
+## Configuration
+
+Example configuration for querying the NOAA server:
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/SUBDIRECTORY
+    ...
+    [[download]]
+        ...
+        [[[NOAA conus_cref_qcd]]]
+            provider = NOAA
+            model = wms
+            server_url = 'https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows'
+            map = -130,20,70,35
+            file = "conus_cref_qcd.png"
+            [[[[parameters]]]]
+                layers = conus_bref_qcd
+                width = 512
+                height = 512
+                format = "image/png"
+                #cql_filter = "INCLUDE"
+                #styles = ''
+                transparent = true
+```
+
+Description of the keys:
+
+* `path`: where to save the downloaded file
+* `provider`: name of the provider, for example `NOAA`
+* `model`: `wms`
+* `server_url`: URL of the server (that part of the URL up to the question mark)
+* `map`: map dimensions: west, south, width, height (for America, 'west' is a negative value)
+* `file`: file name to use to save the file
+* `[[[parameters]]]`: URL parameters according to the OGC specification
+  * `layers`: list of layers to show (mandatory)
+  * `width`: width in pixels (mandatory)
+  * `height`: height in pixels (mandatory)
+  * `format`: format of the file to download (ask the provider for a list of available formats)
+  * `cql_filter`: list of filter conditions. It has to be as long as the list of layers. If you want one layer not to be filtered, use `INCLUDE` instead. (optional)
+  * `styles`: Some layers have options. This is a list of options. If present, it has to be as long as the list of layers. If there is no special option for one layer, use `''` instead. (optional)
+  * `transparent`: whether to let the background transparent (`true`) or white (`false`) (optional)
+* `log_success`: whether to log successful downloads (optional)
+* `log_failure`: whether to log failures (optional)
+* `log_sleeping`: wheather to log sleeping time when the thread starts sleeping
+
+The above example would download the file using the following URL:
+```
+https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?SERVICE=WMS&request=GetMap&format=image%2Fpng&layers=conus_bref_qcd&width=512&height=512&bbox=-130,20,-60,55
+```
+
+## Links
+
+* [NOAA OGC server overview](https://opengeo.ncep.noaa.gov/geoserver/www/index.html)
+* https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/einbindung_karten_geodienste.pdf?__blob=publicationFile&v=14
+* https://docs.geoserver.org/stable/en/user/services/wms/reference.html
+* https://docs.geoserver.org/stable/en/user/services/wms/get_legend_graphic/index.html
+ 
