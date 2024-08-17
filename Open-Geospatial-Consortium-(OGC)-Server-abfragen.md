@@ -50,6 +50,26 @@ Die einzelnen Schlüssel bedeuten:
 * `log_failure`: Legt fest, ob Fehler im Syslog protokolliert werden sollen. Wird von der WeeWX-Grundkonfiguration übernommen, kann aber auch auf jeder Ebene neu definiert werden. (optional)
 * `log_sleeping`: Legt fest, ob die Schlafenszeit des Threads protokolliert werden soll (optional)
 
+anderes Beispiel: Satellitenbild des Meteosat-Satelliten:
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/SUBDIRECTORY
+    ...
+    [[download]]
+        ...
+        [[[Satellitenbild]]]
+            provider = DWD
+            model = wms
+            map = -53.99411011583333,22.998440489999993,107.99722,53.99412
+            file = meteosat-europe.png
+            [[[[parameters]]]]
+                layers = dwd:Satellite_meteosat_1km_euat_rgb_day_hrv_and_night_ir108_3h
+                width = 1024
+                height = 574
+                format = "image/png"
+```
+
 ## Verweise
 
 * [DWD-OGC-Server](https://maps.dwd.de/geoserver/web/)
