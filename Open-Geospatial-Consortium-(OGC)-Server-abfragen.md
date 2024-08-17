@@ -1,0 +1,52 @@
+## Was ist OGC?
+
+Das Open Geospatial Consortium (OGC) ist ein Zusammenschluß aller großen Wetterdienste, Unternehmen der IT-Branche u.a. Es hat ein Format zur Datenabfrage von ortsbezogenen Daten definiert. Server betreiben zum Beispiel der Deutsche Wetterdienst (DWD), die österreichische GeoSphere Austria und die amerikanische NOAA.
+
+## Konfiguration
+
+Beispiel für eine Konfiguration:
+
+```
+[WeatherServices]
+    ...
+    [[download]]
+        ...
+        [[[Landkreis Döbeln]]]
+            provider = DWD
+            model = wms
+            server_url = 'https://maps.dwd.de/geoserver/dwd/ows'
+            map = 12.83,51.04,0.45,0.2
+            warncellids = 814522080,814522250,814522310,814522450,814522510,814522570,814522620,814522220
+            file = "warnungen-landkreis-doebeln.png"
+            [[[[parameters]]]]
+                layers = dwd:Warngebiete_Gemeinden,dwd:Warnungen_Gemeinden,dwd:Gewaessernetz_Deutschland_fein,dwd:Warngebiete_Gemeinden
+                width = 512
+                height = 362
+                format = "image/png"
+                cql_filter = "WARNCELLID IN ($warncellids);WARNCELLID IN ($warncellids);INCLUDE;INCLUDE"
+                styles = '','',gewaessernetz_deutschland_fein_blau,Warngebiete_Gemeinden_Text
+                transparent = true
+```
+
+Die einzelnen Schlüssel bedeuten:
+
+* `provider`: Name des Anbieters, z.B. `DWD`, `ZAMG`, `NOAA` etc.
+* `model`: hier immer `wms`
+* `server_url`: URL zur Abfrage beim Anbieter (Das ist der Teil bis zum Fragezeichen.)
+* `map`: Kartenausschnitt: westliche Grenze, südliche Grenze, Breite, Höhe
+* `warncellids`: im Falle von Warnkarten des deutschen Wetterdienstes eine Liste der Warncell-IDs (optional)
+* `file`: Dateiname, unter dem die heruntergeladene Datei gespeichert werden soll
+* `[[[parameters]]]`: Abschnitte mit den Aufrufparametern laut OGC-Spezifikation
+  * `layers`: kommagetrennte Liste der darzustellenden Layer (Was es da gibt, muß beim Anbieter erfragt werden.)
+  * `width`: Breite der Graphik in Pixeln
+  * `height`: Höhe der Graphik in Pixeln
+  * `format`: zu erzeugendes Format (Was es da gibt, muß beim Anbieter erfragt werden.)
+  * `cql_filter`: Datenfilterbedingungen. Die Liste muß exakt so lang sein wie die Liste bei `layers` und für jeden Layer eine Bedingung enthalten. Wenn man keine Einschränkungen vornehmen will, kann man `INCLUDE` schreiben. 
+  * `styles`: Manche Layer haben verschiedene Darstellungsoptionen. Die Liste muß auch hier exakt so lang sein wie die Liste bei `layers`. Wenn für einen Layer keine Darstellungsoption festgelegt werden soll, sind zwei Hochkommata zu schreiben (`''`).
+  * `transparent`: transparenter (`true`) oder weißer (`false`) Hintergrund (optional)
+
+## Verweise
+
+* https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/einbindung_karten_geodienste.pdf?__blob=publicationFile&v=14
+* https://docs.geoserver.org/stable/en/user/services/wms/reference.html
+* https://docs.geoserver.org/stable/en/user/services/wms/get_legend_graphic/index.html
