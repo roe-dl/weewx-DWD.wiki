@@ -52,6 +52,8 @@ Die einzelnen Schlüssel bedeuten:
 
 ## Verweise
 
+* [DWD-OGC-Server](https://maps.dwd.de/geoserver/web/)
+* [NOAA OGC server overview](https://opengeo.ncep.noaa.gov/geoserver/www/index.html)
 * https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/einbindung_karten_geodienste.pdf?__blob=publicationFile&v=14
 * https://docs.geoserver.org/stable/en/user/services/wms/reference.html
 * https://docs.geoserver.org/stable/en/user/services/wms/get_legend_graphic/index.html
