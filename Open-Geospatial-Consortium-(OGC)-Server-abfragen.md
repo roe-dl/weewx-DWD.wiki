@@ -50,6 +50,16 @@ Die einzelnen Schlüssel bedeuten:
 * `log_failure`: Legt fest, ob Fehler im Syslog protokolliert werden sollen. Wird von der WeeWX-Grundkonfiguration übernommen, kann aber auch auf jeder Ebene neu definiert werden. (optional)
 * `log_sleeping`: Legt fest, ob die Schlafenszeit des Threads protokolliert werden soll (optional)
 
+Um die heruntergeladene Datei mit auf den Webserver hochzuladen, muß die Datei in die Liste beim Schlüssel `copy_always` in `skin.conf` eingefügt werden. Beim obigen Beispiel wäre das:
+
+```
+...
+[CopyGenerator]
+    ...
+    copy_always = ..., SUBDIRECTORY/warnungen-landkreis-doebeln.png
+```
+
+
 anderes Beispiel: Satellitenbild des Meteosat-Satelliten:
 
 ```
