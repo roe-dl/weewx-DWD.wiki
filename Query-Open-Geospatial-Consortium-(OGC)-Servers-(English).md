@@ -64,8 +64,17 @@ In Order to upload the downloaded file to the web server add the file name to th
     copy_always = ..., SUBDIRECTORY/conus_cref_qcd.png
 ```
 
+## Examples
 
-another example: Meteosat satellite picture of Europe:
+### NOAA conus_cref_qcd
+
+This example is used to describe the configuration. See above [Configuration](#configuration) for details.
+
+The result looks like this:
+
+![image](https://github.com/user-attachments/assets/4baaf456-ff53-4136-8f60-2bf0d5d86039)
+
+### Meteosat satellite picture of Europe
 
 ```
 [WeatherServices]
@@ -90,6 +99,42 @@ This example would download the file using this URL:
 ```
 https://maps.dwd.de/geoserver/dwd/ows?service=WMS&version=1.3&request=GetMap&bbox=-53.99411011583333,22.998440489999993,54.00310988416667,76.99256048999999&layers=dwd:Satellite_meteosat_1km_euat_rgb_day_hrv_and_night_ir108_3h&width=1024&height=574&format=image%2Fpng
 ```
+
+The result looks like this:
+
+![image](https://github.com/user-attachments/assets/0bee1455-cd06-4af7-8a3c-579fac26ac2a)
+
+### Meteosat world mosaic infrared
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/SUBDIRECTORY
+    ...
+    [[download]]
+        ...
+                format = "image/png"
+        [[[Meteosat world mosaic ir picture]]]
+            provider = DWD
+            model = wms
+            map = -179.86289999999997,-89.92471,359.75279,179.84942
+            file = meteosat-worldmosaic.png
+            [[[[parameters]]]]
+                layers = dwd:Satellite_worldmosaic_3km_world_ir108_3h
+                width = 1024
+                height = 512
+                format = "image/png"
+```
+
+This example would download the file using this URL:
+
+```
+https://maps.dwd.de/geoserver/dwd/ows?service=WMS&version=1.3&request=GetMap&bbox=-179.86289999999997,-89.92471,179.88989000000004,89.92471&layers=dwd:Satellite_worldmosaic_3km_world_ir108_3h&width=1024&height=512&format=image%2Fpng
+```
+
+The result looks like this:
+
+![image](https://github.com/user-attachments/assets/1305d759-73c9-4f3b-aa1e-22ff704f12fd)
+
 
 ## Links
 
