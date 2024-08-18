@@ -4,6 +4,8 @@ The Open Geospatial Consortium is a association of governmental weather services
 
 ## Configuration
 
+Put the configuration into `weewx.conf`.
+
 Example configuration for querying the NOAA server:
 
 ```
@@ -53,6 +55,16 @@ The above example would download the file using the following URL:
 https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?SERVICE=WMS&request=GetMap&format=image%2Fpng&layers=conus_bref_qcd&width=512&height=512&bbox=-130,20,-60,55
 ```
 
+In Order to upload the downloaded file to the web server add the file name to the `copy_always` key in `skin.conf`. For the above example this would be:
+
+```
+...
+[CopyGenerator]
+    ...
+    copy_always = ..., SUBDIRECTORY/conus_cref_qcd.png
+```
+
+
 another example: Meteosat satellite picture of Europe:
 
 ```
@@ -71,6 +83,12 @@ another example: Meteosat satellite picture of Europe:
                 width = 1024
                 height = 574
                 format = "image/png"
+```
+
+This example would download the file using this URL:
+
+```
+https://maps.dwd.de/geoserver/dwd/ows?service=WMS&version=1.3&request=GetMap&bbox=-53.99411011583333,22.998440489999993,54.00310988416667,76.99256048999999&layers=dwd:Satellite_meteosat_1km_euat_rgb_day_hrv_and_night_ir108_3h&width=1024&height=574&format=image%2Fpng
 ```
 
 ## Links
