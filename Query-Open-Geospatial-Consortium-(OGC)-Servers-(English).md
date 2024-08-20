@@ -46,6 +46,7 @@ Description of the keys:
   * `cql_filter`: list of filter conditions. It has to be as long as the list of layers. If you want one layer not to be filtered, use `INCLUDE` instead. (optional)
   * `styles`: Some layers have options. This is a list of options. If present, it has to be as long as the list of layers. If there is no special option for one layer, use `''` instead. (optional)
   * `transparent`: whether to let the background transparent (`true`) or white (`false`) (optional)
+* `compare_content`: The target file shall only be written if the file content changed. Therefore a web server provides a modification timestamp. If that timestamp indicates that the file did not change since the last download, no download is performed at all. Unfortunately (some?) OGC servers do not provide the modification timestamp. So the only way is to compare the content of the file. This is the default, if the key `compare_content` is missing. Using `compare_content = false` you can switch off comparison.
 * `log_success`: whether to log successful downloads (optional)
 * `log_failure`: whether to log failures (optional)
 * `log_sleeping`: wheather to log sleeping time when the thread starts sleeping
