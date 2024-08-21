@@ -46,6 +46,8 @@ Description of the keys:
   * `cql_filter`: list of filter conditions. It has to be as long as the list of layers. If you want one layer not to be filtered, use `INCLUDE` instead. (optional)
   * `styles`: Some layers have options. This is a list of options. If present, it has to be as long as the list of layers. If there is no special option for one layer, use `''` instead. (optional)
   * `transparent`: whether to let the background transparent (`true`) or white (`false`) (optional)
+* `from_encoding`: In case data is text this specifies which encoding data on the server has. (optional)
+* `to_encoding`: In case data is text this specifies the encoding the file is to be saved in. (optional)
 * `compare_content`: The target file shall only be written if the file content changed. Therefore a web server provides a modification timestamp. If that timestamp indicates that the file did not change since the last download, no download is performed at all. Unfortunately (some?) OGC servers do not provide the modification timestamp. So the only way is to compare the content of the file. This is the default, if the key `compare_content` is missing. Using `compare_content = false` you can switch off comparison.
 * `log_success`: whether to log successful downloads (optional)
 * `log_failure`: whether to log failures (optional)
@@ -63,6 +65,26 @@ In Order to upload the downloaded file to the web server add the file name to th
 [CopyGenerator]
     ...
     copy_always = ..., SUBDIRECTORY/conus_cref_qcd.png
+```
+
+## Including in skins
+
+### Including image files
+
+For the example used to explain the configuration the page template would contain:
+
+```
+<img src="$relative_url/SUBDIRECTORY/conus_cref_qcd.png?v=<%=os.path.getmtime("/etc/weewx/skins/SKINNAME/SUBDIRECTORY/conus_cref_qcd.png")%>" />
+```
+
+Imagine `$relative_url` as `.` if the template is in the base directory of the skin and `..` if the template is in a subdirectory.
+
+The part of the URL after the question mark makes sure the user's browser re-loads the file when it is changed.
+
+### Including text files
+
+```
+#include "SUBDIRECTORY/file.ext"
 ```
 
 ## Examples
