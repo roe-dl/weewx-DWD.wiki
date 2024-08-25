@@ -44,6 +44,8 @@ Observation types (replace `prefix` by the prefix you set in configuration):
 * `prefixOutHumidity`: relative humidity
 * `prefixDewpoint`: dewpoint (not provided by OpenWeather but calculated by this extension)
 * `prefixAppTemp`: feels-like temperature
+* `prefixMinTemp`: minimum temperature (I do not really understand what that is for a single timestamp.)
+* `prefixMaxTemp`: maximum temperature
 * `prefixVisibility`: visibility (up to 10 km)
 * `prefixWindSpeed`: wind speed
 * `prefixWindDir`: wind direction
@@ -51,6 +53,11 @@ Observation types (replace `prefix` by the prefix you set in configuration):
 * `prefixCloudcover`: cloud cover (percent)
 * `prefixIcon`: file name of the weather condition icon
 * `prefixIcontitle`: current weather condition as text in the specified language
+* `prefixLongitude`: longitude of the location
+* `prefixLatitude`: latitude of the location
+* `prefixSunrise`: sunrise time at the specified location
+* `prefixSunset`: sunset time at the specified location
+* `prefixUtcoffset`: UTC offset valid at the specified location at the given timestamp
 
 ### Saving to a database
 
