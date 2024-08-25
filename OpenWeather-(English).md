@@ -1,6 +1,6 @@
 ## What is *OpenWeather*?
 
-[OpenWeather](https://openweather.co.uk/) is an UK based company that provides weather data based on calculations for every point on earth. Despite how they call themselves, their services are not entirely for free. There is a rate limit for the current weather data if you don't pay. To get the forecast you need a separate subscription, which involves a per-download fee and some free downloads. For maps you have to pay always.
+[OpenWeather](https://openweather.co.uk/) is an UK based company that provides weather data based on calculations for every point on earth. Despite how they call themselves, their services are not entirely for free. There is a rate limit for the current weather data if you don't pay (which will not be exceeded by this extension). To get the forecast you need a separate subscription, which involves a per-download fee and some free downloads. For maps you have to pay always.
 
 ## Using *OpenWeather* API with WeeWX
 
