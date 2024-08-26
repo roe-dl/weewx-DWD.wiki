@@ -11,16 +11,19 @@ weewx-DWD supports retrieving actual weather data from Open-Meteo by their API.
 For WeeWX packet installation:
 
 ```shell
-dwd-mosmix --weewx --openmeteo=LIST_OF_WEATHER_MODELS --html --daily --hourly LATITUDE,LONGITUDE
+dwd-mosmix --weewx --openmeteo=LIST_OF_WEATHER_MODELS OUTPUTOPTIONS LATITUDE,LONGITUDE
 ```
 
 For WeeWX pip installation:
 
 ```shell
-dwd-mosmix --config=/path/to/your/weewx.conf --openmeteo=LIST_OF_WEATHER_MODELS --html --daily --hourly LATITUDE,LONGITUDE
+dwd-mosmix --config=/path/to/your/weewx.conf --openmeteo=LIST_OF_WEATHER_MODELS OUTPUTOPTIONS LATITUDE,LONGITUDE
 ```
 
-To create the Belchertown forecast file, use the option `--belchertown` instead of or additional to the options `--html --daily --hourly` above.
+`OUTPUTOPTIONS` can be any combination of the following options:
+* `--html --daily --hourly`: create HTML include files containing the weather forecast as a table
+* `--database`: create a database file containing the forecast data for displaying diagrams
+* `--belchertown`: create a Belchertown format `forecast.json` file
 
 Use `dwd-mosmix --help` for a complete list of options.
 
