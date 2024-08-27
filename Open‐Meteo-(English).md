@@ -8,6 +8,8 @@ weewx-DWD supports retrieving actual weather data from Open-Meteo by their API.
 
 ## Forecast
 
+To download forecast data und create forecasts a separate script is used which will be invoked from the command line.
+
 For WeeWX packet installation:
 
 ```shell
@@ -24,6 +26,8 @@ dwd-mosmix --config=/path/to/your/weewx.conf --open-meteo=LIST_OF_WEATHER_MODELS
 * `--html --daily --hourly`: create HTML include files containing the weather forecast as a table
 * `--database`: create a database file containing the forecast data for displaying diagrams
 * `--belchertown`: create a Belchertown format `forecast.json` file
+
+Open-Meteo provides forecasts from several different weather services from around the world. Some of those weather services provide more than one weather model. To select the weather service and weather model to use set the option `--open-meteo` as follows:
 
 --open-meteo=   | Country | Weather service          | Model
 ----------------|---------|--------------------------|---------------
@@ -51,4 +55,4 @@ ukmo_seamless | GB | UK Met Office | UKMO Seamless
 
 Use `dwd-mosmix --help` for a complete list of options.
 
-To download the forecast automatically put the call to dwd-mosmix into /etc/crontab.
+To download the forecast automatically put the call to `dwd-mosmix` into `/etc/crontab`.
