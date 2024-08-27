@@ -32,10 +32,16 @@ This would retrieve current weather data for mount Fichtelberg in Saxony. You ca
 The prefix is set to `xyz` in this example. This means, if you want to display the temperature you would write `$current.xyzOutTemp` in the skin template. `$current.xyzIcon.raw` provides an icon file name, and `$current.xyzIcontitle.raw` a text message describing the current weather.
 
 Observation types (replace `prefix` by the prefix you set in configuration):
+* `prefixDateTime`
 * `prefixOutTemp`
 * `prefixWindSpeed`
 * `prefixWindDir`
 * `prefixWeathercode`
+* `prefixIcon`
+* `prefixIcontitle`
+* `prefixLatitude`
+* `prefixLongitude`
+* `prefixAltitude`
 
 ## Forecast
 
