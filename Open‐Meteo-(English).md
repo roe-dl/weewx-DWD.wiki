@@ -25,6 +25,30 @@ dwd-mosmix --config=/path/to/your/weewx.conf --open-meteo=LIST_OF_WEATHER_MODELS
 * `--database`: create a database file containing the forecast data for displaying diagrams
 * `--belchertown`: create a Belchertown format `forecast.json` file
 
+--open-meteo=   | Country | Weather service          | Model
+----------------|---------|--------------------------|---------------
+dwd-icon        | DE      | DWD                      | ICON
+gfs             | US      | NOAA                     | GFS
+meteofrance     | FR      | MeteoFrance              | Arpege+Arome
+ecmwf           | EU      | ECMWF                    | open IFS
+jma             | JP      | JMA                      | GSM+MSM
+metno           | NO      | MET Norway               | Nordic
+gem             | CA      | MSC-CMC | GEM+HRDPS
+ecmwf_ifs04     | EU      | ECMWF                    | IFS
+metno_nordic    | NO      | MET Norway               | Nordic
+icon_seamless   | DE      | DWD                      | ICON Seamless
+icon_global     | DE      | DWD                      | ICON Global
+icon_eu         | DE      | DWD                      | ICON EU
+icon_d2         | DE      | DWD                      | ICON D2
+gfs_seamless    | US      | NOAA                     | GFS Seamless
+gfs_global      | US      | NOAA                     | GFS Global
+gfs_hrrr        | US      | NOAA                     | GFS HRRR
+gem_seamless    | CA      | MSC-CMC | GEM
+gem_global      | CA      | MSC-CMC | GEM
+gem_regional    | CA      | MSC-CMC | GEM
+gem_hrdps_continental | CA      | MSC-CMC | GEM-HRDPS
+ukmo_seamless | GB | UK Met Office | UKMO Seamless
+
 Use `dwd-mosmix --help` for a complete list of options.
 
 To download the forecast automatically put the call to dwd-mosmix into /etc/crontab.
