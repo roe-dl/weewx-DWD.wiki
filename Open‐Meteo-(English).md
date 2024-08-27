@@ -4,7 +4,38 @@
 
 ## Using Open-Meteo API with WeeWX
 
-weewx-DWD supports retrieving actual weather data from Open-Meteo by their API.
+weewx-DWD supports retrieving actual weather data from Open-Meteo by their API. Open-Meteo focusses on forecasts and historical data, but current data are also available.
+
+## Retrieving current weather data
+
+### Configuration
+
+The configuration is simple. Specify latitude and longitude. The configuration section in weewx.conf could look like this:
+
+```
+[WeatherServices]
+    [[current]]
+        [[[FichtelbergOM]]]
+            provider = Open-Meteo
+            model = LIST_OF_WEATHER_MODELS
+            latitude = 50.4283
+            longitude = 12.9536
+            altitude = 1213
+            iconset = 4
+            prefix = 'xyz'
+```
+
+This would retrieve current weather data for mount Fichtelberg in Saxony. You can specify any other location around the world.
+
+### Using in skins
+
+The prefix is set to `xyz` in this example. This means, if you want to display the temperature you would write `$current.xyzOutTemp` in the skin template. `$current.xyzIcon.raw` provides an icon file name, and `$current.xyzIcontitle.raw` a text message describing the current weather.
+
+Observation types (replace `prefix` by the prefix you set in configuration):
+* `prefixOutTemp`
+* `prefixWindSpeed`
+* `windDir`
+* `weathercode`
 
 ## Forecast
 
