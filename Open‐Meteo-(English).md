@@ -11,13 +11,13 @@ weewx-DWD supports retrieving actual weather data from Open-Meteo by their API.
 For WeeWX packet installation:
 
 ```shell
-dwd-mosmix --weewx --openmeteo=LIST_OF_WEATHER_MODELS OUTPUTOPTIONS LATITUDE,LONGITUDE
+dwd-mosmix --weewx --open-meteo=LIST_OF_WEATHER_MODELS --lang=LANGUAGE OUTPUTOPTIONS LATITUDE,LONGITUDE
 ```
 
 For WeeWX pip installation:
 
 ```shell
-dwd-mosmix --config=/path/to/your/weewx.conf --openmeteo=LIST_OF_WEATHER_MODELS OUTPUTOPTIONS LATITUDE,LONGITUDE
+dwd-mosmix --config=/path/to/your/weewx.conf --open-meteo=LIST_OF_WEATHER_MODELS --lang=LANGUAGE OUTPUTOPTIONS LATITUDE,LONGITUDE
 ```
 
 `OUTPUTOPTIONS` can be any combination of the following options:
