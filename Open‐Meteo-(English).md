@@ -34,8 +34,8 @@ The prefix is set to `xyz` in this example. This means, if you want to display t
 Observation types (replace `prefix` by the prefix you set in configuration):
 * `prefixOutTemp`
 * `prefixWindSpeed`
-* `windDir`
-* `weathercode`
+* `prefixWindDir`
+* `prefixWeathercode`
 
 ## Forecast
 
