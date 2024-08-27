@@ -79,20 +79,61 @@ You need a special subscription to get forecasts from OpenWeather. Consult their
 For WeeWX packet installation:
 
 ```shell
-dwd-mosmix --weewx --openweather=API_KEY --lang=LANGUAGE --html --daily --hourly LATITUDE,LONGITUDE
+dwd-mosmix --weewx --openweather=API_KEY --lang=LANGUAGE OUTPUTOPTIONS LATITUDE,LONGITUDE
 ```
 
 For WeeWX pip installation:
 
 ```shell
-dwd-mosmix --config=/path/to/your/weewx.conf --lang=LANGUAGE --openweather=API_KEY --html --daily --hourly LATITUDE,LONGITUDE
+dwd-mosmix --config=/path/to/your/weewx.conf --lang=LANGUAGE --openweather=API_KEY OUTPUTOPTIONS LATITUDE,LONGITUDE
 ```
 
-To create the Belchertown forecast file, use the option `--belchertown` instead of or additional to the options `--html --daily --hourly` above.
+`OUTPUTOPTIONS` can be any combination of the following options:
+* `--html --daily --hourly`: create HTML include files containing the weather forecast as a table
+* `--database`: create a database file containing the forecast data for displaying diagrams
+* `--belchertown`: create a Belchertown format `forecast.json` file
 
 Use `dwd-mosmix --help` for a complete list of options.
 
 To download the forecast automatically put the call to `dwd-mosmix` into `/etc/crontab`.
+
+### Including in skins
+
+* pre-formatted forecast table:
+
+  daily forecast:
+
+  ```
+  #include raw "SUBDIRECTORY/forecast-openweather-LATITUDE-LONGITUDE.inc"
+  ```
+
+  hourly forecast:
+
+  ```
+  #include raw "SUBDIRECTORY/forecast-openweather-LATITUDE-LONGITUDE-hourly.inc"
+  ```
+
+* diagrams and self-designed layouts:
+
+  Configure a binding and use it like every binding.
+
+  ```
+  [DataBindings]
+      ...
+      [[openweather_binding]]
+          database = openweather_sqlite
+          table_name = forecast
+          manager = weewx.manager.Manager
+          schema = schemas.dwd.schema
+      ...
+  [Databases]
+      ...
+      [[openweather_sqlite]]
+          database_name = "dwd-forecast-openwether-LATITUDE-LONGITUDE.sdb"
+          database_type = SQLite
+      ...
+
+  ```
 
 ## Maps
 
