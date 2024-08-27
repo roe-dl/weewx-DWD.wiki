@@ -79,13 +79,13 @@ You need a special subscription to get forecasts from OpenWeather. Consult their
 For WeeWX packet installation:
 
 ```shell
-dwd-mosmix --weewx --openweather=API_KEY --html --daily --hourly LATITUDE,LONGITUDE
+dwd-mosmix --weewx --openweather=API_KEY --lang=LANGUAGE --html --daily --hourly LATITUDE,LONGITUDE
 ```
 
 For WeeWX pip installation:
 
 ```shell
-dwd-mosmix --config=/path/to/your/weewx.conf --openweather=API_KEY --html --daily --hourly LATITUDE,LONGITUDE
+dwd-mosmix --config=/path/to/your/weewx.conf --lang=LANGUAGE --openweather=API_KEY --html --daily --hourly LATITUDE,LONGITUDE
 ```
 
 To create the Belchertown forecast file, use the option `--belchertown` instead of or additional to the options `--html --daily --hourly` above.
