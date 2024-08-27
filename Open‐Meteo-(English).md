@@ -64,9 +64,29 @@ dwd-mosmix --config=/path/to/your/weewx.conf --open-meteo=LIST_OF_WEATHER_MODELS
 * `--database`: create a database file containing the forecast data for displaying diagrams
 * `--belchertown`: create a Belchertown format `forecast.json` file
 
-Open-Meteo provides forecasts from several different weather services from around the world. Some of those weather services provide more than one weather model. To select the weather service and weather model to use set the option `--open-meteo` as follows:
+Use `dwd-mosmix --help` for a complete list of options.
 
---open-meteo=   | Country | Weather service          | Model
+To download the forecast automatically put the call to `dwd-mosmix` into `/etc/crontab`.
+
+### Including in skins
+
+daily forecast:
+
+```
+#include raw "SUBDIRECTORY/forecast-openmeteo-LATITUDE-LONGITUDE.inc"
+```
+
+hourly forecast:
+
+```
+#include raw "SUBDIRECTORY/forecast-openmeteo-LATITUDE-LONGITUDE-hourly.inc"
+```
+
+## Supported weather services and weather models
+
+Open-Meteo provides forecasts from several different weather services from around the world. Some of those weather services provide more than one weather model. To select the weather service and weather model to use set the key `model`  or the the option `--open-meteo`, respectively, as follows:
+
+--open-meteo= / model=   | Country | Weather service          | Model
 ----------------|---------|--------------------------|---------------
 dwd-icon        | DE      | DWD                      | ICON
 gfs             | US      | NOAA                     | GFS
@@ -90,6 +110,3 @@ gem_regional    | CA      | MSC-CMC | GEM
 gem_hrdps_continental | CA      | MSC-CMC | GEM-HRDPS
 ukmo_seamless | GB | UK Met Office | UKMO Seamless
 
-Use `dwd-mosmix --help` for a complete list of options.
-
-To download the forecast automatically put the call to `dwd-mosmix` into `/etc/crontab`.
