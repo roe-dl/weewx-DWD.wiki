@@ -123,5 +123,6 @@ RRd | kg/m2 | Total precipitation during the last 24 hours |   |   | Gesamtnie
 RRh | kg/m2 | Total precipitation during the last 12 hours |   |   | Gesamtniederschlag in den letzten 12 Stunden
 H_BsC | m | Cloud base of convective clouds |   |   | Wolkenbasis der konvektiven Wolken
 T_2M | Kelvin | Temperature 2m above surface |   |   | Temperatur 2m über Grund
+UUU | % (..100) | relative humiditiy | - | - | relative Luftfeuchte
 
 Quelle: Deutscher Wetterdienst (DWD)
