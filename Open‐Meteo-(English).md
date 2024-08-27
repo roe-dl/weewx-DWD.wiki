@@ -70,17 +70,42 @@ To download the forecast automatically put the call to `dwd-mosmix` into `/etc/c
 
 ### Including in skins
 
-daily forecast:
+* pre-formatted forecast table:
 
-```
-#include raw "SUBDIRECTORY/forecast-openmeteo-LATITUDE-LONGITUDE.inc"
-```
+  daily forecast:
 
-hourly forecast:
+  ```
+  #include raw "SUBDIRECTORY/forecast-openmeteo-LATITUDE-LONGITUDE.inc"
+  ```
 
-```
-#include raw "SUBDIRECTORY/forecast-openmeteo-LATITUDE-LONGITUDE-hourly.inc"
-```
+  hourly forecast:
+
+  ```
+  #include raw "SUBDIRECTORY/forecast-openmeteo-LATITUDE-LONGITUDE-hourly.inc"
+  ```
+
+* diagrams and self-designed layouts:
+
+  Configure a binding and use it like every binding.
+
+  ```
+  [DataBindings]
+      ...
+      [[openmeteo_binding]]
+          database = openmeteo_sqlite
+          table_name = forecast
+          manager = weewx.manager.Manager
+          schema = schemas.dwd.schema
+      ...
+  [Databases]
+      ...
+      [[openmeteo_sqlite]]
+          database_name = "dwd-forecast-openmeteo-LATITUDE-LONGITUDE-LIST_OF_MODELS.sdb"
+          database_type = SQLite
+      ...
+
+  ```
+
 
 ## Supported weather services and weather models
 
