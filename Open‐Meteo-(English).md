@@ -64,6 +64,13 @@ dwd-mosmix --config=/path/to/your/weewx.conf --open-meteo=LIST_OF_WEATHER_MODELS
 * `--database`: create a database file containing the forecast data for displaying diagrams
 * `--belchertown`: create a Belchertown format `forecast.json` file
 
+Layout options if used together with `--html`:
+* `--orientation`: orientation of the forecast table horizontal (`H`), vertical (`V`) or both (`H,V`) (optional, default `H,V`)
+* `--icon-set`: icon set to use for weather symbols, possible values `belchertown` (default), `dwd`, `aeris`, `svg` (optional)
+* `--hide-placemark`: if set, do not put the location name above the table (optional)
+* `--hours=COUNT`: if used together with `--hourly` amount of hours to include in the forecast, from now on (optional, default 11)
+* `--us`: if set, use U.S. units instead of metric units (optional)
+
 Use `dwd-mosmix --help` for a complete list of options.
 
 To download the forecast automatically put the call to `dwd-mosmix` into `/etc/crontab`.
@@ -71,6 +78,8 @@ To download the forecast automatically put the call to `dwd-mosmix` into `/etc/c
 ### Including in skins
 
 * pre-formatted forecast table:
+
+  This will be created if you use the option `--html`.
 
   daily forecast:
 
@@ -83,6 +92,42 @@ To download the forecast automatically put the call to `dwd-mosmix` into `/etc/c
   ```
   #include raw "SUBDIRECTORY/forecast-openmeteo-LATITUDE-LONGITUDE-hourly.inc"
   ```
+
+  To style the table you can use additional CSS definitions like this:
+
+  ```CSS
+  .dwdforecasttable {
+      line-height: 1.0;
+  }
+  .dwdforecasttable td {
+      text-align: center;
+      padding-left: 3px;
+      padding-right: 3px;
+      line-height: 1.2;
+  }
+  .dwdforecasttable .icons td {
+      padding-top: 5px;
+      padding-bottom: 0px;
+  }
+  .dwdforecasttable .topdist td {
+      padding-top: 5px;
+  }
+  .light .dwdforecasttable td.weekend {
+      background-color: #ffe;
+  }
+  .dark .dwdforecasttable td.weekend {
+      background-color: #333;
+  }
+  /* scrollbar for 48-hour hourly forecast */
+  .dwdforecast-horizontal.dwdforecast-hourly48 {
+      /* prevent vertical scrollbar */
+      padding: 5px;
+      /* switch on horizontal scrollbar */
+      overflow-x: scroll;
+  }
+  ```
+
+  If there is a `custom.css` file, put them there. Otherwise look for the place where your skin wants them to be.
 
 * diagrams and self-designed layouts:
 
@@ -104,6 +149,37 @@ To download the forecast automatically put the call to `dwd-mosmix` into `/etc/c
           database_type = SQLite
       ...
 
+  ```
+
+  As you can retrieve data of several weather models at once, the observation types include the model name. To see how they are called, open the `*.sdb` file using `sqlite3` and enter `.schema`. This will present a list of all observation types available.
+
+  Example configuration for Belchertown skin within `graphs.conf`:
+
+  ```
+      [[forecast]]
+          tooltip_date_format = "dddd LLL"
+          gapsize = 3600 # 1 hour in seconds
+          credits = "&copy; OpenWeather"
+          data_binding = openmeteo_binding
+          time_length = all
+          [[[outTemp]]]
+          [[[dewpoint]]]
+  ```
+
+  Example configuration within `skin.conf`:
+
+  ```
+  [ImageGenerator]
+      ...
+      [[day_images]]
+          ...
+          [[[forecast]]]
+              data_binding = openmeteo_binding
+              line_gap_fraction = 0.04
+              time_length = 950400
+              x_label_format = %d.%m.
+              [[[[outTemp]]]]
+              [[[[dewpoint]]]]
   ```
 
 
