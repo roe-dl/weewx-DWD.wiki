@@ -121,6 +121,11 @@ Besides using command line parameters it is possible to put options into `weewx.
   #include raw "SUBDIRECTORY/forecast-openmeteo-LATITUDE-LONGITUDE-hourly.inc"
   ```
 
+  horizontal, metric units | vertical, metric units
+  ----|-----
+  ![image](https://github.com/user-attachments/assets/f72145fd-f7e7-4c72-9c9b-e6b72c7708df) | ![image](https://github.com/user-attachments/assets/43b67ec0-4699-445c-8b92-cab110b880f6)
+
+
   To style the table you can use additional CSS definitions like this:
 
   ```CSS
