@@ -96,7 +96,7 @@ Besides using command line parameters it is possible to put options into `weewx.
         #show_obs_description = False # optional
         # show place name above the forecast table in HTML
         #show_placemark = True # optional
-        [[[openmeteo-LATITUDE,LONGITUDE-MODEL]]]
+        [[[openmeteo-LATITUDE-LONGITUDE-MODEL]]]
             provider = open-meteo
             model = MODEL
             # which observations to include in forecast table (optional)
