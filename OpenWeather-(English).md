@@ -99,7 +99,7 @@ Layout options if used together with `--html`:
 * `--hours=COUNT`: if used together with `--hourly` amount of hours to include in the forecast, from now on (optional, default 11)
 * `--us`: if set, use U.S. units instead of metric units (optional)
 
-Weekday names and compass directions are available in English (`en`), german (`de`), french (`fr`), czech (`cz`), polish (`pl`) and italian (`it`).
+Weekday names and compass directions are available in English (`en`), german (`de`), french (`fr`), czech (`cz`), polish (`pl`), italian (`it`) and dutch (`nl`).
 
 Use `dwd-mosmix --help` for a complete list of options.
 
