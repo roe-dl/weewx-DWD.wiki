@@ -77,6 +77,32 @@ Use `dwd-mosmix --help` for a complete list of options.
 
 To download the forecast automatically put the call to `dwd-mosmix` into `/etc/crontab`.
 
+### Configuration
+
+Besides using command line parameters it is possible to put options into `weewx.conf`. One option is required: the setting of the icon path. Other options are optional. 
+
+```
+[WeatherServices]
+    [[forecast]]
+        # location of the icons on the web server
+        icons = '../images'
+        # which icon set to use: belchertown, dwd, aeris
+        icon_set = belchertown
+        # which orientation(s) shall be created in HTML?
+        orientation = h,v
+        # show observation type icons in HTML
+        #show_obs_symbols = True # optional
+        # show observation type description in HTML
+        #show_obs_description = False # optional
+        # show place name above the forecast table in HTML
+        #show_placemark = True # optional
+        [[[openmeteo-LATITUDE,LONGITUDE-MODEL]]]
+            provider = open-meteo
+            model = MODEL
+            # which observations to include in forecast table (optional)
+            observations_daily = ww,TX,TN,heatindex,FFavg,DDavg,RR1c,Rd10,PPPPavg,Neffavg,Rad1hsum
+```
+
 ### Including in skins
 
 * pre-formatted forecast table:
