@@ -69,7 +69,7 @@ I see no use in putting downloaded data into LOOP packets here, as their data is
 
 ### Mobile stations
 
-If your station is mounted on a vehicle and its location is available in WeeWX by observation types called `latitude` and `longitude`, you can specify `station = mobile`, and data is always retrieved for the current location of the station as provided by the observation types `latitude` and `longitude`. I am sure there is at least one person who wants to try this feature.
+If your station is mounted on a vehicle and its location is available in WeeWX by observation types called `latitude` and `longitude`, you can specify `station = mobile`, and data is always retrieved for the current location of the station as provided by the observation types `latitude` and `longitude`. 
 
 ## Forecast
 
