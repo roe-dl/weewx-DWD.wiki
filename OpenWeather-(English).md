@@ -269,3 +269,12 @@ Besides using command line parameters it is possible to put options into `weewx.
             url = 'https://maps.openweathermap.org/maps/...'
             file = '...'
 ```
+
+## Links
+
+* [OpenWeather](https://openweather.co.uk)
+* [OpenWeather FAQ](https://openweathermap.org/faq)
+* [OpenWeather Pricing](https://openweathermap.org/price)
+* [OpenWeather Upload](https://openweathermap.org/stations)
+* [WeeWX](https://weewx.com)
+* [WeeWX Customization Guide](https://weewx.com/docs/5.1/custom/cheetah-generator/)
