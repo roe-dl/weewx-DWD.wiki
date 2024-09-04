@@ -1,0 +1,115 @@
+**Not finished. Alpha code.**
+
+## What is KNMI?
+
+The [Koninklijk Nederlands Meteorologisch Instituut (KNMI)](https://www.knmi.nl/) is the governmental weather service of the Nederlands. As every weather service in the EU they provide a lot of data for free, this time under the CC BY 4.0 license.
+
+## Using KNMI API with WeeWX
+
+To retrieve data from KNMI you need to register with them at their [developer portal](https://developer.dataplatform.knmi.nl) and obtain an API key. There are different API keys for different services, but all of them you get in one place.
+
+Please, don't forget to mention KNMI as data source and provide a link to their website, as the license requires.
+
+## Text forecasts
+
+The KNMI data platform provides various text forecasts for download. Using weewx-DWD you can download them and include them in your web site. See [weather forecast datasets page](https://dataplatform.knmi.nl/group/weather-forecast) for a list of available data.
+
+### Configuration
+
+```
+[WeatherServices]
+    path = '/etc/weewx/skins/SKINNAME/SUBDIRECTORY'
+    [[forecast]]
+        [[[description_of_the_file_to_download]]]
+            provider = KNMI
+            model = name_of_dataset
+            content_type = 'txt' # or 'html' or 'xml'
+            file = 'target-filename'
+            api_key = 'the API key you got from KNMI'
+    [[download]]
+        [[[description_of_the_file_to_download]]]
+            provider = KNMI
+            model = dataplatform
+            url = 'https://api.dataplatform.knmi.nl/open-data/v1/datasets/<dataset-name>/versions/1.0'
+            content_type = 'txt' # or 'html' or 'xml'
+            file = 'target-filename'
+            api_key = 'the API key you got from KNMI'
+```
+
+`model` values:
+* `dataplatform`: general name to use with the `url` key
+* `short_term_weather_forecast`: 
+* `waarschuwingen_nederland_48h`:
+* `waarschuwingen_kustdistricten`:
+* `marifoon`:
+
+Example: short term weather forecast
+
+```
+[WeatherServices]
+    path = '/etc/weewx/skins/SKINNAME/SUBDIRECTORY'
+    [[download]]
+        [[[short term weather forecast text]]]
+            provider = KNMI
+            model = short_term_weather_forecast
+            content_type = 'txt' # or 'html' or 'xml'
+            file = 'basisverwachting.txt'
+            api_key = 'the API key you got from KNMI'
+```
+
+or in general notation:
+
+```
+[WeatherServices]
+    path = '/etc/weewx/skins/SKINNAME/SUBDIRECTORY'
+    [[download]]
+        [[[short term weather forecast text]]]
+            provider = KNMI
+            model = dataplatform
+            url = 'https://api.dataplatform.knmi.nl/open-data/v1/datasets/short_term_weather_forecast/versions/1.0'
+            content_type = 'txt' # or 'html' or 'xml'
+            file = 'basisverwachting.txt'
+            api_key = 'the API key you got from KNMI'
+```
+
+### Including in skins
+
+for the example above:
+
+```
+#include raw "SUBDIRECTORY/basisverwachting.txt"
+```
+
+## Weather maps from KNMI data platform
+
+### Configuration
+
+```
+[WeatherServices]
+    path = '/etc/weewx/skins/SKINNAME/SUBDIRECTORY'
+    [[download]]
+        [[[short term weather forecast text]]]
+            provider = KNMI
+            model = dataplatform
+            url = 'https://api.dataplatform.knmi.nl/open-data/v1/datasets/weather_maps/versions/1.0'
+            content_type = 'gif'
+            file = 'AL.gif'
+            api_key = 'the API key you got from KNMI'
+```
+
+### Including in skins
+
+```
+<img src="SUBDIRECTORY/AL.gif" width="100%" alt="weer map" />
+```
+
+## KNMI OGC server
+
+KNMI operates an OGC server, too. See [Query Open Geospatial Consortium (OGC) Servers](https://github.com/roe-dl/weewx-DWD/wiki/Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)) for more details on using OGC servers.
+
+## Links
+
+* [KNMI website](https://www.knmi.nl/)
+* [KNMI developer portal](https://developer.dataplatform.knmi.nl)
+* [KNMI open data portal](https://dataplatform.knmi.nl/)
+* [KNMI open data API description](https://developer.dataplatform.knmi.nl/open-data-api)
