@@ -103,6 +103,25 @@ for the example above:
 <img src="SUBDIRECTORY/AL.gif" width="100%" alt="weer map" />
 ```
 
+Example:
+
+![image](https://github.com/user-attachments/assets/a9b0710e-7aab-414b-b7dd-9f6a24b830da)
+
+### Other sources
+
+A similar map can be obtained from the german weather service DWD by using the following configuration:
+
+```
+[WeatherServices]
+    path = '/etc/weewx/skins/SKINNAME/SUBDIRECTORY'
+    [[download]]
+        [[[DWD-BWK]]]
+            provider = DWD
+            model = bwk-map
+```
+
+The target file is `bwk_bodendruck_na_ana.png` if not set up otherwise.
+
 ## KNMI OGC server
 
 KNMI operates an OGC server, too. See [Query Open Geospatial Consortium (OGC) Servers](https://github.com/roe-dl/weewx-DWD/wiki/Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)) for more details on using OGC servers.
