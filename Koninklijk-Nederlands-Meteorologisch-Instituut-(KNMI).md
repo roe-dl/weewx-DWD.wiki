@@ -80,6 +80,10 @@ for the example above:
 #include raw "SUBDIRECTORY/basisverwachting.txt"
 ```
 
+Example text forecast:
+
+![image](https://github.com/user-attachments/assets/7bc1fa10-4073-40f8-873d-bfce56e5f588)
+
 ## Weather maps from KNMI data platform
 
 ### Configuration
