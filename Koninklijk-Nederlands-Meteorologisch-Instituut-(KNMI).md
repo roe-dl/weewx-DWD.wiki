@@ -23,7 +23,7 @@ The KNMI data platform provides various text forecasts for download. Using weewx
         [[[description_of_the_file_to_download]]]
             provider = KNMI
             model = name_of_dataset
-            content_type = 'txt' # or 'html' or 'xml'
+            content_type = 'MIME type or file name extension'
             file = 'target-filename'
             api_key = 'the API key you got from KNMI'
     [[download]]
@@ -31,7 +31,7 @@ The KNMI data platform provides various text forecasts for download. Using weewx
             provider = KNMI
             model = dataplatform
             url = 'https://api.dataplatform.knmi.nl/open-data/v1/datasets/<dataset-name>/versions/1.0'
-            content_type = 'txt' # or 'html' or 'xml'
+            content_type = 'MIME type or file name extension'
             file = 'target-filename'
             api_key = 'the API key you got from KNMI'
 ```
