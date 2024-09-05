@@ -29,7 +29,7 @@ The KNMI data platform provides various text forecasts for download. Using weewx
     [[download]]
         [[[description_of_the_file_to_download]]]
             provider = KNMI
-            model = dataplatform
+            model = opendata
             url = 'https://api.dataplatform.knmi.nl/open-data/v1/datasets/<dataset-name>/versions/1.0'
             content_type = 'MIME type or file name extension'
             file = 'target-filename'
@@ -37,7 +37,7 @@ The KNMI data platform provides various text forecasts for download. Using weewx
 ```
 
 `model` values:
-* `dataplatform`: general name to use with the `url` key
+* `opendata`: general name to use with the `url` key
 * `short_term_weather_forecast`: 
 * `waarschuwingen_nederland_48h`:
 * `waarschuwingen_kustdistricten`:
@@ -65,7 +65,7 @@ or in general notation:
     [[download]]
         [[[short term weather forecast text]]]
             provider = KNMI
-            model = dataplatform
+            model = opendata
             url = 'https://api.dataplatform.knmi.nl/open-data/v1/datasets/short_term_weather_forecast/versions/1.0'
             content_type = 'html' # or 'txt' or 'xml'
             file = 'basisverwachting.html'
@@ -94,7 +94,7 @@ Example text forecast:
     [[download]]
         [[[short term weather forecast text]]]
             provider = KNMI
-            model = dataplatform
+            model = opendata
             url = 'https://api.dataplatform.knmi.nl/open-data/v1/datasets/weather_maps/versions/1.0'
             content_type = 'gif'
             file = 'AL.gif'
@@ -138,7 +138,7 @@ Example:
     [[download]]
         [[[aardbevingen_cijfers]]]
             provider = KNMI
-            model = dataplatform
+            model = opendata
             url = 'https://api.dataplatform.knmi.nl/open-data/v1/datasets/aardbevingen_cijfers/versions/1/files/incident-parameters'
             file = 'incident-parameters.json'
             api_key = 'the API key you got from KNMI'
