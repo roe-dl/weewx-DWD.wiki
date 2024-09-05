@@ -2,7 +2,7 @@
 
 ## What is KNMI?
 
-The [Koninklijk Nederlands Meteorologisch Instituut (KNMI)](https://www.knmi.nl/) is the governmental weather service of the Nederlands. As every weather service in the EU they provide a lot of data for free, this time under the CC BY 4.0 license.
+The [Koninklijk Nederlands Meteorologisch Instituut (KNMI)](https://www.knmi.nl/) is the governmental weather service of the Netherlands. As every weather service in the EU they provide a lot of data for free, this time under the CC BY 4.0 license.
 
 ## Using KNMI API with WeeWX
 
