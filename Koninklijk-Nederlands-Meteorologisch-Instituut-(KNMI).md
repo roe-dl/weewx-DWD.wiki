@@ -48,7 +48,7 @@ Example: short term weather forecast
 ```
 [WeatherServices]
     path = '/etc/weewx/skins/SKINNAME/SUBDIRECTORY'
-    [[download]]
+    [[forecast]]
         [[[short term weather forecast text]]]
             provider = KNMI
             model = short_term_weather_forecast
