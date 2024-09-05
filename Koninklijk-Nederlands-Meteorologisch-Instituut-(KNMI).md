@@ -130,6 +130,19 @@ The target file is `bwk_bodendruck_na_ana.png` if not set up otherwise.
 
 See [here](https://dataplatform.knmi.nl) for available data. Configuration is as described before.
 
+Example:
+
+```
+[WeatherServices]
+    path = '/etc/weewx/skins/SKINNAME/SUBDIRECTORY'
+    [[download]]
+        [[[aardbevingen_cijfers]]]
+            provider = KNMI
+            model = dataplatform
+            url = 'https://api.dataplatform.knmi.nl/open-data/v1/datasets/aardbevingen_cijfers/versions/1/files/incident-parameters'
+            file = 'incident-parameters.json'
+```
+
 ## KNMI OGC server
 
 KNMI operates an OGC server, too. See [Query Open Geospatial Consortium (OGC) Servers](https://github.com/roe-dl/weewx-DWD/wiki/Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)) for more details on using OGC servers.
