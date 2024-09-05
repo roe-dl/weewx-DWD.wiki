@@ -152,6 +152,27 @@ To present the contents of the JSON file on your web site you may need to write 
 
 KNMI operates an OGC server, too. See [Query Open Geospatial Consortium (OGC) Servers](https://github.com/roe-dl/weewx-DWD/wiki/Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)) for more details on using OGC servers.
 
+Example:
+
+```
+[WeatherServices]
+    path = '/etc/weewx/skins/SKINNAME/SUBDIRECTORY'
+    [[download]]
+        [[[precipitation radar]]]
+            provider = KNMI
+            model = wms
+            server_url = 'https://anonymous.api.dataplatform.knmi.nl/wms/adaguc-server'
+            dataset = radar_reflectivity_composites
+            file = 'neerslag.png'
+            [[[[parameters]]]]
+                request = GetMap
+                format = image/png
+                width = 512
+                height = 512
+                crs = EPSG:4326
+                layers = precipitation
+```
+
 ## Links
 
 * [KNMI website](https://www.knmi.nl/)
