@@ -126,6 +126,10 @@ A similar map can be obtained from the german weather service DWD by using the f
 
 The target file is `bwk_bodendruck_na_ana.png` if not set up otherwise.
 
+## Other data from the KNMI data platform
+
+See [here](https://dataplatform.knmi.nl) for available data. Configuration is as described before.
+
 ## KNMI OGC server
 
 KNMI operates an OGC server, too. See [Query Open Geospatial Consortium (OGC) Servers](https://github.com/roe-dl/weewx-DWD/wiki/Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)) for more details on using OGC servers.
