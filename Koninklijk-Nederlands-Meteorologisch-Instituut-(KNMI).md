@@ -52,8 +52,8 @@ Example: short term weather forecast
         [[[short term weather forecast text]]]
             provider = KNMI
             model = short_term_weather_forecast
-            content_type = 'txt' # or 'html' or 'xml'
-            file = 'basisverwachting.txt'
+            content_type = 'html' # or 'txt' or 'xml'
+            file = 'basisverwachting.html'
             api_key = 'the API key you got from KNMI'
 ```
 
@@ -67,8 +67,8 @@ or in general notation:
             provider = KNMI
             model = dataplatform
             url = 'https://api.dataplatform.knmi.nl/open-data/v1/datasets/short_term_weather_forecast/versions/1.0'
-            content_type = 'txt' # or 'html' or 'xml'
-            file = 'basisverwachting.txt'
+            content_type = 'html' # or 'txt' or 'xml'
+            file = 'basisverwachting.html'
             api_key = 'the API key you got from KNMI'
 ```
 
@@ -77,7 +77,7 @@ or in general notation:
 for the example above:
 
 ```
-#include raw "SUBDIRECTORY/basisverwachting.txt"
+#include raw "SUBDIRECTORY/basisverwachting.html"
 ```
 
 Example text forecast:
