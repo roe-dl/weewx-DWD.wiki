@@ -141,7 +141,12 @@ Example:
             model = dataplatform
             url = 'https://api.dataplatform.knmi.nl/open-data/v1/datasets/aardbevingen_cijfers/versions/1/files/incident-parameters'
             file = 'incident-parameters.json'
+            api_key = 'the API key you got from KNMI'
 ```
+
+In this example, the dataset `aardbevingen_cijfers` contains one single content type only (that is JSON), but 3 different files, called `trend-parameters`, `incident-parameters`, and `aantal-aardbevingen`. Therefore the URL has a files part here, which was not the case for the other examples shown before.
+
+To present the contents of the JSON file on your web site you may need to write some JavaScript code within the skin.
 
 ## KNMI OGC server
 
