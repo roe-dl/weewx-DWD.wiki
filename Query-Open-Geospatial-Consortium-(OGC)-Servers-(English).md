@@ -34,7 +34,7 @@ Description of the keys:
 
 * `path`: where to save the downloaded file
 * `provider`: name of the provider, for example `NOAA`
-* `model`: `wms`
+* `model`: `wms`, optionally with version number like `wms 1.3.0`
 * `server_url`: URL of the server (that part of the URL up to the question mark)
 * `map`: map dimensions: west, south, width, height (for America, 'west' is a negative value)
 * `file`: file name to use to save the file
