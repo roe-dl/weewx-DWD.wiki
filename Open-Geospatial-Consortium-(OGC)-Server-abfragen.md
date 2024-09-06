@@ -33,7 +33,7 @@ Die einzelnen Schlüssel bedeuten:
 
 * `path`: Verzeichnis, in das die heruntergeladenen Dateien gespeichert werden sollen.
 * `provider`: Name des Anbieters, z.B. `DWD`, `ZAMG`, `NOAA` etc.
-* `model`: hier immer `wms`
+* `model`: hier immer `wms`, ggf. ergänzt um eine Versionsnummer, z.B. `wms 1.3.0`
 * `server_url`: URL zur Abfrage beim Anbieter (Das ist der Teil bis zum Fragezeichen.)
 * `map`: Kartenausschnitt: westliche Grenze, südliche Grenze, Breite, Höhe
 * `warncellids`: im Falle von Warnkarten des deutschen Wetterdienstes eine Liste der Warncell-IDs (optional)
