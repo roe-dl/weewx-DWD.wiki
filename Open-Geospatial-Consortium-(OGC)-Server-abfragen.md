@@ -33,12 +33,13 @@ Die einzelnen Schlüssel bedeuten:
 
 * `path`: Verzeichnis, in das die heruntergeladenen Dateien gespeichert werden sollen.
 * `provider`: Name des Anbieters, z.B. `DWD`, `ZAMG`, `NOAA` etc.
-* `model`: hier immer `wms`, ggf. ergänzt um eine Versionsnummer, z.B. `wms 1.3.0`
+* `model`: hier immer `wms`, ggf. ergänzt um eine Versionsnummer, z.B. `wms 1.1.1` oder `wms 1.3.0`
 * `server_url`: URL zur Abfrage beim Anbieter (Das ist der Teil bis zum Fragezeichen.)
-* `map`: Kartenausschnitt: westliche Grenze, südliche Grenze, Breite, Höhe
+* `map`: Kartenausschnitt: westliche Grenze, südliche Grenze, Breite, Höhe bei WMS 1.1.1, abhängig vom CRS bei WMS 1.3.0
 * `warncellids`: im Falle von Warnkarten des deutschen Wetterdienstes eine Liste der Warncell-IDs (optional)
 * `file`: Dateiname, unter dem die heruntergeladene Datei gespeichert werden soll
 * `[[[parameters]]]`: Abschnitte mit den Aufrufparametern laut OGC-Spezifikation
+  * `crs` or `srs`: Koordinatensystem, bei manchen Servern optional, bei anderen zwingend erforderlich
   * `layers`: kommagetrennte Liste der darzustellenden Layer (Was es da gibt, muß beim Anbieter erfragt werden.)
   * `width`: Breite der Graphik in Pixeln
   * `height`: Höhe der Graphik in Pixeln
