@@ -166,4 +166,5 @@ The result looks like this:
 * https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/einbindung_karten_geodienste.pdf?__blob=publicationFile&v=14
 * https://docs.geoserver.org/stable/en/user/services/wms/reference.html
 * https://docs.geoserver.org/stable/en/user/services/wms/get_legend_graphic/index.html
+* [EPSG code descriptions by spatialreference.org](https://spatialreference.org)
  
