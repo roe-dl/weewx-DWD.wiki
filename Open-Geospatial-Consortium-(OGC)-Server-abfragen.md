@@ -76,7 +76,7 @@ anderes Beispiel: Satellitenbild des Meteosat-Satelliten:
             map = -53.99411011583333,22.998440489999993,107.99722,53.99412
             file = meteosat-europe.png
             [[[[parameters]]]]
-                layers = dwd:Satellite_meteosat_1km_euat_rgb_day_hrv_and_night_ir108_3h
+                layers = dwd:Satellite_meteosat_1km_euat_rgb_day_hrv_and_night_ir108_3h,dwd:Laender
                 width = 1024
                 height = 574
                 format = "image/png"
