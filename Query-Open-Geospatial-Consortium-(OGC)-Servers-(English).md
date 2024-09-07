@@ -34,9 +34,9 @@ Description of the keys:
 
 * `path`: where to save the downloaded file
 * `provider`: name of the provider, for example `NOAA`
-* `model`: `wms`, optionally with version number like `wms 1.3.0`
+* `model`: `wms`, optionally with version number like `wms 1.1.1` or `wms 1.3.0`
 * `server_url`: URL of the server (that part of the URL up to the question mark)
-* `map`: map dimensions: west, south, width, height (for America, 'west' is a negative value)
+* `map`: map dimensions: west, south, width, height (for America, 'west' is a negative value) for WMS 1.1.1, depending on CRS for WMS 1.3.0
 * `file`: file name to use to save the file
 * `[[[parameters]]]`: URL parameters according to the OGC specification
   * `layers`: list of layers to show (mandatory)
