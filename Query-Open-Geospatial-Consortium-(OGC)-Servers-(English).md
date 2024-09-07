@@ -39,6 +39,7 @@ Description of the keys:
 * `map`: map dimensions: west, south, width, height (for America, 'west' is a negative value) for WMS 1.1.1, depending on CRS for WMS 1.3.0
 * `file`: file name to use to save the file
 * `[[[parameters]]]`: URL parameters according to the OGC specification
+  * `crs` or `srs`: coordinate reference system, optional on some servers, mandatory on others
   * `layers`: list of layers to show (mandatory)
   * `width`: width in pixels (mandatory)
   * `height`: height in pixels (mandatory)
