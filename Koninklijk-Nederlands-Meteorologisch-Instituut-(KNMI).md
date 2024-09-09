@@ -161,17 +161,55 @@ Example:
         [[[precipitation radar]]]
             provider = KNMI
             model = wms
-            server_url = 'https://anonymous.api.dataplatform.knmi.nl/wms/adaguc-server'
+            map = 50.7,3.0,3.3,4.3
+            server_url = 'https://api.dataplatform.knmi.nl/wms/adaguc-server'
             dataset = radar_reflectivity_composites
             file = 'neerslag.png'
+            api_key = 'the API key you got from KNMI'
             [[[[parameters]]]]
-                request = GetMap
                 format = image/png
                 width = 512
                 height = 512
                 crs = EPSG:4326
                 layers = precipitation
+                transparent = true
+        [[[baselayers]]]
+            provider = KNMI
+            model = wms
+            map = 50.7,3.0,3.1,4.3
+            server_url = 'https://geoservices.knmi.nl/wms'
+            api_key = 'the API key you got from KNMI'
+            dataset = baselayers
+            file = 'baselayers.png'
+            [[[[parameters]]]]
+                #request = GetMap
+                #version = 1.1.1
+                format = image/png
+                width = 512
+                height = 512
+                crs = EPSG:4326
+                layers = countryborders
 ```
+
+This results in 2 files, that can be put one over the other. The `baselayers.png` file contains the borders and the coast line of the Netherlands. The `neerslag.png` file contains the radar data. Please note, the both need to have the same values of the `map`, `width`, and `height` keys. 
+
+The HTML code could look like this:
+
+```
+    <div style="display:block">
+        <div style="position:absolute;top:0px;left:0px">
+          <img src="baselayers.png" width="100%" />
+        </div>
+        <div style="position:absolute;top:0px;left:0px">
+          <img src="neerslag.png" width="100%" />
+        </div>
+    </div>
+```
+
+The result then would look like this:
+
+<img src="https://github.com/user-attachments/assets/8f9f0236-c93c-4c23-b298-427008a8b418" width="512px" />
+
 
 ## Links
 
