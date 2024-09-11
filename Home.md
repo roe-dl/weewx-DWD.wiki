@@ -18,7 +18,7 @@ Erfahrungsgemäß empfiehlt es sich aus Geschwindigkeitsgründen, **nicht** auf 
 
 A lot of weather services around the world provide information (maps, forecasts, warnings etc.) for free. Some of it can be used directly as it is in a text or image format. Others need to be converted and processed by the user.
 
-* DWD: readings, [forecasts](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), [precipitation radar](./Niederschlagsradar), [pollen forecast](.(Pollenflugvorhersage), [weather and health forecast](./https://github.com/roe-dl/weewx-DWD/wiki/Biowettervorhersage)
+* DWD: readings, [forecasts](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), [precipitation radar](./Niederschlagsradar), [pollen forecast](./Pollenflugvorhersage), [weather and health forecast](./https://github.com/roe-dl/weewx-DWD/wiki/Biowettervorhersage)
 * ZAMG: readings
 * KNMI: [overview, text forecasts, maps, precipitation radar](/Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI))
 * NOAA: [example](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English))
