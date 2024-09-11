@@ -22,7 +22,24 @@ Die aktuellen Meßwerte der POI- und CDC-Stationen können in WeeWX als Meßwert
 
 ### Konfiguration
 
+Für jede Station muß ein Abschnitt unter `[WeatherServices][[current]]` eingetragen werden.
+
 ```
+[DataBindings]
+    ...
+    [[cdc10_binding]]
+        database = cdc10_sqlite
+        table_name = archive
+        manager = weewx.manager.Manager
+        schema = schemas.dwd.schema
+    ...
+[Databases]
+    ...
+    [[cdc10_sqlite]]
+        database_name = weatherservices-readings-DWDsave-10.sdb
+        database_type = SQLite
+    ...
+...
 [WeatherServices]
     [[current]]
         # POI-Station
