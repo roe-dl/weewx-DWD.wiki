@@ -117,6 +117,42 @@ Folgende Meßgrößen sind definiert, aber nicht immer verfügbar:
 
 `icon`, `icontitle`, `station_id` und `MESS_DATUM_ENDE` sind Textfelder, die nur mit `.raw` benutzt werden können.
 
+### Nutzung in Skins
+
+#### Aktuelle Werte als Zahlenwerte
+
+Die jeweils zuletzt bereitgestellten Werte stehen unter dem Tag `$current` bereit. Ist beispielsweise das konfigurierte Präfix `xyz`, dann zeigt `$current.xyzOutTemp` den letztverfügbaren Meßwert der Lufttemperatur an. Auf einzelne ältere Werte kann mit Angabe eines Zeitstempels zurückgreifen, z.B. `$current(timestamp=Zeitstempel,data_binding='cdc10_binding').xyzOutTemp`.
+
+#### Diagramm in der Belchertown-Skin
+
+Einzutragen in `graphs.conf`:
+
+```
+    [[station_xyz_measurements]]
+        tooltip_date_format = "dddd LLL"
+        gapsize = 3600 # 1 hour in seconds
+        credits = "&copy; DWD"
+        data_binding = cdc10_binding
+        [[[xyzOutTemp]]]
+        [[[xyzDewpoint]]]
+```
+
+#### Diagramm in anderen Skins
+
+Einzutragen in `skin.conf`: 
+
+```
+[ImageGenerator]
+    ...
+    [[day_images]]
+        ...
+        [[[station_xyz_measurements]]]
+            data_binding = cdc10_binding
+            line_gap_fraction = 0.04
+            [[[[xyzOutTemp]]]]
+            [[[[xyzDewpoint]]]]
+```
+
 ## Wettervorhersagen
 
 Zum Herunterladen und Verarbeiten der Vorhersagedaten dient das Script `dwd-mosmix`. Es kann die Daten auf viererlei Weise aufbereiten:
@@ -135,6 +171,25 @@ Die Vorhersagen werden für etwa 6000 verschiedene Orte auf der Welt berechnet, 
 
 Eine Übersicht über die verfügbaren Wetterelemente gibt:
 * [MOSMIX-Elemente](./MOSMIX-Elemente)
+
+Vorhersagegrößen:
+* `outTemp`: Lufttemperatur 2m
+* `dewpoint`: Taupunkt 2m
+* `windchill`: Windchill-Temperatur (aus `outTemp` und `windSpeed`
+  berechnet)
+* `heatindex`: Hitzeindex (aus `outTemp` und `dewpoint` berechnet,
+  nur bei Temperaturen ab 26,7°C und Luftfeuchte ab 40%)
+* `outHumidity`: relative Luftfeuchte (aus `outTemp` und `dewpoint`
+  berechnet)
+* `windDir`: Windrichtung
+* `windSpeed`: Windgeschwindigkeit
+* `windGust`: Böengeschwindigkeit
+* `pop`: Regenwahrscheinlichkeit
+* `cloudcover`: Wolkenbedeckung
+* `barometer`: Luftdruck
+* `rain`: Regenmenge
+* `rainDur`: Regendauer innerhalb der letzten Stunde
+* `sunshineDur`: Sonnenscheindauer innerhalb der letzten Stunde
 
 ## Warnungen
 
