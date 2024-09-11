@@ -33,7 +33,7 @@ Zum Herunterladen und Verarbeiten der Vorhersagedaten dient das Script `dwd-mosm
 Die Vorhersagen werden für etwa 6000 verschiedene Orte auf der Welt berechnet, die durch ein Kürzel benannt werden:
 * [MOSMIX-Stationen Deutschland Nord](./MOSMIX-Stationen-in-Deutschland-(Nord))
 * [MOSMIX-Stationen Deutschland Ost](./MOSMIX-Stationen-in-Deutschland-(Ost))
-* [MOSMIX-Stationen Deutschland Süd](.MOSMIX-Stationen-in-Deutschland-(Süd))
+* [MOSMIX-Stationen Deutschland Süd](./MOSMIX-Stationen-in-Deutschland-(Süd))
 * [MOSMIX-Stationen Tschechien](./MOSMIX-Stationen-in-Tschechien)
 * [MOSMIX-Stationen Österreich](./MOSMIX-Stationen-in-Österreich)
 * [MOSMIX-Stationen Schweiz](./MOSMIX-Stationen-Schweiz)
