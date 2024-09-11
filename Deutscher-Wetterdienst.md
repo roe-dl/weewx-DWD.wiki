@@ -18,7 +18,26 @@ Mit dieser WeeWX-Erweiterung können die verschiedensten Daten vom Deutschen Wet
 
 ## Aktuelle Meßwerte von DWD-Wetterstationen als Werte in WeeWX
 
-POI, CDC
+Die aktuellen Meßwerte der POI- und CDC-Stationen können in WeeWX als Meßwerte (observation type) genutzt werden. Da die Werte vom DWD mit erheblicher Verzögerung bereitgestellt werden, können sie nicht mit in die normale Datenbank gespeichert werden. Stattdessen werden sie in eine eigene SQLITE-Datenbank gespeichert, die in WeeWX als "Binding" eingebunden werden kann. So ist dann auch die Darstellung als Diagramme und der Zugriff auf ältere Werte möglich.
+
+### Konfiguration
+
+```
+[WeatherServices]
+    [[current]]
+        # POI-Station
+        [[[station_code]]]
+            provider = DWD
+            model = POI
+            prefix = observation_type_prefix_for_station
+        # CDC-Station
+        [[[station_id]]]
+            provider = DWD
+            model = CDC
+            prefix = observation_type_prefix_for_station
+            # Ausstattung der Wetterstation (optional)
+            observations = air,wind,gust,precipitation,solar
+```
 
 [POI-Stationen in Deutschland](./POI-Stationen-in-Deutschland)
 
