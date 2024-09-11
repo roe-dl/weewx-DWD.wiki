@@ -25,10 +25,21 @@ POI, CDC
 ## Wettervorhersagen
 
 Zum Herunterladen und Verarbeiten der Vorhersagedaten dient das Script `dwd-mosmix`. Es kann die Daten auf viererlei Weise aufbereiten:
-* als Tabellen im HTML-Format zum Einbinden in Skins mittels `#include`
-* als Datenbank für WeeWX zur Anzeige als Graphik oder als Tabelle in selbstgeschriebenen WeeWX-Templates
-* als JSON-Datei für die Belchertown-Skin
-* als JSON-Datei zur Weiterverarbeitung mittels JavaScript im Browser oder PHP auf dem Web-Server
+* als Tabellen im HTML-Format zum Einbinden in Skins mittels `#include` (Option `--html`)
+* als Datenbank für WeeWX zur Anzeige als Graphik oder als Tabelle in selbstgeschriebenen WeeWX-Templates (Option `--database`)
+* als JSON-Datei für die Belchertown-Skin (Option `--belchertown`)
+* als JSON-Datei zur Weiterverarbeitung mittels JavaScript im Browser oder PHP auf dem Web-Server (Option `--json`)
+
+Die Vorhersagen werden für etwa 6000 verschiedene Orte auf der Welt berechnet, die durch ein Kürzel benannt werden:
+* [MOSMIX-Stationen Deutschland Nord](./MOSMIX-Stationen-in-Deutschland-(Nord))
+* [MOSMIX-Stationen Deutschland Ost](./MOSMIX-Stationen-in-Deutschland-(Ost))
+* [MOSMIX-Stationen Deutschland Süd](.MOSMIX-Stationen-in-Deutschland-(Süd))
+* [MOSMIX-Stationen Tschechien](./MOSMIX-Stationen-in-Tschechien)
+* [MOSMIX-Stationen Österreich](./MOSMIX-Stationen-in-Österreich)
+* [MOSMIX-Stationen Schweiz](./MOSMIX-Stationen-Schweiz)
+
+Eine Übersicht über die verfügbaren Wetterelemente gibt:
+* [MOSMIX-Elemente](./MOSMIX-Elemente)
 
 ## Warnungen
 
