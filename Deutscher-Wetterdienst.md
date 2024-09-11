@@ -20,11 +20,15 @@ Mit dieser WeeWX-Erweiterung können die verschiedensten Daten vom Deutschen Wet
 
 POI, CDC
 
-[POI-Stationen in Deutschland](POI-Stationen-in-Deutschland)
+[POI-Stationen in Deutschland](./POI-Stationen-in-Deutschland)
 
 ## Wettervorhersagen
 
-`dwd-mosmix`
+Zum Herunterladen und Verarbeiten der Vorhersagedaten dient das Script `dwd-mosmix`. Es kann die Daten auf viererlei Weise aufbereiten:
+* als Tabellen im HTML-Format zum Einbinden in Skins mittels `#include`
+* als Datenbank für WeeWX zur Anzeige als Graphik oder als Tabelle in selbstgeschriebenen WeeWX-Templates
+* als JSON-Datei für die Belchertown-Skin
+* als JSON-Datei zur Weiterverarbeitung mittels JavaScript im Browser oder PHP auf dem Web-Server
 
 ## Warnungen
 
