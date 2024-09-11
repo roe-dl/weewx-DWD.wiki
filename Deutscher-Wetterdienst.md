@@ -121,7 +121,7 @@ Folgende Meßgrößen sind definiert, aber nicht immer verfügbar:
 
 #### Aktuelle Werte als Zahlenwerte
 
-Die jeweils zuletzt bereitgestellten Werte stehen unter dem Tag `$current` bereit. Ist beispielsweise das konfigurierte Präfix `xyz`, dann zeigt `$current.xyzOutTemp` den letztverfügbaren Meßwert der Lufttemperatur an. Auf einzelne ältere Werte kann mit Angabe eines Zeitstempels zurückgreifen, z.B. `$current(timestamp=Zeitstempel,data_binding='cdc10_binding').xyzOutTemp`. Auch die Zusammenfassungsoperatoren können benutzt werden, etwa `year(data_binding='cdc10_binding').xyzOutTemp.max` für die Maximaltemperatur des Jahres.
+Die jeweils zuletzt bereitgestellten Werte stehen unter dem Tag `$current` bereit. Ist beispielsweise das konfigurierte Präfix `xyz`, dann zeigt `$current.xyzOutTemp` den letztverfügbaren Meßwert der Lufttemperatur an. Auf einzelne ältere Werte kann man mit Angabe eines Zeitstempels zurückgreifen, z.B. `$current(timestamp=Zeitstempel,data_binding='cdc10_binding').xyzOutTemp`. Auch die Zusammenfassungsoperatoren können benutzt werden, etwa `$year(data_binding='cdc10_binding').xyzOutTemp.max` für die Maximaltemperatur des Jahres.
 
 #### Diagramm in der Belchertown-Skin
 
