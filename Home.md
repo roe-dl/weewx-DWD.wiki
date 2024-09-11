@@ -2,9 +2,9 @@
 
 Viele Wetterdienste bieten Informationen (Karten, Vorhersagen, Warnunungen usw.) frei verfügbar an. Die Daten werden teilweise in direkt darstellbaren Formaten wie Texten und Bildern bereitgestellt, teilweise aber auch in binärer Form, die eine Decodierung und Aufbereitung beim Nutzer erfordert. 
 
-* DWD: Stationsmeßwerte, [Vorhersagen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), [Niederschlagsradar](./Niederschlagsradar), [Pollenflugvorhersage](./Pollenflugvorhersage), [Biowettervorhersage](./Biowettervorhersage)
+* DWD: Stationsmeßwerte, [Vorhersagen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), Warnungen, [Niederschlagsradar](./Niederschlagsradar), [Pollenflugvorhersage](./Pollenflugvorhersage), [Biowettervorhersage](./Biowettervorhersage)
 * ZAMG: Stationsmeßwerte
-* KNMI: [Übersicht](/Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI))
+* KNMI: [Übersicht, Textvorhersagen, Karten, Niederschlagsradar](/Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI))
 * NOAA: [Beispiel](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English))
 * MSC: Warnungen
 * Open-Meteo: [Übersicht, aktuelle Wetterwerte, Vorhersagen](/Open%E2%80%90Meteo-(English))
@@ -18,7 +18,7 @@ Erfahrungsgemäß empfiehlt es sich aus Geschwindigkeitsgründen, **nicht** auf 
 
 A lot of weather services around the world provide information (maps, forecasts, warnings etc.) for free. Some of it can be used directly as it is in a text or image format. Others need to be converted and processed by the user.
 
-* DWD: readings, [forecasts](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), [precipitation radar](./Niederschlagsradar), [pollen forecast](./Pollenflugvorhersage), [weather and health forecast](./Biowettervorhersage)
+* DWD: readings, [forecasts](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), warnings, [precipitation radar](./Niederschlagsradar), [pollen forecast](./Pollenflugvorhersage), [weather and health forecast](./Biowettervorhersage)
 * ZAMG: readings
 * KNMI: [overview, text forecasts, maps, precipitation radar](/Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI))
 * NOAA: [example](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English))
