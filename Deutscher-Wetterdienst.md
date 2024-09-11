@@ -58,6 +58,65 @@ Für jede Station muß ein Abschnitt unter `[WeatherServices][[current]]` einget
 
 [POI-Stationen in Deutschland](./POI-Stationen-in-Deutschland)
 
+[CDC-Stationen](https://opendata.dwd.de/climate_environment/CDC/help/wetter_tageswerte_Beschreibung_Stationen.txt)
+
+### Meßgrößen
+
+Die Namen der Meßgrößen entsprechen den Standardnamen, die WeeWX verwendet, jeweils mit dem Präfix laut Konfiguration. Der erste Buchstabe des Namens wird in einen Großbuchstaben verwandelt. Für die Außentemperatur `outTemp` wäre das bei einem Präfix `xyz` demzufolge `xyzOutTemp`.
+
+Wenn die Daten auch per MQTT ausgegeben werden sollen, empfiehlt es sich, im Präfix *keine* Unterstreichstriche zu verwenden,
+da diese in den MQTT-Topics zur Trennung von Meßgrößenname und Einheit genutzt werden. Das gilt ganz besonders bei Nutzung der Belchertown-Skin.
+
+Folgende Meßgrößen sind definiert, aber nicht immer verfügbar:
+* immer: 
+  * `dateTime`: Zeitstempel der Messung 
+  * `interval`: Meßinterval (1h bei POI, 10min. bei CDC)
+* Sensorgruppe `air`: 
+  * `pressure`: Stationsluftdruck QFE
+  * `barometer`: auf Meeresniveau umgerechneter Luftdruck
+    (bei POI im Datensatz enthalten, bei CDC berechnet,
+    wenn `pressure` und `outTemp` verfügbar)
+  * `barometerDWD`: nach der Formel des DWD auf Meeresniveau 
+    umgerechneter Luftdruck (nur bei CDC und nur wenn
+    `pressure`, `outTemp` und `outHumidity` verfügbar)
+  * `outTemp`: Lufttemperatur 2m über dem Boden 
+  * `extraTemp1`: Lufttemperatur 5cm über dem Boden
+  * `outHumidity`: relative Luftfeuchtigkeit
+  * `dewpoint`: Taupunkttemperatur
+* Sensorgruppe `wind`: 
+  * `windSpeed`: Windgeschwindigkeit 
+  * `windDir`: Windrichtung
+* Sensorgruppe `gust`: 
+  * `windGust`: Böengeschwindigkeit 
+  * `windGustDir`: Böenrichtung
+* Sensorgruppe `precipitation`: 
+  * `rainDur`: Niederschlagsdauer im Meßintervall 
+  * `rain`: Niederschlagsmenge im Meßintervall 
+  * `rainIndex`: Niederschlagsart
+* Sensorgruppe `solar`: 
+  * `solarRad` 
+  * `radiation`
+  * `sunshineDur`: Sonnenscheindauer im Meßintervall 
+  * `LS_10`
+* nur bei POI: 
+  * `cloudcover`: Wolkenbedeckung in Prozent
+  * `cloudbase`: Höhe der Wolkenunterkante 
+  * `visibility`: Sichtweite 
+  * `presentWeather`: codierter Wetterzustand 
+  * `snowDepth`: Schneehöhe
+  * `icon`: Symbol des Wetterzustandes (Dateiname) 
+  * `icontitle`: Beschreibung dazu
+* nur bei CDC: 
+  * `station_id`
+  * `MESS_DATUM_ENDE`
+  * `quality_level`
+* außer POI:
+  * `latitude`: geographische Breite der Station
+  * `longitude`: geographische Länge der Station
+  * `altitude`: Höhe der Station
+
+`icon`, `icontitle`, `station_id` und `MESS_DATUM_ENDE` sind Textfelder, die nur mit `.raw` benutzt werden können.
+
 ## Wettervorhersagen
 
 Zum Herunterladen und Verarbeiten der Vorhersagedaten dient das Script `dwd-mosmix`. Es kann die Daten auf viererlei Weise aufbereiten:
