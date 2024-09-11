@@ -1,12 +1,14 @@
+**English version below**
+
 Viele Wetterdienste bieten Informationen (Karten, Vorhersagen, Warnunungen usw.) frei verfügbar an. Die Daten werden teilweise in direkt darstellbaren Formaten wie Texten und Bildern bereitgestellt, teilweise aber auch in binärer Form, die eine Decodierung und Aufbereitung beim Nutzer erfordert. 
 
-* DWD: Stationsmeßwerte, Vorhersagen, [Niederschlagsradar](./Niederschlagsradar)
-* ZAMG: 
+* DWD: Stationsmeßwerte, [Vorhersagen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), [Niederschlagsradar](./Niederschlagsradar), [Pollenflugvorhersage](./Pollenflugvorhersage), [Biowettervorhersage](./https://github.com/roe-dl/weewx-DWD/wiki/Biowettervorhersage)
+* ZAMG: Stationsmeßwerte
 * KNMI: [Übersicht](/Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI))
 * NOAA: [Beispiel](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English))
-* Open-Meteo: [Übersicht](/Open%E2%80%90Meteo-(English))
-* OpenWeather: [Übersicht](/OpenWeather-(English))
-
+* MSC: Warnungen
+* Open-Meteo: [Übersicht, aktuelle Wetterwerte, Vorhersagen](/Open%E2%80%90Meteo-(English))
+* OpenWeather: [Übersicht, berechnete aktuelle Wetterwerte, Vorhersagen](/OpenWeather-(English))
 
 Der Deutsche Wetterdienst bietet ausdrücklich Informationen (Karten, Vorhersagen, Warnungen usw.) zur Einbindung in private Homepages an. Manche Informationen stehen als Dateien zum Verlinken zur Verfügung, andere werden in maschinenlesbaren Formaten zur Weiterverarbeitung durch eigene Programme des Anwenders bereitgestellt.
 
@@ -16,12 +18,13 @@ Erfahrungsgemäß empfiehlt es sich aus Geschwindigkeitsgründen, **nicht** auf 
 
 A lot of weather services around the world provide information (maps, forecasts, warnings etc.) for free. Some of it can be used directly as it is in a text or image format. Others need to be converted and processed by the user.
 
-* DWD: Stationsmeßwerte, Vorhersagen, [Niederschlagsradar](./Niederschlagsradar)
-* ZAMG: 
-* KNMI: [overview](/Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI))
+* DWD: readings, [forecasts](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), [precipitation radar](./Niederschlagsradar), [pollen forecast](.(Pollenflugvorhersage), [weather and health forecast](./https://github.com/roe-dl/weewx-DWD/wiki/Biowettervorhersage)
+* ZAMG: readings
+* KNMI: [overview, text forecasts, maps, precipitation radar](/Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI))
 * NOAA: [example](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English))
-* Open-Meteo: [overview](/Open%E2%80%90Meteo-(English))
-* OpenWeather: [overview](/OpenWeather-(English))
+* MSC: warnings
+* Open-Meteo: [overview, current weather, forecasts](/Open%E2%80%90Meteo-(English))
+* OpenWeather: [overview, current weather, forecasts](/OpenWeather-(English))
 
 
 The german weather service DWD offers several information (maps, forecasts, warnings etc.) to include in websites and home pages. Some information is available for direct display, other come in machine readable formats for post-processing by the user.
