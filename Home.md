@@ -7,7 +7,7 @@ Viele Wetterdienste bieten Informationen (Karten, Vorhersagen, Warnunungen usw.)
 * KNMI: [Übersicht, Textvorhersagen, Karten, Niederschlagsradar](/Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI))
 * NOAA: [Beispiel](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English))
 * MSC: Warnungen
-* Open-Meteo: [Übersicht, aktuelle Wetterwerte, Vorhersagen](/Open%E2%80%90Meteo-(English))
+* Open-Meteo: [Übersicht, aktuelle Wetterwerte, Vorhersagen, aggregierte Werte aller Wetterdienste](/Open%E2%80%90Meteo-(English))
 * OpenWeather: [Übersicht, berechnete aktuelle Wetterwerte, Vorhersagen](/OpenWeather-(English))
 
 Der Deutsche Wetterdienst bietet ausdrücklich Informationen (Karten, Vorhersagen, Warnungen usw.) zur Einbindung in private Homepages an. Manche Informationen stehen als Dateien zum Verlinken zur Verfügung, andere werden in maschinenlesbaren Formaten zur Weiterverarbeitung durch eigene Programme des Anwenders bereitgestellt.
@@ -23,7 +23,7 @@ A lot of weather services around the world provide information (maps, forecasts,
 * KNMI: [overview, text forecasts, maps, precipitation radar](/Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI))
 * NOAA: [example](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English))
 * MSC: warnings
-* Open-Meteo: [overview, current weather, forecasts](/Open%E2%80%90Meteo-(English))
+* Open-Meteo: [overview, current weather, forecasts, summarized data of all weather services](/Open%E2%80%90Meteo-(English))
 * OpenWeather: [overview, current weather, forecasts](/OpenWeather-(English))
 
 
