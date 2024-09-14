@@ -82,6 +82,31 @@ anderes Beispiel: Satellitenbild des Meteosat-Satelliten:
                 format = "image/png"
 ```
 
+Beispiel Warnkarte Sachsen:
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/SUBDIRECTORY
+    ...
+    [[download]]
+        ...
+        [[[Warnkarte Sachsen]]]
+            provider = DWD
+            model = wms
+            map = 11.55,50.1,3.9,1.65
+            file = "wms-sachsen.png"
+            [[[[parameters]]]]
+                layers = dwd:Warngebiete_Gemeinden,dwd:Warnungen_Gemeinden,dwd:Gewaesser,dwd:Warngebiete_Bundeslaender,dwd:BRD_Orte
+                width = 512
+                height = 338
+                format = "image/png"
+                cql_filter = WARNCELLID LIKE '814%' OR WARNCELLID LIKE '714%';WARNCELLID LIKE '814%' OR WARNCELLID LIKE '714%';INCLUDE;INCLUDE;INCLUDE
+```
+
+Das Ergebnis kann dann so aussehen:
+
+![image](https://github.com/user-attachments/assets/480b074f-6a73-424f-9c46-fcfb73b3f8b4)
+
 ## Verweise
 
 * [OpenGIS](https://www.woellsdorf-wetter.de/software/opengis.html)
