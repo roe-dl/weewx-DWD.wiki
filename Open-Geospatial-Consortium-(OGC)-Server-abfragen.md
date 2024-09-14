@@ -84,6 +84,7 @@ anderes Beispiel: Satellitenbild des Meteosat-Satelliten:
 
 ## Verweise
 
+* [OpenGIS](https://www.woellsdorf-wetter.de/software/opengis.html)
 * [DWD-OGC-Server](https://maps.dwd.de/geoserver/web/)
 * [NOAA OGC server overview](https://opengeo.ncep.noaa.gov/geoserver/www/index.html)
 * https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/einbindung_karten_geodienste.pdf?__blob=publicationFile&v=14
