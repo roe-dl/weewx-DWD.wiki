@@ -82,6 +82,10 @@ anderes Beispiel: Satellitenbild des Meteosat-Satelliten:
                 format = "image/png"
 ```
 
+Das Ergebnis kann dann so aussehen:
+
+![image](https://github.com/user-attachments/assets/ccae1fe8-54cd-476b-a35b-42e3709650fa)
+
 Beispiel Warnkarte Sachsen:
 
 ```
