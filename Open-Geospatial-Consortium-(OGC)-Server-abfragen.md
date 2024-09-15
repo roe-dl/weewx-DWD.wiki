@@ -111,11 +111,38 @@ Das Ergebnis kann dann so aussehen:
 
 ![image](https://github.com/user-attachments/assets/480b074f-6a73-424f-9c46-fcfb73b3f8b4)
 
+Beispiel EUMETSAT:
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/SUBDIRECTORY
+    ...
+    [[download]]
+        ...
+        [[[Satellitenbild von EUMETSAT]]]
+            provider = EUMETSAT
+            model = wms 1.3.0
+            map = 22.998440489999993,-53.99411011583333,53.99412,107.99722
+            file = wms-eumetsat.png
+            [[[[parameters]]]]
+                crs = EPSG:4326
+                layers = backgrounds:ne_background,msg_fes:ir108,msg_fes:h60b,backgrounds:ne_10m_coastline,backgrounds:ne_boundary_lines_land,backgrounds:graticules-light,msg_fes:rdt
+                width = 1024
+                height = 574
+                format = "image/png"
+                transparent = true
+```
+
+Das Ergebnis kann dann so aussehen:
+
+![image](https://github.com/user-attachments/assets/aa6678b2-8a10-4f61-8229-b556d6ef72c3)
+
 ## Verweise
 
 * [OpenGIS](https://www.woellsdorf-wetter.de/software/opengis.html)
 * [DWD-OGC-Server](https://maps.dwd.de/geoserver/web/)
 * [NOAA OGC server overview](https://opengeo.ncep.noaa.gov/geoserver/www/index.html)
+* [EUMETSAT](https://view.eumetsat.int/productviewer?v=default)
 * https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/einbindung_karten_geodienste.pdf?__blob=publicationFile&v=14
 * https://docs.geoserver.org/stable/en/user/services/wms/reference.html
 * https://docs.geoserver.org/stable/en/user/services/wms/get_legend_graphic/index.html
