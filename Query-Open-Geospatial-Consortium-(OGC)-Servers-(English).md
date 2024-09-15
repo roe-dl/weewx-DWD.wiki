@@ -159,6 +159,33 @@ The result looks like this:
 
 ![image](https://github.com/user-attachments/assets/1305d759-73c9-4f3b-aa1e-22ff704f12fd)
 
+### EUMETSAT
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/SUBDIRECTORY
+    ...
+    [[download]]
+        ...
+        [[[satellite picture of EUMETSAT]]]
+            provider = EUMETSAT
+            model = wms 1.3.0
+            map = 22.998440489999993,-53.99411011583333,53.99412,107.99722
+            file = wms-eumetsat.png
+            [[[[parameters]]]]
+                crs = EPSG:4326
+                layers = backgrounds:ne_background,msg_fes:ir108,msg_fes:h60b,backgrounds:ne_10m_coastline,backgrounds:ne_boundary_lines_land,backgrounds:graticules-light,msg_fes:rdt
+                width = 1024
+                height = 574
+                format = "image/png"
+                transparent = true
+```
+
+The result would look like this:
+
+![image](https://github.com/user-attachments/assets/aa6678b2-8a10-4f61-8229-b556d6ef72c3)
+
+
 
 ## Links
 
