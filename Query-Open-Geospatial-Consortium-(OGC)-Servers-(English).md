@@ -194,4 +194,4 @@ The result would look like this:
 * https://docs.geoserver.org/stable/en/user/services/wms/reference.html
 * https://docs.geoserver.org/stable/en/user/services/wms/get_legend_graphic/index.html
 * [EPSG code descriptions by spatialreference.org](https://spatialreference.org)
- 
+* [EUMETSAT user guide](https://user.eumetsat.int/resources/user-guides/eumet-view-user-guide)
