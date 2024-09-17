@@ -269,7 +269,7 @@ Der Abschnitt `[[cities]]` wird benutzt, wenn die Warnungen auf Gemeindebasis an
 
 ### Nutzung in Skins
 
-Die heruntergeladenen Texte werden im durch den Schlüssel `path` bezeichnete Verzeichnis abgelegt. Sie werden mittels `#include` eingefügt, zum Beispiel:
+Die erzeugten Warndateien werden im durch den Schlüssel `path` bezeichnete Verzeichnis abgelegt. Sie werden mittels `#include` eingefügt, zum Beispiel:
 
 ```
 #include raw "SUBDIRECTORY/warn-Dateinamenskürzel.inc"
