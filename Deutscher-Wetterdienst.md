@@ -194,7 +194,7 @@ Vorhersagegrößen:
 
 ## Text-Wettervorhersage
 
-Für den aktuellen und die drei folgenden Tage stellt der DWD eine Vorhersage auf Bundeslandbasis in Textform bereit. Die Bereitstellung erfolgt unregelmäßig mehrmals am Tag. Immer zum Ende des Archiv-Intervalls und rechtzeitig vor dem Reporterzeugungslauf wird geprüft, ob es ein Update der Vorhersagen gibt
+Für den aktuellen und die drei folgenden Tage stellt der DWD eine Vorhersage auf Bundeslandbasis in Textform bereit. Die Bereitstellung erfolgt unregelmäßig mehrmals am Tag. Immer zum Ende des Archiv-Intervalls und rechtzeitig vor dem Reporterzeugungslauf wird geprüft, ob es ein Update der Vorhersagen gibt.
 
 ### Konfiguration
 
@@ -215,7 +215,7 @@ Für den aktuellen und die drei folgenden Tage stellt der DWD eine Vorhersage au
 
 Die hier gültigen Kennungen der Bundesländer sind im Wiki-Artikel [Abkürzungen der Bundesländer beim Deutschen Wetterdienst](https://github.com/roe-dl/weewx-DWD/wiki/Abk%C3%BCrzungen-der-Bundesl%C3%A4nder-beim-Deutschen-Wetterdienst) in Spalte VHDL zu finden. 
 
-Mit der Option insert_lf_after_summary = true kann ein Zeilenwechsel nach der fettgedruckten Überschrift eingefügt werden.
+Mit der Option `insert_lf_after_summary = true` kann ein Zeilenwechsel nach der fettgedruckten Überschrift eingefügt werden.
 
 Änderungen an der `weewx.conf` sind erst nach einem Neustart von WeeWX wirksam.
 
