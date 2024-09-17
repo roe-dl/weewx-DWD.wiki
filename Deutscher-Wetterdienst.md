@@ -233,6 +233,16 @@ Die heruntergeladenen Texte werden im durch den Schlüssel `path` bezeichnete Ve
 
 Warnmeldungen des Deutschen Wetterdienstes werden mit Hilfe des Scriptes `dwd-cap-warnings` bezogen. Dieses Script muß dazu turnusmäßig aufgerufen werden, etwa durch Eintrag in `/etc/crontab` oder in eine unter `/etc/cron.hourly` gespeicherte Datei.
 
+### Warnsymbole
+
+Der Deutsche Wetterdienst stellt Warnsymbole zum Herunterladen bereit:
+
+[Warnicons](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/icons/warnicons_nach_stufen_50x50_zip.zip?__blob=publicationFile&v=2)
+
+Diese Symbole müssen auf dem eigenen Webserver abgelegt werden. Die nachfolgenden Beispiele gehen davon aus, daß sie in das Verzeichnis `dwd/warn_icons_50x50` gespeichert wurden. Das Verzeichnis kann natürlich auch anders benannt werden.
+
+Die Zusammenstellung auf dem Server des Deutschen Wetterdienstes ist nicht ganz vollständig. Fehlende Dateien können bei Bedarf einzeln unter `https://www.woellsdorf-wetter.de/dwd/warn_icons_50x50/` unter Anfügung des jeweiligen Dateinamens heruntergeladen werden.
+
 ### Konfiguration
 
 ```
