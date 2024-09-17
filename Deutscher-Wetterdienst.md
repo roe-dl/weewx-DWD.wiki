@@ -267,6 +267,18 @@ Der Abschnitt `[[counties]]` wird benutzt, wenn die Warnungen auf Landkreisbasis
 
 Der Abschnitt `[[cities]]` wird benutzt, wenn die Warnungen auf Gemeindebasis angezeigt werden sollen. Darunter sind die [Namen der Gemeinden nach den Regeln des Deutschen Wetterdienstes](https://www.dwd.de/DE/leistungen/opendata/help/warnungen/cap_warncellids_csv.html) aufzuführen. Jede Gemeinde kommt in eine eigene Zeile. Dahinter ist ein Gleichheitszeichen und ein Dateinamenskürzel zu setzen. Die Warnungen für alle Gemeinden, denen dasselbe Dateinamenskürzel zugeordnet ist, werden in derselben Datei zusammengefaßt. Die Dateien heißen `warn-Dateinamenskürzel.inc` und `warn-Dateinamenskürzel.json`.
 
+### Aufruf
+
+Der Aufruf muß in `/etc/crontab` oder in eine unter `/etc/cron.hourly/` liegende Datei eingetragen werden. Er sieht ungefähr so aus:
+
+```shell
+/usr/local/bin/dwd-cap-warnings --weewx --resolution=city >/var/log/dwd-cap-warnings.log 2>&1
+```
+
+Wurde WeeWX mittels `pip` installiert, ist die Option `--wewex` durch `--config=Pfad/der/weewx.conf` zu ersetzen.
+
+Sollen die Warnungen auf Landkreisbasis angezeigt werden, ist als Auflösung `--resolution=county` anzugeben.
+
 ### Nutzung in Skins
 
 Die erzeugten Warndateien werden im durch den Schlüssel `path` bezeichnete Verzeichnis abgelegt. Sie werden mittels `#include` eingefügt, zum Beispiel:
