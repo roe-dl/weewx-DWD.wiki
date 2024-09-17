@@ -286,3 +286,20 @@ Die erzeugten Warndateien werden im durch den Schlüssel `path` bezeichnete Verz
 ```
 #include raw "SUBDIRECTORY/warn-Dateinamenskürzel.inc"
 ```
+
+## Copyright/Urheberrechtsangaben/Nutzungsbedingungen
+
+Bitte beachten Sie die Nutzungsbedingungen des Herausgebers, hier des Deutschen Wetterdienstes. 
+
+## Verweise
+
+* [Deutscher Wetterdienst](https://www.dwd.de)
+* [Deutscher Wetterdienst - Informationen für Hobbymeteorologen](https://www.dwd.de/DE/fachnutzer/hobbymet/hobbymet_node.html)
+* [Deutscher Wetterdienst - Open Data](https://opendata.dwd.de)
+* [Deutscher Wetterdienst - GeoServer](https://maps.dwd.de/)
+* [POI-Stationen in Deutschland](./POI-Stationen-in-Deutschland)
+* [CDC-Stationen](https://opendata.dwd.de/climate_environment/CDC/help/wetter_tageswerte_Beschreibung_Stationen.txt)
+* [Abkürzungen der Bundesländer beim Deutschen Wetterdienst](./Abk%C3%BCrzungen-der-Bundesl%C3%A4nder-beim-Deutschen-Wetterdienst)
+* [Namen der Landkreise in der Schreibweise des Deutschen Wetterdienstes](./Namen-der-Landkreise-in-der-Schreibweise-des-Deutschen-Wetterdienstes)
+* [WarncellIds](https://www.dwd.de/DE/leistungen/opendata/help/warnungen/cap_warncellids_csv.html)
+* [Warnicons](https://www.dwd.de/DE/wetter/warnungen_aktuell/objekt_einbindung/icons/warnicons_nach_stufen_50x50_zip.zip?__blob=publicationFile&v=2)
