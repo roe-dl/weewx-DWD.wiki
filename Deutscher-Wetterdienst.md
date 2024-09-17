@@ -10,6 +10,7 @@ Mit dieser WeeWX-Erweiterung können die verschiedensten Daten vom Deutschen Wet
 
 * [Aktuelle Meßwerte von DWD-Wetterstationen als Werte in WeeWX](#aktuelle-meßwerte-von-dwd-wetterstationen-als-werte-in-weewx)
 * [Wettervorhersage als HTML-Tabelle, JSON-Datei oder Datenbank für WeeWX](#wettervorhersagen)
+* [Wettervorhersage als Text](#Text-Wettervorhersage)
 * [Pollenflugvorhersage](./Pollenflugvorhersage)
 * [Biowettervorhersage](./Biowettervorhersage)
 * [Niederschlagsradar](./Niederschlagsradar)
@@ -190,6 +191,43 @@ Vorhersagegrößen:
 * `rain`: Regenmenge
 * `rainDur`: Regendauer innerhalb der letzten Stunde
 * `sunshineDur`: Sonnenscheindauer innerhalb der letzten Stunde
+
+## Text-Wettervorhersage
+
+Für den aktuellen und die drei folgenden Tage stellt der DWD eine Vorhersage auf Bundeslandbasis in Textform bereit. Die Bereitstellung erfolgt unregelmäßig mehrmals am Tag. Immer zum Ende des Archiv-Intervalls und rechtzeitig vor dem Reporterzeugungslauf wird geprüft, ob es ein Update der Vorhersagen gibt
+
+### Konfiguration
+
+```
+[WeatherServices]
+    # Verzeichnis, in das die Dateien gespeichert werden sollen
+    path='/etc/weewx/skins/SKINNAME/SUBDIRECTORY'
+    ...
+    [[forecast]]
+        ...
+        [[[Bundesland]]]
+            # Text-Vorhersage für Sachsen
+            provider = DWD
+            model = text
+            area = Bundeslandkennung
+            insert_lf_after_summary = false # optional
+```
+
+Die hier gültigen Kennungen der Bundesländer sind im Wiki-Artikel [Abkürzungen der Bundesländer beim Deutschen Wetterdienst](https://github.com/roe-dl/weewx-DWD/wiki/Abk%C3%BCrzungen-der-Bundesl%C3%A4nder-beim-Deutschen-Wetterdienst) in Spalte VHDL zu finden. 
+
+Mit der Option insert_lf_after_summary = true kann ein Zeilenwechsel nach der fettgedruckten Überschrift eingefügt werden.
+
+Änderungen an der `weewx.conf` sind erst nach einem Neustart von WeeWX wirksam.
+
+### Nutzung in Skins
+
+Die heruntergeladenen Texte werden im durch den Schlüssel `path` bezeichnete Verzeichnis abgelegt. Sie werden mittels `#include` eingefügt, zum Beispiel:
+
+```
+#include raw "SUBDIRECTORY/VHDL50_Bundeslandkennung_LATEST.html"
+```
+
+"Bundeslandkennung" ist durch die entsprechende Kennung aus der Konfiguration zu ersetzen. Anstelle der `50` kann auch `51`, `52`, `53` und `54` stehen.
 
 ## Warnungen
 
