@@ -231,4 +231,28 @@ Die heruntergeladenen Texte werden im durch den Schlüssel `path` bezeichnete Ve
 
 ## Warnungen
 
-`dwd-cap-warnings`
+Warnmeldungen des Deutschen Wetterdienstes werden mit Hilfe des Scriptes `dwd-cap-warnings` bezogen. Dieses Script muß dazu turnusmäßig aufgerufen werden, etwa durch Eintrag in `/etc/crontab` oder in eine unter `/etc/cron.hourly` gespeicherte Datei.
+
+### Konfiguration
+
+```
+[WeatherServices]
+    # Verzeichnis, in das die Dateien gespeichert werden sollen
+    path='/etc/weewx/skins/SKINNAME/SUBDIRECTORY'
+    ...
+    [warning]
+        dwd_icons = '../dwd/warn_icons_50x50'
+        ...
+        [[counties]]
+            provider = DWD
+            ...
+        [[cities]]
+            provider = DWD
+            ...
+```
+
+Der Schlüssel `dwd_icons` beschreibt den Pfad, wo die Warnsymbole *auf dem Webserver*  gespeichert sind. Der Wert darf nicht mit einem Schrägstrich beginnen. Er beginnt mit zwei Punkten, wenn sich die Webseite, in die die Warnung eingefügt wird, in einem Unterverzeichnis des Webservers befindet. Befindet sich die Webseite dagegen direkt im Hauptverzeichnis des Webservers, dann beginnt der Wert direkt mit dem Unterverzeichnisnamen, hier etwa `dwd/warn_icons_50x50`.
+
+Der Abschnitt `[[counties]]` wird benutzt, wenn die Warnungen auf Landkreisbasis angezeigt werden sollen. Darunter sind die Namen der Landkreise nach den Regeln des Deutschen Wetterdienstes aufzuführen. Jeder Landkreis kommt in eine eigene Zeile. Dahinter ist ein Gleicheitszeichen und ein Dateinamenskürzel zu setzen. Die Warnungen für alle Landkreise, denen dasselbe Dateinamenskürzel zugeordnet ist, werden in derselben Datei zusammengefaßt. Die Dateien heißen `warn-Dateinamenskürzel.inc` und `warn-Dateinamenskürzel.json`.
+
+Der Abschnitt `[[cities]]` wird benutzt, wenn die Warnungen auf Gemeindebasis angezeigt werden sollen. Darunter sind die Namen der Gemeinden nach den Regeln des Deutschen Wetterdienstes aufzuführen. Jede Gemeinde kommt in eine eigene Zeile. Dahinter ist ein Gleichheitszeichen und ein Dateinamenskürzel zu setzen. Die Warnungen für alle Gemeinden, denen dasselbe Dateinamenskürzel zugeordnet ist, werden in derselben Datei zusammengefaßt. Die Dateien heißen `warn-Dateinamenskürzel.inc` und `warn-Dateinamenskürzel.json`.
