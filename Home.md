@@ -9,8 +9,8 @@ Wetterservice | Wiki-Seite | erhältliche Informationen
 DWD | [Übersicht](./Deutscher-Wetterdienst) | Stationsmeßwerte, [Vorhersagen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), Warnungen, [Niederschlagsradar](./Niederschlagsradar), [Pollenflugvorhersage](./Pollenflugvorhersage), [Biowettervorhersage](./Biowettervorhersage), [Warnstatuskarten](./Warnstatuskarten)
 ZAMG | [Stationsmeßwerte](./Zentralanstalt-für-Meteorologie-und-Geodynamik-(ZAMG)---GeoSphere-Austria) | Stationsmeßwerte
 KNMI | [Übersicht](/Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI)) | Textvorhersagen, Karten, Niederschlagsradar
-NOAA |  | [Karten](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)) 
-MSC |  | [Warnungen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#msc-warnings)
+NOAA |  | [Karten](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)), (Vorhersagen über Open-Meteo)
+MSC |  | [Warnungen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#msc-warnings), (Vorhersagen über Open-Meteo)
 Open-Meteo | [Übersicht](/Open%E2%80%90Meteo-(English)) | aktuelle Wetterwerte, Vorhersagen, aggregierte Werte aller Wetterdienste
 OpenWeather | [Übersicht](/OpenWeather-(English)) | berechnete aktuelle Wetterwerte, Vorhersagen
 EUMETSAT | | [Satellitenbilder](./Open-Geospatial-Consortium-(OGC)-Server-abfragen)
@@ -26,8 +26,8 @@ Weather Service | Wiki Page | Available Data
 DWD | [overview](./Deutscher-Wetterdienst) | readings, [forecasts](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), warnings, [precipitation radar](./Niederschlagsradar), [pollen forecast](./Pollenflugvorhersage), [weather and health forecast](./Biowettervorhersage), [warning maps](./Warnstatuskarten)
 ZAMG | [readings](./Zentralanstalt-für-Meteorologie-und-Geodynamik-(ZAMG)---GeoSphere-Austria) | station readings
 KNMI | [overview](/Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI)) | text forecasts, maps, precipitation radar
-NOAA |  | [maps](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)) 
-MSC |  | [warnings](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#msc-warnings)
+NOAA |  | [maps](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)), (forecast via Open-Meteo)
+MSC |  | [warnings](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#msc-warnings), (forecast via Open-Meteo)
 Open-Meteo | [overview](/Open%E2%80%90Meteo-(English)) | current weather, forecasts, summarized data of all weather services
 OpenWeather | [overview](/OpenWeather-(English)) | current weather, forecasts
 EUMETSAT | | [satellite pictures](./Query-Open-Geospatial-Consortium-(OGC)-Servers-(English))
