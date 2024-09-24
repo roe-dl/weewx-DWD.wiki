@@ -10,7 +10,7 @@ Völlig unabhängig von einzelnen Wetterdiensten können mittels [`$presentweath
 
 Viele Wetterdienste bieten Informationen (Karten, Vorhersagen, Warnunungen usw.) frei verfügbar an. Die Daten werden teilweise in direkt darstellbaren Formaten wie Texten und Bildern bereitgestellt, teilweise aber auch in binärer Form, die eine Decodierung und Aufbereitung beim Nutzer erfordert. 
 
-Wetterservice | Wiki-Seite | erhältliche Informationen
+Wetterdienst | Wiki-Seite | erhältliche Informationen
 --------------|------------|---------------------------
 DWD | [Übersicht](./Deutscher-Wetterdienst) | Stationsmeßwerte, [Vorhersagen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), Warnungen, [Niederschlagsradar](./Niederschlagsradar), [Pollenflugvorhersage](./Pollenflugvorhersage), [Biowettervorhersage](./Biowettervorhersage), [Warnstatuskarten](./Warnstatuskarten)
 ZAMG | [Stationsmeßwerte](./Zentralanstalt-für-Meteorologie-und-Geodynamik-(ZAMG)---GeoSphere-Austria) | Stationsmeßwerte
