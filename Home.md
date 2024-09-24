@@ -1,6 +1,12 @@
-**English version below**
+[**English version below**](#english)
+
+## Deutsch
+
+### Wettersymbole darstellen
 
 Völlig unabhängig von einzelnen Wetterdiensten können mittels [`$presentweather`](./$presentweather()) Wettersymbole dargestellt werden. Symbolsätze mehrerer Anbieter werden unterstützt.
+
+### Daten von Wetterdiensten abholen und aufbereiten
 
 Viele Wetterdienste bieten Informationen (Karten, Vorhersagen, Warnunungen usw.) frei verfügbar an. Die Daten werden teilweise in direkt darstellbaren Formaten wie Texten und Bildern bereitgestellt, teilweise aber auch in binärer Form, die eine Decodierung und Aufbereitung beim Nutzer erfordert. 
 
@@ -17,7 +23,13 @@ EUMETSAT | | [Satellitenbilder](./Open-Geospatial-Consortium-(OGC)-Server-abfrag
 
 ---
 
+## English
+
+### Display weather symbols
+
 Independent of certain weather services you can display weather icons and symbols in skins by using the searchlist extension [`$presentweather`](./$presentweather()-(English)), provided by this WeeWX extension.
+
+### Download and process data from weather services
 
 A lot of weather services around the world provide information (maps, forecasts, warnings etc.) for free. Some of it can be used directly as it is in a text or image format. Others need to be converted and processed by the user.
 
