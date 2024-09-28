@@ -185,7 +185,37 @@ The result would look like this:
 
 ![image](https://github.com/user-attachments/assets/aa6678b2-8a10-4f61-8229-b556d6ef72c3)
 
+### Finnish Meteorological Institute (FMI)
 
+[The Finnish Meteorological Institute's open data](https://en.ilmatieteenlaitos.fi/open-data)
+
+[List of available layers](https://openwms.fmi.fi/geoserver/wms?request=GetCapabilities)
+
+Example configuration:
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/SUBDIRECTORY
+    ...
+    [[download]]
+        ...
+        [[[korpo_etop_20]]]
+            # 20 dBZ echo top from Korpo radar
+            provider = FMI
+            model = wms
+            map = 16.487,57.657,9.711,4.821
+            file = finland.png
+            [[[[parameters]]]]
+                crs = EPSG:4326
+                layers = Basemaps:naturalearthgray,Radar:korpo_etop_20
+                width = 512
+                height = 512
+                format = image/png
+```
+
+The result would look like this:
+
+![image](https://github.com/user-attachments/assets/9434a232-a9b3-4566-8ca0-bf3498d23e04)
 
 ## Links
 
