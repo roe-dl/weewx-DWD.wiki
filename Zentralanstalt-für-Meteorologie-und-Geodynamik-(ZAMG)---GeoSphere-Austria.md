@@ -68,3 +68,5 @@ Folgende Meßgrößen sind definiert, aber nicht immer verfügbar:
 Frei verfügbare Vorhersagen des österreichischen Wetterdienstes habe ich nicht gefunden. Aber der Deutsche Wetterdienst stellt auch für einige österreichische Orte Vorhersagen bereit.
 
 [MOSMIX-Stationen in Österreich](./MOSMIX-Stationen-in-Österreich)
+
+Außerdem kann man über [Open-Meteo](./Open%E2%80%90Meteo-(English)) Wettervorhersagen von verschiedenen Wetterdiensten für jeden Ort in Österreich beziehen.
