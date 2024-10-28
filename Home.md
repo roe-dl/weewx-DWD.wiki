@@ -21,7 +21,7 @@ MSC |  | [Warnungen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#msc-
 Open-Meteo | [Übersicht](/Open%E2%80%90Meteo-(English)) | aktuelle Wetterwerte, Vorhersagen, aggregierte Werte aller Wetterdienste
 OpenWeather | [Übersicht](/OpenWeather-(English)) | berechnete aktuelle Wetterwerte, Vorhersagen
 EUMETSAT | | [Satellitenbilder](./Open-Geospatial-Consortium-(OGC)-Server-abfragen)
-andere | [Übersich](./General-Download-Interface-(English)) | jede Datei, die über ein API zugänglich ist
+andere | [Übersicht](./General-Download-Interface-(English)) | jede Datei, die über ein API zugänglich ist
 
 ---
 
