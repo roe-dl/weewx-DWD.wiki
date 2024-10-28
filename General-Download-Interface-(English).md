@@ -39,6 +39,7 @@ The setup is located in section `[WeatherServices]`, sub-section `[download]`. T
 
 The following keys can be used:
 * `url`: complete URL to retrieve data from (mandatory)
+* `file`: name of the file on disk
 * `from_encoding`: in case of text data, the encoding the data is provided in (optional, default iso8859-1)
 * `to_encoding`: in case of text data, the encoding the data are to be converted to (optional, default `html_entities`)
 * `auth_method`: authentication method, if any, optional, values `basic` or `digest`
@@ -64,4 +65,13 @@ Image files:
 ```
 <img src="$relative_url/SUBDIRECTORY/filename.ext" ... />
 ```
+
+## Special interfaces
+
+There are special configuration options for several protocols and providers. You can use them for easier configuration.
+
+* [Query Open Geospatial Consortium (OGC) Servers](./Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)) (especially maps)
+* [Open-Meteo](./Open%E2%80%90Meteo-(English)) (forecasts from several providers)
+* [OpenWeather](./OpenWeather-(English)) (actual calculated weather values and forecasts)
+* [precipitation radar](./Niederschlagsradar) (precipitation radar of Germany, Luxembourg, and western Austria)
 
