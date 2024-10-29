@@ -30,7 +30,7 @@ This would retrieve current weather data for the official weather station neares
 
 The prefix is set to `xyz` in this example. This means, if you want to display the temperature you would write `$current.xyzOutTemp` in the skin template.
 
-Observation types (replace `prefix` by the prefix you set in configuration):
+Observation types (replace `prefix` with the prefix you set in configuration):
 
 * `prefixDateTime`: issuing timestamp
 * `prefixPressure`: ground level pressure
@@ -48,15 +48,15 @@ Observation types (replace `prefix` by the prefix you set in configuration):
 * `prefixWindGust`: wind gust speed
 * `prefixCloudcover`: cloud cover (percent)
 * `prefixIcon`: file name of the weather condition icon
-* `prefixIcontitle`: current weather condition as text in the specified language
+* `prefixIcontitle`: current weather condition as text in English
 * `prefixLongitude`: longitude of the station
 * `prefixLatitude`: latitude of the station
 * `prefixAltitude`: altitude of the station
-* `prefixPlace`: name of the station
-* `prefixSunrise`: sunrise time at the specified location
-* `prefixSunset`: sunset time at the specified location
-* `aerisCodedWeatherPrimary`: coded weather (string, use with `.raw`)
-* `aerisCodedWeather`: coded weather (string, use with `.raw`)
+* `prefixPlace`: name of the station (string, use with `.raw`)
+* `prefixSunrise`: sunrise time at the specified station
+* `prefixSunset`: sunset time at the specified station
+* `prefixAerisCodedWeatherPrimary`: coded weather (string, use with `.raw`)
+* `prefixAerisCodedWeather`: coded weather (string, use with `.raw`)
 
 ## Retrieving a list of active tropical cyclones
 
