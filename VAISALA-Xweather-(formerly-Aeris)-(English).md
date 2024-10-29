@@ -82,6 +82,30 @@ This save the data to the file `/etc/weewx/skin/SKINNAME/DIRECTORY/tropicalcyclo
 
 You can use the general download interface to retrieve any data provided by the Xweather API. The configuration is similar to that for the tropical cyclones file above.
 
+## Radar picture
+
+(example from Xweather documentation; not tested because my account is not sufficient for that)
+
+### Configuration
+
+```
+[WeatherServices]
+    path = "/etc/weewx/skin/SKINNAME/DIRECTORY"
+    ...
+    [[download]]
+        ...
+        [[[Xweather-Radar]]]
+            provider = Xweather
+            url = https://maps.api.xweather.com/{client_id}_{client_secret}/flat,radar,admin/500x300/minneapolis,mn,5/current.png"
+            file = "us_radar.png"
+```
+
+### Usage in skins
+
+```
+<img src="$relative_url/DIRECTORY/us_radar.png" ... />
+```
+
 ## Links
 
 * [VAISALA Xweather](https://www.xweather.com)
