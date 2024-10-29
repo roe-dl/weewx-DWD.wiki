@@ -42,7 +42,7 @@ DWD | [overview](./Deutscher-Wetterdienst) | readings, [forecasts](https://githu
 ZAMG | [readings](./Zentralanstalt-für-Meteorologie-und-Geodynamik-(ZAMG)---GeoSphere-Austria) | station readings
 KNMI | [overview](./Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI)) | text forecasts, maps, precipitation radar
 FMI | | [radar maps, traffic state, etc.](./Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)#finnish-meteorological-institute-fmi)
-NOAA |  | [maps](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)), (forecast via Open-Meteo)
+NOAA |  | [maps](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)), (forecast via Open-Meteo or [weewx-nws by John A Kline](https://github.com/chaunceygardiner/weewx-nws))
 MSC |  | [warnings](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#msc-warnings), (forecast via Open-Meteo)
 Open-Meteo | [overview](./Open%E2%80%90Meteo-(English)) | current weather, forecasts, summarized data of all weather services
 OpenWeather | [overview](./OpenWeather-(English)) | current weather, forecasts
