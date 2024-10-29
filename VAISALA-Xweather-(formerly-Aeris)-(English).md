@@ -1,0 +1,60 @@
+## What is Xweather?
+
+Xweather (formerly Aeris) is a weather service provided by the finnish company VAISALA.
+
+## Using Xweather API with WeeWX
+
+weewx-DWD supports the API of Xweather.
+
+## Retrieving current observations of the nearest station
+
+### Configuration
+
+```
+[WeatherServices]
+    path = "/etc/weewx/skin/SKINNAME/DIRECTORY"
+    [[current]]
+        ...
+        [[[Xweather]]]
+            prefix = xyz
+            provider = Xweather
+            latitude = replace_me
+            longitude = replace_me
+            api_id = replace_me
+            api_secret = replace_me
+```
+
+This would retrieve current weather data for the official weather station nearest to the location specified by `latitude` and `longitude` keys. `api_id` (client id) and `api_secret` (client secret) are mandatory.
+
+### Usage in skins
+
+The prefix is set to `xyz` in this example. This means, if you want to display the temperature you would write `$current.xyzOutTemp` in the skin template.
+
+## Retrieving a list of active tropical cyclones
+
+### Configuration
+
+```
+[WeatherServices]
+    path = "/etc/weewx/skin/SKINNAME/DIRECTORY"
+    ...
+    [[download]]
+        ...
+        [[[Tropicalcyclones]]]
+            provider = Xweather
+            url = "https://data.api.xweather.com/tropicalcyclones?client_id=replace_me&client_secret=replace_me"
+            file = tropicalcyclones.json
+```
+
+### Usage in skins
+
+This save the data to the file `/etc/weewx/skin/SKINNAME/DIRECTORY/tropicalcyclones.json` in JSON format. It requires further processing, for example by JavaScript.
+
+## Other data available through the Xweather API
+
+You can use the general download interface to retrieve any data provided by the Xweather API. The configuration is similar to that for the tropical cyclones file above.
+
+## Links
+
+* [VAISALA Xweather](https://www.xweather.com)
+* [PWSWEATHER](https://www.pwsweather.com)
