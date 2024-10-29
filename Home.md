@@ -21,6 +21,7 @@ MSC |  | [Warnungen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#msc-
 Open-Meteo | [Übersicht](/Open%E2%80%90Meteo-(English)) | aktuelle Wetterwerte, Vorhersagen, aggregierte Werte aller Wetterdienste
 OpenWeather | [Übersicht](/OpenWeather-(English)) | berechnete aktuelle Wetterwerte, Vorhersagen
 EUMETSAT | | [Satellitenbilder](./Open-Geospatial-Consortium-(OGC)-Server-abfragen)
+VAISALA Xweather | [overview](./VAISALA-Xweather-(formerly-Aeris)-(English)) | current weather, lightning, tropical cyclones list etc.
 andere | [Übersicht](./General-Download-Interface-(English)) | jede Datei, die über ein API zugänglich ist
 
 ---
@@ -46,6 +47,7 @@ MSC |  | [warnings](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#msc-w
 Open-Meteo | [overview](./Open%E2%80%90Meteo-(English)) | current weather, forecasts, summarized data of all weather services
 OpenWeather | [overview](./OpenWeather-(English)) | current weather, forecasts
 EUMETSAT | | [satellite pictures](./Query-Open-Geospatial-Consortium-(OGC)-Servers-(English))
+VAISALA Xweather | [overview](./VAISALA-Xweather-(formerly-Aeris)-(English)) | current weather, lightning, tropical cyclones list etc.
 other | [overview](./General-Download-Interface-(English)) | every file available by an API
 
 The german weather service DWD offers several information (maps, forecasts, warnings etc.) to include in websites and home pages. Some information is available for direct display, other come in machine readable formats for post-processing by the user.
