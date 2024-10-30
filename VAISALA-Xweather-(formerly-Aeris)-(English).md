@@ -58,6 +58,54 @@ Observation types (replace `prefix` with the prefix you set in configuration):
 * `prefixAerisCodedWeatherPrimary`: coded weather (string, use with `.raw`)
 * `prefixAerisCodedWeather`: coded weather (string, use with `.raw`)
 
+### Configuration examples
+
+observations of the nearest official weather station to the location of your station as defined in the `[Station]` section of `weewx.conf`:
+
+```
+        [[[Near-My-Station]]]
+            prefix = next
+            provider = Xweather
+            station = here
+            api_id = replace_me
+            api_secret = replace_me
+```
+
+observations of the nearest official weather station to 50.4283N 12.9536E (mount Fichtelberg):
+
+```
+        [[[Near-Fichtelberg]]]
+            prefix = fichtelberg
+            provider = Xweather
+            latitude = 50.4283
+            longitude = 12.9536
+            api_id = replace_me
+            api_secret = replace_me
+```
+
+observations of the nearest official weather station to the current location of a mobile station:
+
+```
+        [[[Near-Where-I-am]]]
+            prefix = next
+            provider = Xweather
+            station = mobile
+            api_id = replace_me
+            api_secret = replace_me
+```
+
+observations of the airport weather station of the Dresden airport:
+
+```
+        [[[Dresden-Airport]]]
+            prefix = drs
+            provider = Xweather
+            model = observations
+            station = EDDC
+            api_id = replace_me
+            api_secret = replace_me
+```
+
 ## Retrieving a list of active tropical cyclones
 
 ### Configuration
