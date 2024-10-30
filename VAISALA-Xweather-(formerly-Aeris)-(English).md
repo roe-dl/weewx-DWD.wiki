@@ -30,7 +30,7 @@ This would retrieve current weather data for the official weather station neares
 
 * `prefix`: prefix for the observation type names
 * `provider`: here `Xweather`
-* `model`: endpoint and action to use, optional, default `observations/closest`. Set it to `observations` if you use the `station` key.
+* `model`: endpoint and action to use, optional, default `observations/closest`. Set it to `observations` if you use the `station` key with a real ID, not one of the special values.
 * `station`: station ID, if any, optional, default the section name, special values:
   * `here`, `thisstation`: refers to the location of the weather station as defined in section `[Station]` of `weewx.conf`
   * `mobile`: mobile station, the actual location is defined by the `$current.latitude` and `$current.longitude` readings
