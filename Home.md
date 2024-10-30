@@ -18,10 +18,10 @@ KNMI | [Übersicht](./Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI)) | T
 FMI | | [Radarbilder, Straßenverkehrszustand u.a.](./Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)#finnish-meteorological-institute-fmi)
 NOAA |  | [Karten](Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)), (Vorhersagen über Open-Meteo)
 MSC |  | [Warnungen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#msc-warnings), (Vorhersagen über Open-Meteo)
-Open-Meteo | [Übersicht](/Open%E2%80%90Meteo-(English)) | aktuelle Wetterwerte, Vorhersagen, aggregierte Werte aller Wetterdienste
-OpenWeather | [Übersicht](/OpenWeather-(English)) | berechnete aktuelle Wetterwerte, Vorhersagen
+Open-Meteo | [Übersicht](./Open%E2%80%90Meteo-(English)) | aktuelle Wetterwerte, Vorhersagen, aggregierte Werte aller Wetterdienste
+OpenWeather | [Übersicht](./OpenWeather-(English)) | berechnete aktuelle Wetterwerte, Vorhersagen
 EUMETSAT | | [Satellitenbilder](./Open-Geospatial-Consortium-(OGC)-Server-abfragen)
-VAISALA Xweather | [overview](./VAISALA-Xweather-(formerly-Aeris)-(English)) | current weather, lightning, tropical cyclones list etc.
+VAISALA Xweather | [Übersicht](./VAISALA-Xweather-(formerly-Aeris)-(English)) | aktuelles Wetter, Blitze, Liste der tropischen Wirbelstürme etc.
 andere | [Übersicht](./General-Download-Interface-(English)) | jede Datei, die über ein API zugänglich ist
 
 ---
