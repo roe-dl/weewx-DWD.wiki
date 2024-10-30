@@ -1,6 +1,6 @@
 ## What is Xweather?
 
-Xweather (formerly Aeris) is a weather service provided by the finnish company VAISALA.
+Xweather (formerly Aeris) is a weather service provided by the finnish company VAISALA. If you upload the readings of your weather station to PWSweather, you can get limited access to Xweather for free by the PWS contributor subscription. 
 
 ## Using Xweather API with WeeWX
 
@@ -174,3 +174,6 @@ You can use the general download interface to retrieve any data provided by the 
 
 * [VAISALA Xweather](https://www.xweather.com)
 * [PWSWEATHER](https://www.pwsweather.com)
+* [Xweather PWS contributor subscription](https://signup.xweather.com/pws-contributor)
+* [WeeWX PWSweather uploader](https://weewx.com/docs/latest/reference/weewx-options/stdrestful/#pwsweather)
+* [WeeWX](https://weewx.com)
