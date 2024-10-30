@@ -18,6 +18,8 @@ weewx-DWD supports the API of Xweather.
         [[[Xweather]]]
             prefix = xyz
             provider = Xweather
+            model = observations/closest
+            station = replace_me
             latitude = replace_me
             longitude = replace_me
             api_id = replace_me
@@ -25,6 +27,20 @@ weewx-DWD supports the API of Xweather.
 ```
 
 This would retrieve current weather data for the official weather station nearest to the location specified by `latitude` and `longitude` keys. `api_id` (client id) and `api_secret` (client secret) are mandatory.
+
+* `prefix`: prefix for the observation type names
+* `provider`: here `Xweather`
+* `model`: endpoint and action to use, optional, default `observations/closest`. Set it to `observations` if you use the `station` key.
+* `station`: station ID, if any, optional, default the section name, special values:
+  * `here`, `thisstation`: refers to the location of the weather station as defined in section `[Station]` of `weewx.conf`
+  * `mobile`: mobile station, the actual location is defined by the `$current.latitude` and `$current.longitude` readings
+  * `none`: no station
+* `latitude`: latitude, optional
+* `longitude`: longitude, optional
+* `api_id`: client ID, mandatory
+* `api_secrect`: client secret, mandatory
+
+Normally you will use either `station` or a `latitude`/`longitude` pair.
 
 ### Usage in skins
 
