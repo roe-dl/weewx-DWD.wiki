@@ -140,7 +140,43 @@ observations of the airport weather station of the Dresden airport:
 
 ### Usage in skins
 
-This save the data to the file `/etc/weewx/skin/SKINNAME/DIRECTORY/tropicalcyclones.json` in JSON format. It requires further processing, for example by JavaScript.
+This save the data to the file `/etc/weewx/skin/SKINNAME/DIRECTORY/tropicalcyclones.json` in JSON format. It requires further processing, for example by JavaScript or in a CheetahGenerator template. 
+
+Here is an example that generates a table of the active cyclones in a CheetahGenerator template:
+
+```
+#from weewx.units import ValueHelper,ValueTuple
+#import json
+#set $file= open('/etc/weewx/skin/SKINNAME/DIRECTORY/tropicalcyclones.json','rt')
+#set $cyclones=json.load($file)
+$file.close()
+#if $cyclones['success']
+<table>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Start time</th>
+<th>Max. category</th>
+<th>Max. wind speed</th>
+<th>Min. pressure</th>
+</tr>
+#for $cyclone in $cyclones['response']
+<tr>
+<td>$cyclone['id']</td>
+<td>$cyclone['profile']['name']</td>
+<td>$ValueHelper(ValueTuple($cyclone['profile']['lifespan']['startTimestamp'],'unix_epoch','group_time'),formatter=$station.formatter)</td>
+<td>$cyclone['profile']['maxStormCat']</td>
+<td>$ValueHelper(ValueTuple($cyclone['profile']['windSpeed']['maxKPH'],'km_per_hour','group_speed'),formatter=$station.formatter)</td>
+<td>$ValueHelper(ValueTuple($cyclone['profile']['pressure']['minMB'],'mbar','group_pressure'),formatter=$station.formatter)</td>
+</tr>
+#end for
+</table>
+#else
+$cyclones['error']
+#end if
+```
+
+There is much more information in the file than this examples shows. It shall only illustrate how to do it in general.
 
 ## Other data available through the Xweather API
 
