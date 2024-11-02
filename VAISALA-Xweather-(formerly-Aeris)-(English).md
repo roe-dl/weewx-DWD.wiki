@@ -140,7 +140,7 @@ observations of the airport weather station of the Dresden airport:
 
 ### Usage in skins
 
-This save the data to the file `/etc/weewx/skin/SKINNAME/DIRECTORY/tropicalcyclones.json` in JSON format. It requires further processing, for example by JavaScript or in a CheetahGenerator template. 
+This saves the data to the file `/etc/weewx/skin/SKINNAME/DIRECTORY/tropicalcyclones.json` in JSON format. It requires further processing, for example by JavaScript or in a CheetahGenerator template. 
 
 Here is an example that generates a table of the active cyclones in a CheetahGenerator template:
 
@@ -177,6 +177,67 @@ $cyclones['error']
 ```
 
 There is much more information in the file than this examples shows. It shall only illustrate how to do it in general.
+
+## Retrieving a list of the last lightning strikes around the station
+
+### Configuration
+
+```
+[WeatherServices]
+    path = "/etc/weewx/skin/SKINNAME/DIRECTORY"
+    ...
+    [[download]]
+        ...
+        [[[Lightning]]]
+            provider = Xweather
+            url = "https://data.api.xweather.com/lightning?p=32.6,-2.2&radius=40km&limit=10&client_id=replace_me&client_secret=replace_me"
+            file = lightning.json
+```
+
+Replace `32.6,-2.2` with the location of your station. You can also alter the radius size and unit (for exampale `mi` for miles).
+
+### Usage in skins
+
+This saves the data to the file `/etc/weewx/skin/SKINNAME/DIRECTORY/lightning.json` in JSON format. It requires further processing, for example by JavaScript or in a CheetahGenerator template. 
+
+Here is an example that generates a table of the last lightning strokes in a CheetahGenerator template:
+
+```
+#from weewx.units import ValueHelper,ValueTuple
+#import json
+#set $file= open('/etc/weewx/skin/SKINNAME/DIRECTORY/lightning.json','rt')
+#set $lightnings=json.load($file)
+$file.close()
+#if $lightnings['success']
+<table>
+<tr>
+<th>ID</th>
+<th colspan="2">Location</th>
+<th>Time</th>
+<th>Age</th>
+<th>Type</th>
+<th>Max. current</th>
+<th colspan="2">Direction</th>
+<th>Distance</th>
+</tr>
+#for $lightning in $lightnings['response']
+<tr>
+<td>$lightning['id']</td>
+<td>$lightning['loc']['lat']</td><td>$lightning['loc']['long']</td>
+<td>$ValueHelper(ValueTuple($lightning['ob']['timestamp'],'unix_epoch','group_time'),formatter=$station.formatter)</td>
+<td style="text-align:right">$ValueHelper(ValueTuple($lightning['ob']['age'],'second','group_deltatime'),formatter=$station.formatter)</td>
+<td>$lightning['ob']['pulse']['type']</td>
+<td style="text-align:right">$ValueHelper(ValueTuple($lightning['ob']['pulse']['peakamp'],'amp','group_amp'),formatter=$station.formatter)</td>
+<td style="text-align:right">$ValueHelper(ValueTuple($lightning['relativeTo']['bearing'],'degree_compass','group_direction'),formatter=$station.formatter)</td>
+<td>$lightning['relativeTo']['bearingENG']</td>
+<td style="text-align:right">$ValueHelper(ValueTuple($lightning['relativeTo']['distanceKM'],'km','group_distance'),formatter=$station.formatter)</td>
+</tr>
+#end for
+</table>
+#else
+$lightnings['error']
+#end if
+```
 
 ## Other data available through the Xweather API
 
