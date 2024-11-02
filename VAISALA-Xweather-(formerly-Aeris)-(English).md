@@ -37,8 +37,10 @@ This would retrieve current weather data for the official weather station neares
   * `none`: no station
 * `latitude`: latitude, optional
 * `longitude`: longitude, optional
+* `file`: If this key is present, the received reply is saved. The `file` key sets the file name, the `path` key the directory.
 * `api_id`: client ID, mandatory
 * `api_secrect`: client secret, mandatory
+* `[[[[parameters]]]]`: if present, additional parameters for the URL. Each entry in this section defines one additional parameter. 
 
 Normally you will use either `station` or a `latitude`/`longitude` pair.
 
@@ -73,6 +75,8 @@ Observation types (replace `prefix` with the prefix you set in configuration):
 * `prefixSunset`: sunset time at the specified station
 * `prefixAerisCodedWeatherPrimary`: coded weather (string, use with `.raw`)
 * `prefixAerisCodedWeather`: coded weather (string, use with `.raw`)
+* `prefixDirection`: direction of the station from the location set in the configuration
+* `prefixDistance`: distance of the station from the location set in the configuration
 
 ### Configuration examples
 
@@ -196,6 +200,27 @@ There is much more information in the file than this examples shows. It shall on
 
 Replace `32.6,-2.2` with the location of your station. You can also alter the radius size and unit (for exampale `mi` for miles).
 
+If you want to get the nearest lightning stroke as observation types in the archive record as well as a file for further processing, you can alternatively put the configuration into the `[[current]]` section:
+
+```
+[WeatherServices]
+    path = "/etc/weewx/skin/SKINNAME/DIRECTORY"
+    [[current]]
+        ...
+        [[[Lightning]]]
+            prefix = lightning
+            provider = Xweather
+            model = lightning/closest
+            latitude = 32.6
+            longitude = -2.2
+            api_id = replace_me
+            api_secret = replace_me
+            file = lightning.json
+            [[[[parameters]]]]
+                limit = 10
+                radius = 40km
+```
+
 ### Usage in skins
 
 This saves the data to the file `/etc/weewx/skin/SKINNAME/DIRECTORY/lightning.json` in JSON format. It requires further processing, for example by JavaScript or in a CheetahGenerator template. 
@@ -238,6 +263,20 @@ $file.close()
 $lightnings['error']
 #end if
 ```
+
+In case the configuration is in the `[[current]]` section, you can access the following observation types (if `prefix` is set to something other than `lightning`, replace `lightning` in the following list with the prefix you set):
+
+* `lightningRecordSize`: amount of items in the reply
+* `lightningId`: ID of the nearest lightning stroke 
+* `lightningLatitude`, `lightningLongitude`: location of the nearest lightning stroke
+* `lightningTimestamp`: timestamp, when the lightning stroke occurred
+* `lightningAge`: how long ago the lightning stroke took place
+* `lightningType`: type of the lightning stroke (`ic` inter-cloud, `cg` cloud-to-ground)
+* `lightningPeakAmplitude`: peak amplitude of the lightning stroke
+* `lightningSensors`: how many sensors received the signal of the lightning stroke
+* `lightningBearing`: direction of the location of the lightning stroke from the configured position (for example the station location)
+* `lightningDistance`: distance of the location of the lightning stroke from the configured position (for example the station location)
+* `lightningDateTime`: timestamp when the record was received
 
 ## Other data available through the Xweather API
 
