@@ -234,7 +234,7 @@ Die heruntergeladenen Texte werden im durch den Schlüssel `path` bezeichnete Ve
 
 Der DWD stellt eine Wetterkarte von Europa mit Luftdruck, Frontensystemen und den Meßwerten der Wetterstationen bereit. Sie kann heruntergeladen und auf der eigenen Website dargestellt werden. Die Datei wird nur dann neu heruntergeladen, wenn sie sich geändert hat.
 
-### Configuration
+### Konfiguration
 
 ```
 [WeatherServices]
