@@ -26,7 +26,7 @@ weewx-DWD supports the API of Xweather.
             api_secret = replace_me
 ```
 
-This would retrieve current weather data for the official weather station nearest to the location specified by `latitude` and `longitude` keys. `api_id` (client id) and `api_secret` (client secret) are mandatory. If you replace `observation/closest` by `conditions` you get interpolated weather values for the location you specified.
+This would retrieve current weather data for the official weather station nearest to the location specified by `latitude` and `longitude` keys. `api_id` (client id) and `api_secret` (client secret) are mandatory. If you replace `observation/closest` with `conditions` you get interpolated weather values for the location you specified.
 
 * `prefix`: prefix for the observation type names
 * `provider`: here `Xweather`
