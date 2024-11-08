@@ -14,6 +14,7 @@ Mit dieser WeeWX-Erweiterung können die verschiedensten Daten vom Deutschen Wet
 * [Pollenflugvorhersage](./Pollenflugvorhersage)
 * [Biowettervorhersage](./Biowettervorhersage)
 * [Niederschlagsradar](./Niederschlagsradar)
+* [Bodenwetterkarte](#bodenwetterkarte)
 * [Wetterwarnungen](#warnungen)
 * [Warnstatuskarten](./Warnstatuskarten)
 
@@ -228,6 +229,49 @@ Die heruntergeladenen Texte werden im durch den Schlüssel `path` bezeichnete Ve
 ```
 
 "Bundeslandkennung" ist durch die entsprechende Kennung aus der Konfiguration zu ersetzen. Anstelle der `50` kann auch `51`, `52`, `53` und `54` stehen.
+
+## Bodenwetterkarte
+
+Der DWD stellt eine Wetterkarte von Europa mit Luftdruck, Frontensystemen und den Meßwerten der Wetterstationen bereit. Sie kann heruntergeladen und auf der eigenen Website dargestellt werden. Die Datei wird nur dann neu heruntergeladen, wenn sie sich geändert hat.
+
+### Configuration
+
+```
+[WeatherServices]
+    path = /etc/weewx/skins/SKINNAME/SUBDIRECTORY
+    ...
+    [[download]]
+        ...
+        [[[BWK]]]
+            provider = DWD
+            model = bwk-map
+```
+
+Soweit der Dateiname nicht über den Parameter `file` anders festgelegt wird, heißt die Datei `bwk_bodendruck_na_ana.png`. 
+
+Damit die Wetterkarte dann auch mit auf den Server hochgeladen wird, muß sie in `skin.conf` ergänzt werden:
+
+```
+[CopyGenerator]
+    ...
+    copy_always = ...,SUBDIRECTORY/bwk_bodendruck_na_ana.png
+```
+
+### Nutzung in Skins
+
+Der Pfad, hier `SUBDIRECTORY`, ist entsprechend der eigenen Konfiguration anzupassen. Das Anhängsel mit `getmtime` ist notwendig, damit der Browser keine veralteten Karten anzeigt. Damit wird der Cache beim Nutzer überlistet.
+
+```
+  <div class="col-xs-12 snapshot-records-text">
+    Wetterkarte (Luftdruck am Boden)
+  </div>
+  
+  <div class="col-xs-12">
+    <img src="$relative_url/SUBDIRECTORY/bwk_bodendruck_na_ana.png?v=<%=os.path.getmtime("/etc/weewx/skins/SKINNAME/SUBDIRECTORY/bwk_bodendruck_na_ana.png")%>" />
+  </div>
+```
+
+`$relative_url` steht hier für den relativen Pfad zum Basisverzeichnis der Skin. Das ist in der Regel `..` oder `.`.
 
 ## Warnungen
 
