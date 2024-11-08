@@ -12,7 +12,7 @@ Viele Wetterdienste bieten Informationen (Karten, Vorhersagen, Warnunungen usw.)
 
 Wetterdienst | Wiki-Seite | erhältliche Informationen
 --------------|------------|---------------------------
-DWD | [Übersicht](./Deutscher-Wetterdienst) | Stationsmeßwerte, [Vorhersagen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), Warnungen, [Niederschlagsradar](./Niederschlagsradar), [Pollenflugvorhersage](./Pollenflugvorhersage), [Biowettervorhersage](./Biowettervorhersage), [Warnstatuskarten](./Warnstatuskarten)
+DWD | [Übersicht](./Deutscher-Wetterdienst) | Stationsmeßwerte, [Vorhersagen](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), Warnungen, [Niederschlagsradar](./Niederschlagsradar), [Pollenflugvorhersage](./Pollenflugvorhersage), [Biowettervorhersage](./Biowettervorhersage), [Warnstatuskarten](./Warnstatuskarten), Bodenwetterkarte
 ZAMG | [Stationsmeßwerte](./Zentralanstalt-für-Meteorologie-und-Geodynamik-(ZAMG)---GeoSphere-Austria) | Stationsmeßwerte
 KNMI | [Übersicht](./Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI)) | Textvorhersagen, Karten, Niederschlagsradar
 FMI | | [Radarbilder, Straßenverkehrszustand u.a.](./Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)#finnish-meteorological-institute-fmi)
@@ -38,7 +38,7 @@ A lot of weather services around the world provide information (maps, forecasts,
 
 Weather Service | Wiki Page | Available Data
 ----------------|-----------|----------------
-DWD | [overview](./Deutscher-Wetterdienst) | readings, [forecasts](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), warnings, [precipitation radar](./Niederschlagsradar), [pollen forecast](./Pollenflugvorhersage), [weather and health forecast](./Biowettervorhersage), [warning maps](./Warnstatuskarten)
+DWD | [overview](./Deutscher-Wetterdienst) | readings, [forecasts](https://github.com/roe-dl/weewx-DWD?tab=readme-ov-file#dwd-mosmix), warnings, [precipitation radar](./Niederschlagsradar), [pollen forecast](./Pollenflugvorhersage), [weather and health forecast](./Biowettervorhersage), [warning maps](./Warnstatuskarten), ground level weather map
 ZAMG | [readings](./Zentralanstalt-für-Meteorologie-und-Geodynamik-(ZAMG)---GeoSphere-Austria) | station readings
 KNMI | [overview](./Koninklijk-Nederlands-Meteorologisch-Instituut-(KNMI)) | text forecasts, maps, precipitation radar
 FMI | | [radar maps, traffic state, etc.](./Query-Open-Geospatial-Consortium-(OGC)-Servers-(English)#finnish-meteorological-institute-fmi)
