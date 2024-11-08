@@ -26,11 +26,11 @@ weewx-DWD supports the API of Xweather.
             api_secret = replace_me
 ```
 
-This would retrieve current weather data for the official weather station nearest to the location specified by `latitude` and `longitude` keys. `api_id` (client id) and `api_secret` (client secret) are mandatory.
+This would retrieve current weather data for the official weather station nearest to the location specified by `latitude` and `longitude` keys. `api_id` (client id) and `api_secret` (client secret) are mandatory. If you replace `observation/closest` by `conditions` you get interpolated weather values for the location you specified.
 
 * `prefix`: prefix for the observation type names
 * `provider`: here `Xweather`
-* `model`: endpoint and action to use, optional, default `observations/closest`. Set it to `observations` if you use the `station` key with a real ID, not one of the special values.
+* `model`: endpoint and action to use, optional, default `observations/closest`. Set it to `observations` or `conditions` if you use the `station` key with a real ID, not one of the special values.
 * `station`: station ID, if any, optional, default the section name, special values:
   * `here`, `thisstation`: refers to the location of the weather station as defined in section `[Station]` of `weewx.conf`
   * `mobile`: mobile station, the actual location is defined by the `$current.latitude` and `$current.longitude` readings
@@ -43,6 +43,8 @@ This would retrieve current weather data for the official weather station neares
 * `[[[[parameters]]]]`: if present, additional parameters for the URL. Each entry in this section defines one additional parameter. 
 
 Normally you will use either `station` or a `latitude`/`longitude` pair.
+
+If you want to restrict the result to METAR stations, set `filter = metar` under `[[[[parameters]]]]`. For other filter conditions see the Xweather documentation.
 
 ### Usage in skins
 
@@ -311,5 +313,6 @@ You can use the general download interface to retrieve any data provided by the 
 * [VAISALA Xweather](https://www.xweather.com)
 * [PWSWEATHER](https://www.pwsweather.com)
 * [Xweather PWS contributor subscription](https://signup.xweather.com/pws-contributor)
+* [Xweather API documentation](https://www.xweather.com/docs/weather-api)
 * [WeeWX PWSweather uploader](https://weewx.com/docs/latest/reference/weewx-options/stdrestful/#pwsweather)
 * [WeeWX](https://weewx.com)
