@@ -333,7 +333,7 @@ Auch für die Einzelwerte gilt die Vorschrift zur Nennung der Datenquellen.
 
 ### Deutschland insgesamt
 
-![radar-HG-2](https://github.com/roe-dl/weewx-DWD/assets/73126506/f5ebbf48-4b86-4dc6-a63d-9ef62c48782b)
+![radar-HG-2](https://github.com/user-attachments/assets/9e0109fd-97d4-4008-89e3-7120393cbad8)
 
 ### Ausschnittskarte mit zusätzlichen Daten, gesetzt mittels der Optionen `places_de1200` und `borders`
 
