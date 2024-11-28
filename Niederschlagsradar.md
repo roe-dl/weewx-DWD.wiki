@@ -337,7 +337,7 @@ Auch für die Einzelwerte gilt die Vorschrift zur Nennung der Datenquellen.
 
 ### Ausschnittskarte mit zusätzlichen Daten, gesetzt mittels der Optionen `places_de1200` und `borders`
 
-![image](https://github.com/roe-dl/weewx-DWD/assets/73126506/b2c8a1b4-d3bf-4f31-b7d3-fb10f6c64120)
+![image](https://github.com/user-attachments/assets/e99c3407-b45f-4f2a-8655-a2195fa6ad9b)
 
 ## Links
 
