@@ -1,5 +1,7 @@
 Die in der Spalte "Name (DWD)" angegebenen Bezeichnungen stammen aus der MOSMIX-Stationenliste des DWD. Sie geben nicht immer den richtigen Namen des jeweiligen Ortes wieder.
 
+Názvy uvedené ve sloupci „Name (DWD)“ jsou převzaty ze seznamu stanic MOSMIX DWD. Ne vždy odrážejí správný název příslušného místa.
+
 id | ICAO | Name (DWD) | Breite | Länge | Höhe | Landkreis |
 ---|------|------------|--------|-------|------|-----------|
 11502 | ---- | AUSSIG | 50.683333 | 14.033333 | 375 | Ústecký kraj |
