@@ -88,7 +88,7 @@ Die Schlüssel haben folgende Bedeutung:
 * `background_img`: Bilddatei, die als Hintergrund der Karte verwendet werden soll (optional)
 * `forecast`: nur bei `WN` und `RV`. Mögliche Werte sind `none` (keine Vorhersage), `PNG` (jeden Vorhersagezeitpunkt als eigenständige PNG-Datei speichern) oder `GIF` (Vorhersage als animierte GIF-Datei speichern).
 * `animation_interval`: Zeit zwischen den Bildern beim animierten GIF (optional)
-* `places_de1200`: Datei, die eine Tabelle zusätzlicher Orte zur Darstellung auf der Karte enthält (optional)
+* `places_de1200`: Datei, die eine Tabelle zusätzlicher Orte zur Darstellung auf der Karte enthält (optional) (Achtung! Kompletter Pfad inklusive Dateinamen, nicht nur das Verzeichnis!)
 
 ## Landesgrenzen und andere Linien
 
